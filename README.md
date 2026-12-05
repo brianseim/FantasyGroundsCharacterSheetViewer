@@ -71,5 +71,6 @@ conventions, and [docs/](docs/) for each export format.
 ```
 npm install      # once
 npm run check    # smoke-test every published character
+npm run stamp    # after editing assets/: refresh the cache-busting ?v= stamps in index.html
 npm run serve    # preview at http://localhost:8080
 ```

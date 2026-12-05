@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "check": "node tools/check.mjs",
+    "stamp": "node tools/stamp.mjs",
     "serve": "python -m http.server 8080"
   },
   "devDependencies": {
