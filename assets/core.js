@@ -177,16 +177,17 @@ function renderCharacter(ch) {
   SYSTEMS[ch.system].render(ch);
 }
 
-// Party roster card for the home page
-function rosterCardHtml(entry, ch) {
+// Party roster card for the home page; `note` (already HTML) goes under the class line
+function rosterCardHtml(entry, ch, note = '') {
   const pct = hpPercent(ch.hp);
   const color = hpColor(pct);
   return `
-    <a class="roster-card" href="?c=${encodeURIComponent(entry.id)}" data-id="${esc(entry.id)}">
+    <a class="roster-card${note ? ' roster-companion' : ''}" href="?c=${encodeURIComponent(entry.id)}" data-id="${esc(entry.id)}">
       <div class="portrait-frame roster-portrait"><span class="portrait-initial">${ch.name.charAt(0) || '?'}</span></div>
       <div class="roster-info">
         <div class="roster-name">${ch.name}</div>
         <div class="roster-sub">${ch.race} · ${classLine(ch)}</div>
+        ${note ? `<div class="roster-note">${note}</div>` : ''}
         <div class="roster-stats">
           <span style="color:${color}">HP ${ch.hp.current}/${ch.hp.total}</span>
           <span>AC ${ch.ac.total}</span>

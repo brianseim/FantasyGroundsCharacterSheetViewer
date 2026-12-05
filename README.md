@@ -41,18 +41,27 @@ uploaded.
 1. In Fantasy Grounds, export the character to XML.
 2. Put the file in `characters/` and point that character's entry in
    `characters/manifest.json` at it (update the `updated` date too). Characters are grouped by
-   campaign there; the game system is worked out from the file.
+   campaign there; the game system is worked out from the file. For a familiar, eidolon or
+   animal companion that has its own export, add `"companionOf": "<owner's id>"` — it is then
+   listed next to its owner and the two sheets link to each other.
 3. Remove the old export, commit, and push to `main`. The site updates in a minute or two.
 
 ```json
 { "campaigns": [
   { "id": "level-up", "name": "Level Up A5E Campaign", "characters": [
     { "id": "eamon", "file": "Eamon7.xml", "updated": "2026-11-17" }
+  ] },
+  { "id": "pathfinder", "name": "Pathfinder Campaign", "characters": [
+    { "id": "zandar", "file": "Zandar8.xml", "updated": "2026-12-04" },
+    { "id": "sly",    "file": "Sly4.xml",    "updated": "2026-12-04", "companionOf": "zandar" }
   ] }
 ] }
 ```
 
 Keep each `id` the same between exports so players' bookmarks keep working.
+
+The site is served at **characters.evod.me** through GitHub Pages' custom domain; the `CNAME`
+file in the repo root holds that setting, so leave it in place.
 
 ## Development
 

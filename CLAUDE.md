@@ -73,7 +73,9 @@ FG's ruleset sources are on the GM's machine under `%APPDATA%\SmiteWorks\Fantasy
    Keep the `id` stable — it is the player's bookmark (`?c=<id>`). New character → new entry
    under its campaign, id in lowercase-with-dashes and unique across *all* campaigns. A new
    campaign is a new `{ "id", "name", "characters": [] }` in `campaigns`; the system is detected
-   from each file, not declared.
+   from each file, not declared. A familiar, eidolon or animal companion exported as its own
+   character gets `"companionOf": "<owner id>"` (same campaign): it is listed after its owner and
+   the two sheets link to each other.
 3. Delete the superseded export from `characters/` (the check fails on unlisted XML there).
 4. `npm run check`, then commit and push.
 

@@ -11,7 +11,7 @@
 'use strict';
 
 const MANIFEST_URL = 'characters/manifest.json';
-const party = [];       // [{ id, file, updated, campaign, ch }] in manifest order
+const party = [];       // [{ id, file, updated, campaign, companionOf?, ch }]; companions follow their owner
 const campaigns = [];   // [{ id, name }]
 
 const $ = (id) => document.getElementById(id);
@@ -51,8 +51,20 @@ async function loadParty() {
       return null;
     }
   }));
-  party.push(...loaded.filter(Boolean));
+  // A companion (familiar, eidolon, animal companion) sits right after its owner
+  const ok = loaded.filter(Boolean);
+  const owners = ok.filter(p => !ownerOf(p, ok));
+  party.push(...owners.flatMap(o => [o, ...ok.filter(p => ownerOf(p, ok) === o)]));
 }
+
+// The party member a companion belongs to, if it is published in the same campaign
+function ownerOf(entry, list = party) {
+  return entry.companionOf ? list.find(p => p.id === entry.companionOf && p.campaign === entry.campaign) || null : null;
+}
+const companionsOf = (entry) => party.filter(p => ownerOf(p) === entry);
+// "familiar", "eidolon", "animal companion" — the companion's class says what it is
+const companionRole = (p) => (p.ch.classes[0]?.name || 'companion').toLowerCase();
+const sheetLink = (p, label) => `<a class="sheet-link" href="?c=${encodeURIComponent(p.id)}">${label}</a>`;
 
 function renderRoster() {
   const hasParty = party.length > 0;
@@ -65,11 +77,14 @@ function renderRoster() {
     return `
       <div class="campaign">
         <div class="section-title">${esc(cg.name)} <span class="campaign-system">${systems}</span></div>
-        <div class="roster">${members.map(p => rosterCardHtml(p, p.ch)).join('')}</div>
+        <div class="roster">${members.map(p => {
+          const owner = ownerOf(p);
+          return rosterCardHtml(p, p.ch, owner ? `🐾 ${owner.ch.name}’s ${companionRole(p)}` : '');
+        }).join('')}</div>
       </div>`;
   }).join('');
   $('party-nav').innerHTML = party.map(p =>
-    `<a class="party-chip" href="?c=${encodeURIComponent(p.id)}" data-id="${esc(p.id)}" data-campaign="${esc(p.campaign)}">${p.ch.name}</a>`).join('');
+    `<a class="party-chip${ownerOf(p) ? ' companion-chip' : ''}" href="?c=${encodeURIComponent(p.id)}" data-id="${esc(p.id)}" data-campaign="${esc(p.campaign)}"${ownerOf(p) ? ` title="${ownerOf(p).ch.name}’s ${companionRole(p)}"` : ''}>${ownerOf(p) ? '🐾 ' : ''}${p.ch.name}</a>`).join('');
 }
 
 // ===== VIEWS =====
@@ -87,8 +102,20 @@ function showHome(message) {
   showMessage(message);
 }
 
+// Links between an owner's sheet and their companions' sheets
+function renderSheetLinks(entry) {
+  const owner = entry && ownerOf(entry);
+  const pets = entry ? companionsOf(entry) : [];
+  const html = owner ? `🐾 ${esc(companionRole(entry)).replace(/^./, c => c.toUpperCase())} of ${sheetLink(owner, owner.ch.name)}`
+    : pets.length ? `🐾 ${pets.length === 1 ? 'Companion' : 'Companions'}: ${pets.map(p => `${sheetLink(p, p.ch.name)} <span class="sheet-link-role">(${esc(companionRole(p))})</span>`).join(', ')}`
+    : '';
+  $('sheet-links').innerHTML = html;
+  $('sheet-links').hidden = !html;
+}
+
 function showSheet(ch, id, updated, campaign) {
   renderCharacter(ch);
+  renderSheetLinks(id ? party.find(p => p.id === id) : null);
   $('sheet-updated').textContent = updated ? `Sheet exported ${updated}` : '';
   $('home').style.display = 'none';
   const sheet = $('sheet');
@@ -142,7 +169,7 @@ window.addEventListener('popstate', () => route());
 
 document.addEventListener('click', e => {
   // Party links navigate in-page; modified clicks still open a new tab
-  const link = e.target.closest('.roster-card, .party-chip');
+  const link = e.target.closest('.roster-card, .party-chip, .sheet-link');
   if (link && !e.ctrlKey && !e.metaKey && !e.shiftKey && e.button === 0) {
     e.preventDefault();
     navigate(link.getAttribute('href'));

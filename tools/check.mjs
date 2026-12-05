@@ -38,6 +38,12 @@ for (const entry of entries) {
   ids.add(entry.id);
   if (!existsSync(path.join(root, 'characters', entry.file))) fail('manifest', `"${entry.file}" does not exist in characters/`);
 }
+for (const cg of campaigns) for (const entry of cg.characters || []) {
+  if (entry.companionOf === undefined) continue;
+  if (entry.companionOf === entry.id) fail('manifest', `"${entry.id}" cannot be its own companion`);
+  else if (!(cg.characters || []).some(e => e.id === entry.companionOf)) fail('manifest', `"${entry.id}" is a companion of "${entry.companionOf}", which is not in campaign "${cg.id}"`);
+  else if ((cg.characters || []).find(e => e.id === entry.companionOf).companionOf) fail('manifest', `"${entry.id}" belongs to "${entry.companionOf}", which is itself a companion`);
+}
 const listed = new Set(entries.map(e => e.file));
 for (const f of await readdir(path.join(root, 'characters'))) {
   if (f.toLowerCase().endsWith('.xml') && !listed.has(f)) fail('manifest', `characters/${f} is not listed, so it will not appear on the site`);
@@ -119,6 +125,13 @@ function checkSheet(who, ch, opts = {}) {
     if (!card.classList.contains('expanded')) fail(who, 'clicking a card did not expand it');
   }
 
+  // Owner and companion sheets link to each other
+  if (opts.entry) {
+    const links = [...doc.querySelectorAll('#sheet-links:not([hidden]) .sheet-link')].map(a => new window.URLSearchParams(a.getAttribute('href').slice(1)).get('c'));
+    const want = opts.entry.companionOf ? [opts.entry.companionOf] : entries.filter(e => e.companionOf === opts.entry.id).map(e => e.id);
+    if (links.join() !== want.join()) fail(who, `companion links ${JSON.stringify(links)}, expected ${JSON.stringify(want)}`);
+  }
+
   // The party chips in the top bar list only this character's campaign
   const chips = [...doc.querySelectorAll('.party-chip')].filter(a => !a.hidden);
   if (opts.campaign && !chips.some(a => a.classList.contains('active'))) fail(who, 'top bar does not mark the open character');
@@ -154,7 +167,7 @@ for (const cg of campaigns) for (const entry of cg.characters || []) {
     run(`navigate('?c=${entry.id}')`);
     const ch = run(`party.find(p => p.id === '${entry.id}')?.ch`);
     if (!ch) { fail(entry.id, 'did not load — see errors above'); continue; }
-    checkSheet(entry.id, ch, { campaign: cg.id });
+    checkSheet(entry.id, ch, { campaign: cg.id, entry });
     crossCheckD20(entry.id, await readFile(path.join(root, 'characters', entry.file), 'utf8'), ch);
   } catch (e) {
     fail(entry.id, `threw: ${e.stack || e}`);

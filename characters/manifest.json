@@ -19,9 +19,9 @@
         { "id": "lishka",   "file": "Lishka8.xml",                     "updated": "2026-12-04" },
         { "id": "reichelle","file": "Reichelle8.xml",                  "updated": "2026-12-04" },
         { "id": "shavrak",  "file": "Shavrak8.xml",                    "updated": "2026-12-04" },
-        { "id": "sly",      "file": "Sly4.xml",                        "updated": "2026-12-04" },
-        { "id": "smashy",   "file": "Smashy8.xml",                     "updated": "2026-12-04" },
-        { "id": "streeaka", "file": "Streeaka8.xml",                   "updated": "2026-12-04" },
+        { "id": "sly",      "file": "Sly4.xml",                        "updated": "2026-12-04", "companionOf": "zandar" },
+        { "id": "smashy",   "file": "Smashy8.xml",                     "updated": "2026-12-04", "companionOf": "lishka" },
+        { "id": "streeaka", "file": "Streeaka8.xml",                   "updated": "2026-12-04", "companionOf": "shavrak" },
         { "id": "zandar",   "file": "Zandar8.xml",                     "updated": "2026-12-04" }
       ]
     }

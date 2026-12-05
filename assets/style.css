@@ -1322,3 +1322,13 @@ body.font-calibri   { --font-display: Calibri, 'Gill Sans', sans-serif; --font-d
 .spellset-title { font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; color: var(--gold-light); margin-bottom: 10px; }
 .spellset-kind { font-size: 0.68rem; font-weight: 400; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.1em; margin-left: 6px; }
 .spell-level-header .slot-pips { display: inline-flex; flex-wrap: wrap; gap: 3px; margin-left: 8px; }
+
+/* ===== COMPANIONS (familiars, eidolons, animal companions with their own sheet) ===== */
+.roster-note { font-size: 0.72rem; color: var(--gold-dim); font-style: italic; margin-top: 2px; }
+.roster-companion { border-style: dashed; }
+.companion-chip { opacity: 0.85; }
+.sheet-links { margin: -6px 0 12px; padding: 8px 14px; font-size: 0.82rem; color: var(--text-dim);
+  background: rgba(0,0,0,0.2); border: 1px solid var(--border); border-radius: var(--radius); }
+.sheet-link { color: var(--gold-light); font-weight: 700; text-decoration: none; }
+.sheet-link:hover { text-decoration: underline; }
+.sheet-link-role { font-style: italic; }
