@@ -3,10 +3,10 @@
 Character sheets for our parties, straight from Fantasy Grounds exports — Level Up A5E,
 Pathfinder 1E and D&D 3.5E.
 
-**▶ https://nietsneflow.github.io/FantasyGroundsCharacterSheetViewer/**
+**▶ https://characters.evod.me/**
 
 Pick your character on the home page (grouped by campaign) and bookmark the link — each sheet has its own address
-(for example `…/?c=eamon`), and the address remembers which tab you had open.
+(for example `https://characters.evod.me/?c=eamon`), and the address remembers which tab you had open.
 
 ## What you can see
 

@@ -9,8 +9,10 @@ open their own sheet from any browser or phone. Supported game systems (FG rules
 | `a5e` | Level Up Advanced 5E on CoreRPG (5E family; the fallback) | `assets/systems/a5e-*.js`, `docs/FG_A5E_XML_Structure.md` |
 | `d20` | Pathfinder 1E (PFRPG) and D&D 3.5E — one XML format | `assets/systems/d20-*.js`, `docs/FG_d20_XML_Structure.md` |
 
-- Live site: https://nietsneflow.github.io/FantasyGroundsCharacterSheetViewer/
-- Repo: `Nietsneflow/FantasyGroundsCharacterSheetViewer` — **public**. Pages deploys from `main` at `/`,
+- Live site: https://characters.evod.me/ (custom domain, set by the `CNAME` file; the old
+  `nietsneflow.github.io/FantasyGroundsCharacterSheetViewer/` address redirects there). Keep `CNAME`
+  in the repo root — deleting it takes the site off the domain.
+- Repo: `brianseim/FantasyGroundsCharacterSheetViewer` — **public**. Pages deploys from `main` at `/`,
   so pushing to `main` publishes within a minute or two. Anyone with the link can read everything
   in `characters/`; there is no login.
 
