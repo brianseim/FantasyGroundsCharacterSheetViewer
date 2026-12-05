@@ -43,7 +43,8 @@ wrapped in an IIFE and only talks to the rest through `registerSystem(id, {...})
    listed at the top of `core.js` (roster card and smoke test read them).
 2. `assets/systems/<id>-render.js`: `registerSystem('<id>', { render(ch), summary(ch) })`. Fill
    the existing skeleton ids; call `showTabs()` for optional tabs.
-3. Add both `<script>` tags to `index.html` before `app.js`, and a `docs/FG_<id>_XML_Structure.md`.
+3. Add both `<script>` tags to `index.html` before `app.js` (then `npm run stamp`), and a
+   `docs/FG_<id>_XML_Structure.md`.
 
 Another *source* for an existing system (MythWeavers, a live FG campaign database) should produce
 the same character object as that system's parser, so the renderer needs no change.
@@ -55,6 +56,7 @@ npm install          # once; only jsdom, for the smoke test
 npm run check        # parse + render every published character, exercise routing and tabs
 npm run check -- Zea2.xml "Chomsky Burgle.xml"   # also run extra local exports
 npm run check -- --dump eamon                     # print one parsed character object
+npm run stamp        # refresh the ?v= cache-busting stamps in index.html after editing assets/
 npm run serve        # http://localhost:8080 (the roster needs http; file:// cannot fetch)
 ```
 
@@ -98,6 +100,11 @@ Root-level `*.xml` is git-ignored on purpose: only `characters/` is ever publish
 - **Public site.** Module names from `…link > recordname` are shown as "Rulebook Sources", but a
   module that is not a published book is labelled "Homebrew module" instead of by name.
 - **`carried`**: 0 not carried, 1 carried, 2 equipped (FG counts armor toward AC only at 2).
+- **Cache-busting.** Cloudflare sits in front of characters.evod.me and caches `assets/` for
+  hours, while `index.html` is always fresh — an edited script or stylesheet would go out next to
+  stale copies of the others. Every `assets/` URL in `index.html` therefore carries
+  `?v=<hash of the file>`. After changing anything in `assets/`, run `npm run stamp`;
+  `npm run check` fails until you do.
 - **Expand/collapse.** Add class `expandable` to a card and `card-body` to its hidden part; one
   delegated listener in `app.js` does the rest. No inline `onclick`.
 - **Optional tabs.** Spells and Companions hide themselves when a character has none

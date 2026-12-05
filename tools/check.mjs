@@ -12,6 +12,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { assetRefs } from './stamp.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -47,6 +48,11 @@ for (const cg of campaigns) for (const entry of cg.characters || []) {
 const listed = new Set(entries.map(e => e.file));
 for (const f of await readdir(path.join(root, 'characters'))) {
   if (f.toLowerCase().endsWith('.xml') && !listed.has(f)) fail('manifest', `characters/${f} is not listed, so it will not appear on the site`);
+}
+
+// ---- cache-busting stamps (Cloudflare caches assets/ for hours) ----
+for (const ref of await assetRefs(await readFile(path.join(root, 'index.html'), 'utf8'))) {
+  if (ref.stamp !== ref.want) fail('index.html', `${ref.file} is stamped "${ref.stamp || 'nothing'}" but its contents hash to ${ref.want} — run npm run stamp`);
 }
 
 // ---- page ----
