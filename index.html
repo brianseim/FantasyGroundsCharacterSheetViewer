@@ -24,15 +24,14 @@
   <div class="home-inner fade-in">
     <div class="upload-dragon">⚔️</div>
     <h1>Character Sheet Viewer</h1>
-    <p class="home-tagline">Fantasy Grounds · Level Up Advanced 5E</p>
+    <p class="home-tagline">Fantasy Grounds · Level Up A5E · Pathfinder 1E · D&amp;D 3.5E</p>
 
     <div class="home-msg" id="home-msg" role="alert" hidden></div>
     <div class="home-loading" id="home-loading">Loading the party…</div>
 
     <div id="home-content" hidden>
       <section id="roster-section" hidden>
-        <div class="section-title">The Party</div>
-        <div class="roster" id="roster"></div>
+        <div id="roster"></div>
         <p class="upload-hint">Each sheet has its own link — open yours and bookmark it.</p>
       </section>
 
@@ -53,6 +52,7 @@
 <!-- ===== CHARACTER SHEET ===== -->
 <div id="sheet">
   <div class="cs-header" id="cs-header"></div>
+  <div class="sheet-links" id="sheet-links" hidden></div>
   <div class="cs-stats-bar" id="cs-stats-bar"></div>
 
   <div class="cs-main">
@@ -84,8 +84,11 @@
   <div class="sheet-footer" id="sheet-updated"></div>
 </div>
 
-<script src="assets/parser.js"></script>
-<script src="assets/render.js"></script>
+<script src="assets/core.js"></script>
+<script src="assets/systems/a5e-parser.js"></script>
+<script src="assets/systems/a5e-render.js"></script>
+<script src="assets/systems/d20-parser.js"></script>
+<script src="assets/systems/d20-render.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>

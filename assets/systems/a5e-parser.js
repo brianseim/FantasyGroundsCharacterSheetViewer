@@ -1,105 +1,15 @@
-/* parser.js — Fantasy Grounds character XML → plain character object.
+/* a5e-parser.js — Fantasy Grounds Level Up A5E (5E family) export → character object.
  *
  * Nothing in here touches the page. Every string that leaves this file is
  * already HTML-escaped (getText) or sanitized rich text (ftToHtml), so the
- * renderer can interpolate values straight into innerHTML.
+ * renderer can interpolate values straight into innerHTML. Shared helpers are
+ * in core.js.
  *
- * See docs/FG_XML_Structure.md for the export format.
+ * See docs/FG_A5E_XML_Structure.md for the export format.
  */
 'use strict';
 
-// ===== UTILITIES =====
-const esc = (s) => String(s).replace(/[&<>"']/g, ch => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[ch]));
-const unesc = (s) => String(s).replace(/&(amp|lt|gt|quot|#39);/g, (_, e) => ({ amp:'&', lt:'<', gt:'>', quot:'"', '#39':"'" }[e]));
-
-// Scoped direct-child queries — FG XML nests full stat blocks (cohorts, item
-// spells, power actions) whose tag names shadow the parent's, so never search
-// descendants.
-const q = (el, path) => el ? el.querySelector(`:scope > ${path}`) : null;
-const qa = (el, path) => el ? Array.from(el.querySelectorAll(`:scope > ${path}`)) : [];
-
-const rawText = (node) => node ? node.textContent.trim() : '';
-const getText = (node) => esc(rawText(node));
-const getNum = (node) => node ? (parseInt(node.textContent.trim(), 10) || 0) : 0;
-const getNumOr = (node, fallback) => node ? getNum(node) : fallback;
-const fmt = (n) => n >= 0 ? `+${n}` : `${n}`;
-// FG writes "-" in fields that do not apply to an item
-const dashless = (s) => s === '-' ? '' : s;
-// A windowreference's <recordname> ends in "@Module Name": the rulebook module a record came from
-const moduleOf = (linkNode) => esc((rawText(q(linkNode, 'recordname')).split('@')[1] || '').trim());
-const textToHtml = (s) => esc(s).replace(/\r\n|\r|\n/g, '<br>');
-
-const ABILITY_NAMES = ['strength', 'dexterity', 'constitution', 'intelligence', 'wisdom', 'charisma'];
-const ABILITY_ABBR = { strength:'STR', dexterity:'DEX', constitution:'CON', intelligence:'INT', wisdom:'WIS', charisma:'CHA' };
-
-// FG "formattedtext" (p/b/i/h/list/link/table) → safe HTML
-function ftToHtml(node) {
-  if (!node) return '';
-  function conv(n) {
-    if (n.nodeType === 3) return esc(n.textContent);
-    if (n.nodeType !== 1) return '';
-    const tag = n.tagName.toLowerCase();
-    const inner = Array.from(n.childNodes).map(conv).join('');
-    switch (tag) {
-      case 'p': return inner.trim() ? `<p>${inner}</p>` : '';
-      case 'b': return `<b>${inner}</b>`;
-      case 'i': return `<em>${inner}</em>`;
-      case 'u': return `<u>${inner}</u>`;
-      case 'h': return `<div class="ft-h">${inner}</div>`;
-      case 'frame': return `<div class="ft-frame">${inner}</div>`;
-      case 'list': return `<ul>${inner}</ul>`;
-      case 'li': return `<li>${inner}</li>`;
-      case 'table': return `<table class="ft-table">${inner}</table>`;
-      case 'tr': return `<tr>${inner}</tr>`;
-      case 'td': return `<td>${inner}</td>`;
-      case 'linklist': {
-        const links = Array.from(n.querySelectorAll('link')).map(l =>
-          `<span class="link-ref">${Array.from(l.childNodes).map(conv).join('')}</span>`
-        ).join(' · ');
-        return `<div class="linklist">${links}</div>`;
-      }
-      case 'link': return `<span class="link-ref">${inner}</span>`;
-      default: return inner;
-    }
-  }
-  return Array.from(node.childNodes).map(conv).join('');
-}
-
-// A node that may be either a plain string or formattedtext
-const anyTextToHtml = (node) => !node ? '' : (node.children.length ? ftToHtml(node) : textToHtml(rawText(node)));
-
-// ===== DICE =====
-// FG writes dice as "d6", "2d6", or a list like "d6,d6". Count them per die size.
-function parseDice(str) {
-  const counts = {};
-  (str || '').split(/[,+\s]+/).forEach(tok => {
-    const m = tok.match(/^(\d*)d(\d+)$/i);
-    if (m) counts[m[2]] = (counts[m[2]] || 0) + (parseInt(m[1], 10) || 1);
-  });
-  return counts;
-}
-
-function formatRoll(counts, mod) {
-  const dice = Object.keys(counts).sort((a, b) => b - a).map(d => `${counts[d]}d${d}`).join('+');
-  if (!dice) return `${mod}`;
-  return dice + (mod ? fmt(mod) : '');
-}
-
-// Combine clauses that share a damage type, the way FG rolls them:
-// [{dice:'d4',mod:4,type:'bludgeoning'},{dice:'d6',mod:1,type:'bludgeoning'}] → 1d6+1d4+5 bludgeoning
-function mergeRolls(clauses) {
-  const byType = new Map();
-  clauses.forEach(cl => {
-    if (!byType.has(cl.type)) byType.set(cl.type, { counts: {}, mod: 0 });
-    const acc = byType.get(cl.type);
-    Object.entries(parseDice(cl.dice)).forEach(([d, n]) => { acc.counts[d] = (acc.counts[d] || 0) + n; });
-    acc.mod += cl.mod;
-  });
-  return Array.from(byType, ([type, acc]) => ({
-    roll: formatRoll(acc.counts, acc.mod),
-    type: esc(type.split(',').map(s => s.trim()).filter(Boolean).join(', ')),
-  })).filter(r => r.roll !== '0');
-}
+(() => {
 
 // ===== XML PARSER =====
 function parseCharacter(xmlDoc) {
@@ -162,7 +72,7 @@ function parseCharacter(xmlDoc) {
     ...s,
     // A GM's own module is usually named after a person; the site is public, so say
     // "homebrew" rather than print the name.
-    homebrew: !!s.module && !/level up|a5e|^dd\b|^d&amp;d|guide|codex|gazette|menagerie|handbook|manual|compendium/i.test(s.module),
+    homebrew: !!s.module && !isPublishedModule(s.module),
   }));
 
   // Abilities
@@ -597,3 +507,14 @@ function parseCharacter(xmlDoc) {
     spellAbilAbbr: ABILITY_ABBR[spellStatName], spellBonus: spellCalc.statBonus,
   };
 }
+
+registerSystem('a5e', {
+  label: 'Level Up A5E',
+  fallback: true,
+  // The 5E-family sheet: proficiency bonus and powers instead of d20 saves.
+  // It is also the catch-all for exports nothing else claims.
+  detect: (xmlDoc) => !!xmlDoc.querySelector('character'),
+  parse: parseCharacter,
+});
+
+})();

@@ -1,0 +1,2413 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root version="5.1" dataversion="20260124" release="1.1|3.5E:19|CoreRPG:8">
+	<character>
+		<abilities>
+			<charisma>
+				<base type="number">14</base>
+				<bonus type="number">2</bonus>
+				<bonusmodifier type="number">0</bonusmodifier>
+				<damage type="number">0</damage>
+				<perm type="number">0</perm>
+				<permbon type="number">1</permbon>
+				<score type="number">14</score>
+			</charisma>
+			<constitution>
+				<base type="number">17</base>
+				<bonus type="number">3</bonus>
+				<bonusmodifier type="number">0</bonusmodifier>
+				<damage type="number">0</damage>
+				<perm type="number">0</perm>
+				<permbon type="number">1</permbon>
+				<score type="number">17</score>
+			</constitution>
+			<dexterity>
+				<abilperms>
+					<id-00001>
+						<bonus_type type="string">armor</bonus_type>
+						<name type="string">belt of dex</name>
+						<permnum type="number">2</permnum>
+					</id-00001>
+				</abilperms>
+				<base type="number">17</base>
+				<bonus type="number">4</bonus>
+				<bonusmodifier type="number">0</bonusmodifier>
+				<damage type="number">0</damage>
+				<perm type="number">2</perm>
+				<permbon type="number">1</permbon>
+				<score type="number">19</score>
+			</dexterity>
+			<intelligence>
+				<base type="number">11</base>
+				<bonus type="number">0</bonus>
+				<bonusmodifier type="number">0</bonusmodifier>
+				<damage type="number">0</damage>
+				<perm type="number">0</perm>
+				<permbon type="number">1</permbon>
+				<score type="number">11</score>
+			</intelligence>
+			<strength>
+				<abilperms>
+					<id-00001>
+						<permnum type="number">0</permnum>
+					</id-00001>
+				</abilperms>
+				<base type="number">17</base>
+				<bonus type="number">3</bonus>
+				<bonusmodifier type="number">0</bonusmodifier>
+				<damage type="number">0</damage>
+				<perm type="number">0</perm>
+				<permbon type="number">1</permbon>
+				<score type="number">17</score>
+			</strength>
+			<wisdom>
+				<base type="number">13</base>
+				<bonus type="number">1</bonus>
+				<bonusmodifier type="number">0</bonusmodifier>
+				<damage type="number">0</damage>
+				<perm type="number">0</perm>
+				<permbon type="number">1</permbon>
+				<score type="number">13</score>
+			</wisdom>
+		</abilities>
+		<ac>
+			<sources>
+				<abilitymod type="number">3</abilitymod>
+				<abilitymod2 type="number">0</abilitymod2>
+				<armor type="number">4</armor>
+				<cmdabilitymod type="number">3</cmdabilitymod>
+				<cmdbasemod type="number">8</cmdbasemod>
+				<cmdmisc type="number">0</cmdmisc>
+				<deflection type="number">0</deflection>
+				<dodge type="number">0</dodge>
+				<ffmisc type="number">0</ffmisc>
+				<misc type="number">0</misc>
+				<naturalarmor type="number">0</naturalarmor>
+				<shield type="number">0</shield>
+				<size type="number">0</size>
+				<temporary type="number">0</temporary>
+				<touchmisc type="number">0</touchmisc>
+			</sources>
+			<totals>
+				<cmd type="number">25</cmd>
+				<flatfooted type="number">14</flatfooted>
+				<general type="number">18</general>
+				<touch type="number">14</touch>
+			</totals>
+		</ac>
+		<age type="string">16</age>
+		<alignment type="string">CG</alignment>
+		<attackbonus>
+			<base type="number">8</base>
+			<grapple>
+				<abilitymod type="number">3</abilitymod>
+				<misc type="number">0</misc>
+				<size type="number">0</size>
+				<temporary type="number">0</temporary>
+				<total type="number">11</total>
+			</grapple>
+			<melee>
+				<abilitymod type="number">3</abilitymod>
+				<misc type="number">0</misc>
+				<size type="number">0</size>
+				<temporary type="number">0</temporary>
+				<total type="number">11</total>
+			</melee>
+			<ranged>
+				<abilitymod type="number">3</abilitymod>
+				<misc type="number">0</misc>
+				<size type="number">0</size>
+				<temporary type="number">0</temporary>
+				<total type="number">12</total>
+			</ranged>
+		</attackbonus>
+		<classes>
+			<id-00001>
+				<favored type="number">1</favored>
+				<level type="number">8</level>
+				<name type="string">Fighter (Archer)</name>
+				<shortcut type="windowreference">
+					<class>referenceclass</class>
+					<recordname>class.id-00493@PFRPG - Class and Archetypes</recordname>
+				</shortcut>
+				<skillranks type="number">26</skillranks>
+				<skillranksused type="number">23</skillranksused>
+			</id-00001>
+		</classes>
+		<coinitemshortcut type="windowreference">
+			<class>item</class>
+			<recordname>..inventorylist.id-00018</recordname>
+		</coinitemshortcut>
+		<coins>
+			<id-00001>
+				<amount type="number">505</amount>
+				<name type="string">PP</name>
+			</id-00001>
+			<id-00002>
+				<amount type="number">0</amount>
+				<name type="string">GP</name>
+			</id-00002>
+			<id-00003>
+				<amount type="number">6</amount>
+				<name type="string">SP</name>
+			</id-00003>
+			<id-00004>
+				<amount type="number">5</amount>
+				<name type="string">CP</name>
+			</id-00004>
+		</coins>
+		<defenses>
+			<sr>
+				<base type="number">0</base>
+				<misc type="number">0</misc>
+				<temporary type="number">0</temporary>
+				<total type="number">0</total>
+			</sr>
+		</defenses>
+		<deity type="string">Erastil</deity>
+		<effectlist />
+		<encumbrance>
+			<armorcheckpenalty type="number">0</armorcheckpenalty>
+			<armormaxstatbonus type="number">6</armormaxstatbonus>
+			<armormaxstatbonusactive type="number">1</armormaxstatbonusactive>
+			<armortype type="number">1</armortype>
+			<checkpenalty type="number">0</checkpenalty>
+			<checkpenaltyfromenc type="number">0</checkpenaltyfromenc>
+			<encumbrancelevel type="number">0</encumbrancelevel>
+			<heavyload type="number">260</heavyload>
+			<level type="number">0</level>
+			<liftoffground type="number">520</liftoffground>
+			<liftoverhead type="number">260</liftoverhead>
+			<lightload type="number">86</lightload>
+			<load type="number">53</load>
+			<maxstatbonus type="number">0</maxstatbonus>
+			<maxstatbonusfromenc type="number">0</maxstatbonusfromenc>
+			<mediumload type="number">173</mediumload>
+			<pushordrag type="number">1300</pushordrag>
+			<spellfailure type="number">10</spellfailure>
+			<strbonusfromeffects type="number">0</strbonusfromeffects>
+		</encumbrance>
+		<exp type="number">0</exp>
+		<expneeded type="number">0</expneeded>
+		<featlist>
+			<id-00001>
+				<benefit type="formattedtext">
+					<p>You can shoot or throw ranged weapons at an opponent engaged in melee without taking the standard -4 penalty on your attack roll.</p>
+					<p>
+						<b>Source: </b>Core Rulebook</p>
+				</benefit>
+				<effectlist />
+				<name type="string">Precise Shot</name>
+				<prerequisites type="string">Point-Blank Shot.</prerequisites>
+				<summary type="string">You are adept at firing ranged attacks into melee.</summary>
+				<type type="string">Combat</type>
+			</id-00001>
+			<id-00002>
+				<benefit type="formattedtext">
+					<p>You get a +1 bonus on attack and damage rolls with ranged weapons at ranges of up to 30 feet.</p>
+					<p>
+						<b>Source: </b>Core Rulebook</p>
+				</benefit>
+				<effectlist />
+				<name type="string">Point-Blank Shot</name>
+				<prerequisites type="string">-</prerequisites>
+				<summary type="string">You are especially accurate when making ranged attacks against close targets.</summary>
+				<type type="string">Combat</type>
+			</id-00002>
+			<id-00003>
+				<benefit type="formattedtext">
+					<p>You gain a +1 bonus on all attack rolls you make using the selected weapon.</p>
+				</benefit>
+				<effectlist />
+				<name type="string">Weapon Focus (composite longbow)</name>
+				<prerequisites type="string">Proficiency with selected weapon, base attack bonus +1.</prerequisites>
+				<special type="formattedtext">
+					<p>You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of weapon.</p>
+					<p>
+						<b>Source: </b>Core Rulebook</p>
+				</special>
+				<summary type="string">Choose one type of weapon. You can also choose unarmed strike or grapple (or ray, if you are a spellcaster) as your weapon for the purposes of this feat.</summary>
+				<type type="string">Combat</type>
+			</id-00003>
+			<id-00004>
+				<benefit type="formattedtext">
+					<p>When making a full-attack action with a ranged weapon, you can fire one additional time this round at your highest bonus. All of your attack rolls take a -2 penalty when using Rapid Shot.</p>
+					<p>
+						<b>Source: </b>Core Rulebook</p>
+				</benefit>
+				<effectlist />
+				<name type="string">Rapid Shot</name>
+				<prerequisites type="string">Dex 13, Point-Blank Shot.</prerequisites>
+				<summary type="string">You can make an additional ranged attack.</summary>
+				<type type="string">Combat</type>
+			</id-00004>
+			<id-00005>
+				<benefit type="formattedtext">
+					<p>You can choose to take a -1 penalty on all ranged attack rolls to gain a +2 bonus on all ranged damage rolls. When your base attack bonus reaches +4, and every +4 thereafter, the penalty increases by -1 and the bonus to damage increases by +2. You must choose to use this feat before making an attack roll and its effects last until your next turn. The bonus damage does not apply to touch attacks or effects that do not deal hit point damage.</p>
+					<p>
+						<b>Source: </b>Core Rulebook</p>
+				</benefit>
+				<effectlist />
+				<name type="string">Deadly Aim</name>
+				<prerequisites type="string">Dex 13, base attack bonus +1.</prerequisites>
+				<summary type="string">You can make exceptionally deadly ranged attacks by pinpointing a foe's weak spot, at the expense of making the attack less likely to succeed.</summary>
+				<type type="string">Combat</type>
+			</id-00005>
+			<id-00006>
+				<benefit type="formattedtext">
+					<p>You gain a +2 bonus on all damage rolls you make using the selected weapon.</p>
+				</benefit>
+				<effectlist />
+				<name type="string">Weapon Specialization (composite longbow)</name>
+				<normal type="formattedtext">
+					<p>You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of weapon.</p>
+					<p>
+						<b>Source: </b>Core Rulebook</p>
+				</normal>
+				<prerequisites type="string">Proficiency with selected weapon, Weapon Focus with selected weapon, fighter level 4th.</prerequisites>
+				<special type="formattedtext">
+					<p>
+						<b>After choosing your weapon type, go to the Abilities Tab to the Weapons section.</b>
+					</p>
+					<p>
+						<b>On any weapon of that type, open the details box, under DAMAGE add 2 to the Bonus box. You could also add Weapon Specialization or WS to the properties section as a reminder.</b>
+					</p>
+				</special>
+				<summary type="string">You are skilled at dealing damage with one weapon. Choose one type of weapon (including unarmed strike or grapple) for which you have already selected the Weapon Focus feat. You deal extra damage when using this weapon.</summary>
+				<type type="string">Combat</type>
+			</id-00006>
+			<id-00007>
+				<benefit type="formattedtext">
+					<p>You gain a +1 bonus on attack rolls you make using the selected weapon. This bonus stacks with other bonuses on attack rolls, including those from Weapon Focus.</p>
+				</benefit>
+				<effectlist />
+				<name type="string">Weapon Focus, Greater</name>
+				<normal type="formattedtext">
+					<p>You can gain Greater Weapon Focus multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of weapon.</p>
+					<p>
+						<b>Source: </b>Core Rulebook</p>
+				</normal>
+				<prerequisites type="string">Proficiency with selected weapon, Weapon Focus with selected weapon, 8th-level fighter.</prerequisites>
+				<special type="formattedtext">
+					<p>
+						<b>Choose a weapon you have Weapon Focus on and add it to the name of the feat ** Weapon Focus, Greater (Longsword) **</b>
+					</p>
+					<p>
+						<b>Go to the Actions tab, Weapons. On any weapon of the chosen type, open the details box, under ATTACK add 1 to the Bonus box. You could also add Greater Weapon Focus to the properties section as a reminder.</b>
+					</p>
+				</special>
+				<summary type="string">Choose one type of weapon (including unarmed strike or grapple) for which you have already selected Weapon Focus. You are a master at your chosen weapon.</summary>
+				<type type="string">Combat</type>
+			</id-00007>
+			<id-00008>
+				<benefit type="formattedtext">
+					<p>When making a full-attack action with a bow, your first attack fires two arrows. If the attack hits, both arrows hit. Apply precision-based damage (such as sneak attack) and critical hit damage only once for this attack. Damage bonuses from using a composite bow with a high Strength bonus apply to each arrow, as do other damage bonuses, such as a ranger's favored enemy bonus. Damage reduction and resistances apply separately to each arrow.</p>
+					<p>
+						<b>Source: </b>Core Rulebook</p>
+				</benefit>
+				<effectlist />
+				<name type="string">Manyshot</name>
+				<prerequisites type="string">Dex 17, Point-Blank Shot, Rapid Shot, base attack bonus +6.</prerequisites>
+				<special type="formattedtext">
+					<p>On a full attack, If your first attack hits, do damage as normal (criticals, sneak attack...) and then roll damage again (critical hit will be cleared by the first attack and do not apply sneak attack damage again)</p>
+				</special>
+				<summary type="string">You can fire multiple arrows at a single target.</summary>
+				<type type="string">Combat</type>
+			</id-00008>
+		</featlist>
+		<gender type="string">F</gender>
+		<height type="string">5'1"</height>
+		<heropoint type="number">3</heropoint>
+		<hp>
+			<current type="number">80</current>
+			<nonlethal type="number">0</nonlethal>
+			<temporary type="number">0</temporary>
+			<total type="number">80</total>
+			<wounds type="number">0</wounds>
+		</hp>
+		<initiative>
+			<abilitymod type="number">3</abilitymod>
+			<misc type="number">0</misc>
+			<temporary type="number">0</temporary>
+			<total type="number">4</total>
+		</initiative>
+		<inventorylist>
+			<id-00001>
+				<aura type="string">no aura (nonmagical)</aura>
+				<bonus type="number">0</bonus>
+				<carried type="number">2</carried>
+				<cl type="number">0</cl>
+				<cost type="string">330 gp</cost>
+				<count type="number">1</count>
+				<critical type="string">19-20/x2</critical>
+				<damage type="string">1d8</damage>
+				<damagetype type="string">Slashing</damagetype>
+				<description type="formattedtext">
+					<p>This nonmagical longsword is crafted out of cold iron. As a masterwork weapon, it has a +1 enhancement bonus on attack rolls.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Cold Iron Masterwork Longsword</name>
+				<pfslegal type="string">True</pfslegal>
+				<properties type="string">masterwork, cold iron</properties>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<slot type="string">none</slot>
+				<subtype type="string">Martial One-Handed Melee</subtype>
+				<type type="string">Weapon</type>
+				<weight type="number">4</weight>
+			</id-00001>
+			<id-00002>
+				<carried type="number">2</carried>
+				<count type="number">1</count>
+				<location type="string">belt back</location>
+				<name type="string">morning star</name>
+				<showonminisheet type="number">1</showonminisheet>
+				<weight type="number">0</weight>
+			</id-00002>
+			<id-00003>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">1</carried>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">1 sp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>This consists of two woolen sheets sewn together along the bottom and one side to create a bag for sleeping in. Some have cloth straps along the open side so the bedroll can be tied closed while you are sleeping. It can be rolled and tied into a tight coil for storage or transport. Most people use a blanket with the bedroll to stay warm or provide a ground cushion.</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<location type="string">BACKPACK</location>
+				<locked type="number">1</locked>
+				<name type="string">Bedroll</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Adventuring Gear</subtype>
+				<type type="string">Goods and Services</type>
+				<volume type="number">0</volume>
+				<weight type="number">5</weight>
+				<width type="number">0</width>
+			</id-00003>
+			<id-00004>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">1</carried>
+				<cl type="number">0</cl>
+				<contentscount type="number">2</contentscount>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">2 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>This leather knapsack has one large pocket that closes with a buckled strap and holds about 2 cubic feet of material. Some may have one or more smaller pockets on the sides.</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<locked type="number">1</locked>
+				<name type="string">Backpack (common)</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Adventuring Gear</subtype>
+				<type type="string">Goods and Services</type>
+				<volume type="number">0</volume>
+				<weight type="number">2</weight>
+				<width type="number">0</width>
+			</id-00004>
+			<id-00005>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">1</carried>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">0 gp</cost>
+				<count type="number">20</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>An arrow used as a melee weapon is treated as a light improvised weapon (-4 penalty on attack rolls) and deals damage as a dagger of its size (critical multiplier &#215;2). Arrows come in a leather quiver that holds 20 arrows.</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<locked type="number">1</locked>
+				<name type="string">Arrows</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Ammo</subtype>
+				<type type="string">Goods and Services</type>
+				<volume type="number">0</volume>
+				<weight type="number">0.15</weight>
+				<width type="number">0</width>
+			</id-00005>
+			<id-00006>
+				<bonus type="number">0</bonus>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">2</carried>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">2 gp</cost>
+				<count type="number">1</count>
+				<critical type="string">19-20/x2</critical>
+				<damage type="string">1d4</damage>
+				<damagetype type="string">piercing or slashing</damagetype>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>A dagger is a fighting knife. Its blade is usually less than 1 foot long, and can be curved or straight, with one edge or two. Dagger designs vary widely, and can have many different names (such as a thrusting dagger being called a &#34;dirk&#34;). You get a +2 bonus on Sleight of Hand skill checks made to conceal a dagger on your body.</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<locked type="number">1</locked>
+				<name type="string">Dagger</name>
+				<pfslegal type="string">True</pfslegal>
+				<properties type="string">-</properties>
+				<range type="number">10</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<slot type="string">Armor</slot>
+				<subtype type="string">Simple Light Melee</subtype>
+				<type type="string">Weapon</type>
+				<volume type="number">0</volume>
+				<weight type="number">1</weight>
+				<width type="number">0</width>
+			</id-00006>
+			<id-00007>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">1</carried>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">1 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>This bag is made of an animal bladder or treated leather. It is watertight and holds about 1/2 gallon of liquid. The listed weight is for a waterskin full of water; empty, it weighs about 2 pounds.</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<location type="string">BELT </location>
+				<locked type="number">1</locked>
+				<name type="string">Waterskin</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Adventuring Gear</subtype>
+				<type type="string">Goods and Services</type>
+				<volume type="number">0</volume>
+				<weight type="number">4</weight>
+				<width type="number">0</width>
+			</id-00007>
+			<id-00008>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">1</carried>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">5 sp</cost>
+				<count type="number">7</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>The listed price is for a day's worth of food. This bland food is usually some kind of hard tack, jerky, and dried fruit, though the contents vary from region to region and the race of those creating it. As long as it stays dry, it can go for months without spoiling.</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<location type="string">BACKPACK</location>
+				<locked type="number">1</locked>
+				<name type="string">Trail rations</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Food Drink</subtype>
+				<type type="string">Goods and Services</type>
+				<volume type="number">0</volume>
+				<weight type="number">1</weight>
+				<width type="number">0</width>
+			</id-00008>
+			<id-00009>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">2</carried>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">1 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>An arrow used as a melee weapon is treated as a light improvised weapon (-4 penalty on attack rolls) and deals damage as a dagger of its size (critical multiplier &#215;2). Arrows come in a leather quiver that holds 20 arrows.</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<location type="string">BAckpack (common)</location>
+				<locationshortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00004</recordname>
+				</locationshortcut>
+				<locked type="number">1</locked>
+				<name type="string">Arrows (40)</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Ammo</subtype>
+				<type type="string">Goods and Services</type>
+				<volume type="number">0</volume>
+				<weight type="number">0</weight>
+				<width type="number">0</width>
+			</id-00009>
+			<id-00010>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">1</carried>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">1 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>This small grappling hook is designed to be tied to a silk rope and fired from a bow. When fired, it has a range increment of 30 feet. An equivalent item exists for crossbows.</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<location type="string">Backpack (common)</location>
+				<locationshortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00004</recordname>
+				</locationshortcut>
+				<locked type="number">1</locked>
+				<name type="string">Arrow (grappling)</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Adventuring Gear</subtype>
+				<type type="string">Goods and Services</type>
+				<volume type="number">0</volume>
+				<weight type="number">0</weight>
+				<width type="number">0</width>
+			</id-00010>
+			<id-00011>
+				<aura type="string">moderate transmutation</aura>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">1</carried>
+				<charges type="number">0</charges>
+				<cl type="number">8</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">4,000 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>This belt has a large silver buckle, usually depicting the image of a tiger. The belt grants the wearer an enhancement bonus to Dexterity of +2, +4, or +6. Treat this as a temporary ability bonus for the first 24 hours the belt is worn.</p>
+				</description>
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<locked type="number">1</locked>
+				<max_charges type="number">0</max_charges>
+				<name type="string">Belt of Incredible Dexterity +2</name>
+				<pfslegal type="string">True</pfslegal>
+				<prerequisites type="string">Craft Wondrous Item, cat's grace</prerequisites>
+				<showonminisheet type="number">1</showonminisheet>
+				<slot type="string">belt</slot>
+				<spell_caster_level type="string">item_caster_level</spell_caster_level>
+				<spells />
+				<subtype type="string">Magic Wondrous Item</subtype>
+				<type type="string">Magic Wondrous Item</type>
+				<volume type="number">0</volume>
+				<weight type="number">1</weight>
+				<width type="number">0</width>
+			</id-00011>
+			<id-00012>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">2</carried>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">2 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>These arrows have rounded wooden tips that deal bludgeoning damage rather than piercing. An archer can use a blunt arrow to deal nonlethal damage (at the normal -4 attack penalty for using a lethal weapon to deal nonlethal damage).</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<location type="string">QUIVER</location>
+				<locationshortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00013</recordname>
+				</locationshortcut>
+				<locked type="number">1</locked>
+				<name type="string">Blunt arrows (40)</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Ammo</subtype>
+				<type type="string">Goods and Services</type>
+				<volume type="number">0</volume>
+				<weight type="number">3</weight>
+				<width type="number">0</width>
+			</id-00012>
+			<id-00013>
+				<carried type="number">1</carried>
+				<contentscount type="number">1</contentscount>
+				<contentsvolume type="number">0</contentsvolume>
+				<count type="number">1</count>
+				<extraplanarcontents type="number">0.15</extraplanarcontents>
+				<name type="string">quiver</name>
+				<showonminisheet type="number">1</showonminisheet>
+				<weight type="number">0</weight>
+			</id-00013>
+			<id-00014>
+				<ac type="number">0</ac>
+				<bonus type="number">0</bonus>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">2</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<combobox_ability_1 type="string">None</combobox_ability_1>
+				<combobox_ability_2 type="string">None</combobox_ability_2>
+				<combobox_bonus type="string">None</combobox_bonus>
+				<combobox_material type="string">Cold iron</combobox_material>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">gp</cost>
+				<count type="number">1</count>
+				<damagetype type="string">cold iron</damagetype>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>An arrow used as a melee weapon is treated as a light improvised weapon (-4 penalty on attack rolls) and deals damage as a dagger of its size (critical multiplier x2). Arrows come in a leather quiver that holds 20 arrows.</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<location type="string">quiver</location>
+				<locationshortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00013</recordname>
+				</locationshortcut>
+				<locked type="number">1</locked>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Cold iron arrows (5)</name>
+				<nonid_name type="string">Unidentified arrows (5)</nonid_name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spellfailure type="number">0</spellfailure>
+				<subtype type="string">Ammunition</subtype>
+				<type type="string">Weapon</type>
+				<volume type="number">0</volume>
+				<weight type="number">3</weight>
+				<width type="number">0</width>
+			</id-00014>
+			<id-00015>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">2</carried>
+				<cl type="number">0</cl>
+				<contentscount type="number">7</contentscount>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">1 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>A typical leather or cloth belt pouch has a leather cord to cinch it shut and another to tie it to your belt. It is large enough to hold 100-200 coins or two apples.</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">12.3</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<locked type="number">1</locked>
+				<name type="string">Belt pouch</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Adventuring Gear</subtype>
+				<type type="string">Goods and Services</type>
+				<volume type="number">0</volume>
+				<weight type="number">0</weight>
+				<width type="number">0</width>
+			</id-00015>
+			<id-00016>
+				<ac type="number">0</ac>
+				<bonus type="number">0</bonus>
+				<carried type="number">2</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<combobox_ability_1 type="string">None</combobox_ability_1>
+				<combobox_ability_2 type="string">None</combobox_ability_2>
+				<combobox_bonus type="string">None</combobox_bonus>
+				<combobox_material type="string">Cold iron</combobox_material>
+				<cost type="string">gp</cost>
+				<count type="number">1</count>
+				<damagetype type="string">cold iron</damagetype>
+				<description type="formattedtext">
+					<p>An arrow used as a melee weapon is treated as a light improvised weapon (-4 penalty on attack rolls) and deals damage as a dagger of its size (critical multiplier x2). Arrows come in a leather quiver that holds 20 arrows.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<location type="string">quiver</location>
+				<locationshortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00013</recordname>
+				</locationshortcut>
+				<locked type="number">1</locked>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Cold iron arrows (5)</name>
+				<nonid_name type="string">Unidentified arrows (5)</nonid_name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spellfailure type="number">0</spellfailure>
+				<subtype type="string">Ammunition</subtype>
+				<type type="string">Weapon</type>
+				<weight type="number">3</weight>
+			</id-00016>
+			<id-00017>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">1</carried>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">1 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>Lighting a torch with a flint and steel is a full-round action. Lighting any other fire with them takes at least that long.</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<location type="string">BELT POUCH</location>
+				<locationshortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00015</recordname>
+				</locationshortcut>
+				<locked type="number">1</locked>
+				<name type="string">Flint and steel</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Adventuring Gear</subtype>
+				<type type="string">Goods and Services</type>
+				<volume type="number">0</volume>
+				<weight type="number">0</weight>
+				<width type="number">0</width>
+			</id-00017>
+			<id-00018>
+				<carried type="number">1</carried>
+				<cost type="string">5050.65 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>A standard coin weighs about a third of an ounce (50 to the pound).</p>
+				</description>
+				<location type="string">BELT pouch</location>
+				<locationshortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00015</recordname>
+				</locationshortcut>
+				<name type="string">Coins</name>
+				<showonminisheet type="number">1</showonminisheet>
+				<type type="string">Wealth and Money</type>
+				<weight type="number">10.3</weight>
+			</id-00018>
+			<id-00019>
+				<ac type="number">0</ac>
+				<bonus type="number">0</bonus>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">1</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>The key opens the bronze chest in area B25.</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">0</isidentified>
+				<length type="number">0</length>
+				<location type="string">Backpack (common)</location>
+				<locationshortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00004</recordname>
+				</locationshortcut>
+				<locked type="number">0</locked>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Brass Key</name>
+				<nonid_name type="string">Brass Key</nonid_name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spellfailure type="number">0</spellfailure>
+				<type type="string">Key</type>
+				<volume type="number">0</volume>
+				<weight type="number">0</weight>
+				<width type="number">0</width>
+			</id-00019>
+			<id-00020>
+				<carried type="number">1</carried>
+				<cl type="number">3</cl>
+				<cost type="string">300 gp</cost>
+				<count type="number">1</count>
+				<isidentified type="number">1</isidentified>
+				<location type="string">BELT POUCH</location>
+				<locationshortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00015</recordname>
+				</locationshortcut>
+				<locked type="number">1</locked>
+				<name type="string">Potion (darkvision)</name>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Level 2</subtype>
+				<type type="string">Potion</type>
+				<weight type="number">0</weight>
+			</id-00020>
+			<id-00021>
+				<aura type="string">strong universal</aura>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">2</carried>
+				<cl type="number">12</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">75 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>This item is merely a burned out, dull gray <i>ioun stone </i>with a <i>continual flame </i>spell cast upon it. It retains the ability to float and orbit, and allows the bearer to carry light and still have his hands free. It may be in any crystalline shape common to <i>ioun stones </i>(ellipsoid, prism, sphere, and so on).</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<location type="string">belt</location>
+				<locked type="number">1</locked>
+				<name type="string">Ioun Torch</name>
+				<pfslegal type="string">True</pfslegal>
+				<prerequisites type="string">Craft Wondrous Item, continual flame, creator must be 12th level</prerequisites>
+				<showonminisheet type="number">1</showonminisheet>
+				<slot type="string">none</slot>
+				<subtype type="string">Magic Wondrous Item</subtype>
+				<type type="string">Magic Wondrous Item</type>
+				<volume type="number">0</volume>
+				<weight type="number">0</weight>
+				<width type="number">0</width>
+			</id-00021>
+			<id-00022>
+				<ac type="number">0</ac>
+				<bonus type="number">0</bonus>
+				<carried type="number">1</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<cost type="string">2 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>An arrow used as a melee weapon is treated as a light improvised weapon (-4 penalty on attack rolls) and deals damage as a dagger of its size (critical multiplier x2).</p>
+					<p>Arrows come in a leather quiver that holds 20 arrows.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<location type="string">QUIVER</location>
+				<locationshortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00013</recordname>
+				</locationshortcut>
+				<locked type="number">1</locked>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Arrows Cold Iron (10)</name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spellfailure type="number">0</spellfailure>
+				<subtype type="string">Ammunition</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">0.15</weight>
+			</id-00022>
+			<id-00023>
+				<ac type="number">4</ac>
+				<aura type="string">no aura (nonmagical)</aura>
+				<bonus type="number">0</bonus>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">2</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">1,100 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>This extremely light chain shirt is made of very fine mithral links. The armor has an arcane spell failure chance of 10%, a maximum Dexterity bonus of +6, and no armor check penalty. It is considered light armor.</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<locked type="number">1</locked>
+				<maxstatbonus type="number">6</maxstatbonus>
+				<name type="string">Mithral Shirt</name>
+				<pfslegal type="string">True</pfslegal>
+				<properties type="string">-</properties>
+				<showonminisheet type="number">1</showonminisheet>
+				<slot type="string">armor</slot>
+				<speed20 type="number">20</speed20>
+				<speed30 type="number">30</speed30>
+				<spellfailure type="number">10</spellfailure>
+				<subtype type="string">Light</subtype>
+				<type type="string">Armor</type>
+				<volume type="number">0</volume>
+				<weight type="number">10</weight>
+				<width type="number">0</width>
+			</id-00023>
+			<id-00024>
+				<ac type="number">0</ac>
+				<bonus type="number">0</bonus>
+				<carried type="number">1</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<cost type="string">35 gp</cost>
+				<count type="number">1</count>
+				<isidentified type="number">1</isidentified>
+				<location type="string">BACKPACK</location>
+				<locked type="number">1</locked>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Silver Hand Mirror</name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spellfailure type="number">0</spellfailure>
+				<type type="string">Equipment</type>
+				<weight type="number">0</weight>
+			</id-00024>
+			<id-00025>
+				<ac type="number">0</ac>
+				<aura type="string">Varies</aura>
+				<bonus type="number">0</bonus>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">1</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">Varies</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>A potion is a magic liquid that produces its effect when imbibed. Potions vary incredibly in appearance. Magic oils are similar to potions, except that oils are applied externally rather than imbibed. A potion or oil can be used only once. It can duplicate the effect of a spell of up to 3rd level that has a casting time of less than 1 minute and targets one or more creatures or objects</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<location type="string">BACKPACK</location>
+				<locked type="number">1</locked>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Potion Of Darkvision</name>
+				<nonid_name type="string">Magic Potion</nonid_name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spellfailure type="number">0</spellfailure>
+				<type type="string">Potion</type>
+				<volume type="number">0</volume>
+				<weight type="number">0</weight>
+				<width type="number">0</width>
+			</id-00025>
+			<id-00026>
+				<carried type="number">1</carried>
+				<cost type="string">25 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>Holy water damages undead creatures and evil outsiders almost as if it were acid. A flask of holy water can be thrown as a splash weapon.</p>
+					<p>Treat this attack as a ranged touch attack with a range increment of 10 feet. A flask breaks if thrown against the body of a corporeal creature, but to use it against an incorporeal creature, you must open the flask and pour the holy water out onto the target. Thus, you can douse an incorporeal creature with holy water only if you are adjacent to it. Doing so is a ranged touch attack that does not provoke attacks of opportunity.</p>
+					<p>A direct hit by a flask of holy water deals 2d4 points of damage to an undead creature or an evil outsider. Each such creature within 5 feet of the point where the flask hits takes 1 point of damage from the splash.</p>
+					<p>Temples to good deities sell holy water at cost (making no profit). Holy water is made using the <i>bless water </i>spell.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<location type="string">BELT POUCH</location>
+				<locationshortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00015</recordname>
+				</locationshortcut>
+				<locked type="number">1</locked>
+				<name type="string">Holy water</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Alchemical Weapons</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">1</weight>
+			</id-00026>
+			<id-00027>
+				<carried type="number">1</carried>
+				<cost type="string">1 gp</cost>
+				<count type="number">0</count>
+				<description type="formattedtext">
+					<p>An arrow used as a melee weapon is treated as a light improvised weapon (-4 penalty on attack rolls) and deals damage as a dagger of its size (critical multiplier &#215;2). Arrows come in a leather quiver that holds 20 arrows.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<location type="string">QUIVER</location>
+				<locationshortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00013</recordname>
+				</locationshortcut>
+				<locked type="number">1</locked>
+				<name type="string">Arrows (20)</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Ammo</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">0</weight>
+			</id-00027>
+			<id-00028>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">0</carried>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">1 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>This set of clothes consists of boots, a wool skirt or breeches, a sturdy belt, a shirt (perhaps with a vest or jacket), and an ample cloak with a hood.</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<location type="string">BACKPACK</location>
+				<locked type="number">1</locked>
+				<name type="string">Traveler's outfit</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Clothing</subtype>
+				<type type="string">Goods and Services</type>
+				<volume type="number">0</volume>
+				<weight type="number">0</weight>
+				<width type="number">0</width>
+			</id-00028>
+			<id-00029>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">2</carried>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">1 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>A holy symbol focuses positive energy and is used by good clerics and paladins (or by neutral clerics who want to cast good spells or channel positive energy). Each religion has its own holy symbol.</p>
+					<p>
+						<i>Unholy Symbols </i>: An unholy symbol is like a holy symbol except that it focuses negative energy and is used by evil clerics (or by neutral clerics who want to cast evil spells or channel negative energy).</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<locked type="number">1</locked>
+				<name type="string">Holy symbol (wooden) (Nethys)</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Tools</subtype>
+				<type type="string">Goods and Services</type>
+				<volume type="number">0</volume>
+				<weight type="number">0</weight>
+				<width type="number">0</width>
+			</id-00029>
+			<id-00030>
+				<bonus type="number">0</bonus>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">2</carried>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">3 gp</cost>
+				<count type="number">10</count>
+				<damagetype type="string">adamantine</damagetype>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>An arrow used as a melee weapon is treated as a light improvised weapon (-4 penalty on attack rolls) and deals damage as a dagger of its size (critical multiplier &#215;2). Arrows come in a leather quiver that holds 20 arrows.</p>
+				</description>
+				<effectlist>
+					<id-00001>
+						<actiononly type="number">0</actiononly>
+						<effect type="string">IF: CUSTOM( Attack); ATK: 0 ranged; DMG: 0</effect>
+						<effect_description type="string">[IF: CUSTOM( Attack); ATK: 0 ranged; DMG: 0]</effect_description>
+						<name type="string">Adamantine Arrows</name>
+					</id-00001>
+				</effectlist>
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<location type="string">quiver</location>
+				<locationshortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00013</recordname>
+				</locationshortcut>
+				<locked type="number">1</locked>
+				<name type="string">Adamantine Arrows</name>
+				<nonid_name type="string">Unidentified arrows (20)</nonid_name>
+				<pfslegal type="string">True</pfslegal>
+				<properties type="string">adamantine, masterwork</properties>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<size type="string">Medium</size>
+				<substance type="string">Adamantine</substance>
+				<subtype type="string">Ammo</subtype>
+				<type type="string">Goods and Services</type>
+				<volume type="number">0</volume>
+				<weight type="number">0.15</weight>
+				<width type="number">0</width>
+			</id-00030>
+			<id-00031>
+				<carried type="number">1</carried>
+				<cl type="number">3</cl>
+				<cost type="string">300 gp</cost>
+				<count type="number">1</count>
+				<isidentified type="number">1</isidentified>
+				<location type="string">belt pouch</location>
+				<locationshortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00015</recordname>
+				</locationshortcut>
+				<locked type="number">1</locked>
+				<name type="string">Potion (cure moderate wounds)</name>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Level 2</subtype>
+				<type type="string">Potion</type>
+				<weight type="number">0</weight>
+			</id-00031>
+			<id-00032>
+				<aura type="string">faint transmutation</aura>
+				<bonus type="number">1</bonus>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">1</carried>
+				<charges type="number">0</charges>
+				<cl type="number">3</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">3400 gp</cost>
+				<count type="number">1</count>
+				<critical type="string">x3</critical>
+				<damage type="string">1d8</damage>
+				<damagetype type="string">piercing, magic</damagetype>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>You need at least two hands to use a bow, regardless of its size. You can use a composite longbow while mounted. All composite bows are made with a particular strength rating (that is, each requires a minimum Strength modifier to use it with proficiency). If your Strength modifier is less than the strength rating of the composite bow, you can't effectively use it, so you take a -2 penalty on attacks with it. The default composite longbow requires a Strength modifier of +0 or higher to use with proficiency. A composite longbow can be made with a high strength rating to take advantage of an aboveaverage Strength score; this feature allows you to add your Strength modifier on damage rolls, up to the maximum bonus indicated for the bow. Each point of Strength bonus granted by the bow adds 100 gp to its cost. If you have a negative modifier due to low Strength, apply it to damage rolls when you use a composite longbow. A composite longbow fires arrows.</p>
+					<p>For the purposes of Weapon Proficiency and similar feats, a composite longbow is treated as if it were a longbow.</p>
+				</description>
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<locked type="number">1</locked>
+				<max_charges type="number">1</max_charges>
+				<name type="string">+1 Adaptive Composite Longbow</name>
+				<nonid_name type="string">Unidentified composite longbow</nonid_name>
+				<pfslegal type="string">True</pfslegal>
+				<properties type="string">Adaptive</properties>
+				<range type="number">110</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<size type="string">medium</size>
+				<slot type="string">Armor</slot>
+				<spell_caster_level type="string">item_caster_level</spell_caster_level>
+				<spells />
+				<substance type="string">None</substance>
+				<subtype type="string">Martial Ranged</subtype>
+				<type type="string">Weapon</type>
+				<volume type="number">0</volume>
+				<weight type="number">3</weight>
+				<width type="number">0</width>
+			</id-00032>
+			<id-00033>
+				<ac type="number">0</ac>
+				<aura type="string">faint abjuration</aura>
+				<bonus type="number">0</bonus>
+				<carried type="number">2</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">5</cl>
+				<cost type="string">1,000 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>
+						<b>Aura </b>faint abjuration; <b>CL </b>5th <b>Slot </b>shoulders; <b>Price </b>1,000 gp (+1), 4,000 gp (+2), 9,000 gp (+3), 16,000 gp (+4), 25,000 gp (+5); <b>Weight </b>1 lb.</p>
+					<p>
+						<b>DESCRIPTION</b>
+					</p>
+					<p>Flecks of silver or steel are often sown amid the fabric of these magical cloaks. This garment offers magic protection in the form of a +1 to +5 resistance bonus on all saving throws (Fortitude, Reflex, and Will).</p>
+					<p>
+						<b>CONSTRUCTION REQUIREMENTS</b>
+					</p>
+					<p>Craft Wondrous Item, resistance, creator's caster level must be at least three times the cloak's bonus; <b>Cost </b>500 gp (+1), 2,000 gp (+2), 4,500 gp (+3), 8,000 gp (+4), 12,500 gp (+5)</p>
+					<p>
+						<b>Pathfinder Roleplaying Game: Ultimate Equipment (OGL)</b>
+					</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Cloak of Resistance +1</name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spellfailure type="number">0</spellfailure>
+				<subtype type="string">Slot shoulders</subtype>
+				<type type="string">Equipment</type>
+				<weight type="number">1</weight>
+			</id-00033>
+			<id-00034>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">2</carried>
+				<charges type="number">0</charges>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">1000 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<linklist>
+						<link class="spelldesc" recordname="spelldesc.endureelements@PFRPG - Spellbook Extended">Spell: Endure Elements [Y]</link>
+					</linklist>
+				</description>
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<length type="number">0</length>
+				<location type="string">hand</location>
+				<locked type="number">1</locked>
+				<max_charges type="number">0</max_charges>
+				<name type="string">Ring of Endure Elements</name>
+				<showonminisheet type="number">1</showonminisheet>
+				<spell_caster_level type="string">item_caster_level</spell_caster_level>
+				<spells />
+				<volume type="number">0</volume>
+				<weight type="number">0</weight>
+				<width type="number">0</width>
+			</id-00034>
+			<id-00035>
+				<ac type="number">0</ac>
+				<bonus type="number">0</bonus>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">1</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">20 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>You can throw a flask of alchemist's fire as a splash weapon. Treat this attack as a ranged touch attack with a range increment of 10 feet.</p>
+					<p>A direct hit deals 1d6 points of fire damage. Every creature within 5 feet of the point where the flask hits takes 1 point of fire damage from the splash. On the round following a direct hit, the target takes an additional 1d6 points of damage. If desired, the target can use a full-round action to attempt to extinguish the flames before taking this additional damage. Extinguishing the flames requires a DC 15 Reflex save. Rolling on the ground provides the target a +2 bonus on the save. Leaping into a lake or magically extinguishing the flames automatically smothers the fire.</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<location type="string">belt pouch</location>
+				<locationshortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00015</recordname>
+				</locationshortcut>
+				<locked type="number">1</locked>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Alchemist's fire (flask)</name>
+				<nonid_name type="string">flask</nonid_name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spellfailure type="number">0</spellfailure>
+				<subtype type="string">Special Substances and Items</subtype>
+				<type type="string">Goods and Services</type>
+				<volume type="number">0</volume>
+				<weight type="number">1</weight>
+				<width type="number">0</width>
+			</id-00035>
+			<id-00036>
+				<ac type="number">0</ac>
+				<bonus type="number">0</bonus>
+				<carried type="number">1</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<cost type="string">300 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>A potion is a magic liquid that produces its effect when imbibed. A potion can be used only once.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<location type="string">belt pouch</location>
+				<locationshortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00015</recordname>
+				</locationshortcut>
+				<locked type="number">1</locked>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Potion (Cure Moderate Wounds)</name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spellfailure type="number">0</spellfailure>
+				<type type="string">Potion</type>
+				<weight type="number">0</weight>
+			</id-00036>
+			<id-00037>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">1</carried>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">1 cp</cost>
+				<count type="number">2</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>A torch burns for 1 hour, shedding normal light in a 20-foot radius and increasing the light level by one step for an additional 20 feet beyond that area (darkness becomes dim light and dim light becomes normal light). A torch does not increase the light level in normal light or bright light. If a torch is used in combat, treat it as a one-handed improvised weapon that deals bludgeoning damage equal to that of a gauntlet of its size, plus 1 point of fire damage.</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<locked type="number">1</locked>
+				<name type="string">Torch </name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Adventuring Gear</subtype>
+				<type type="string">Goods and Services</type>
+				<volume type="number">0</volume>
+				<weight type="number">0</weight>
+				<width type="number">0</width>
+			</id-00037>
+			<id-00038>
+				<aura type="string">faint transmutation</aura>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">1</carried>
+				<charges type="number">0</charges>
+				<cl type="number">4</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">5,000 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>These wristbands appear similar to <i>greater bracers of archery </i>, though they are typically constructed of lighter material. They function as <i>greater bracers of archery </i>, except they grant a +1 competence bonus on attack rolls and no bonus on damage rolls.</p>
+				</description>
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<locked type="number">1</locked>
+				<max_charges type="number">0</max_charges>
+				<name type="string">Bracers of Archery, Lesser</name>
+				<pfslegal type="string">True</pfslegal>
+				<prerequisites type="string">Craft Magic Arms and Armor, Craft Wondrous Item, crafter must be proficient with a longbow or shortbow</prerequisites>
+				<showonminisheet type="number">1</showonminisheet>
+				<slot type="string">wrists</slot>
+				<spell_caster_level type="string">item_caster_level</spell_caster_level>
+				<spells />
+				<subtype type="string">Magic Wondrous Item</subtype>
+				<type type="string">Magic Wondrous Item</type>
+				<volume type="number">0</volume>
+				<weight type="number">1</weight>
+				<width type="number">0</width>
+			</id-00038>
+		</inventorylist>
+		<itemspellset />
+		<languagelist>
+			<id-00001>
+				<name type="string">Common</name>
+			</id-00001>
+			<id-00002 />
+		</languagelist>
+		<level type="number">8</level>
+		<livehp>
+			<ability type="number">24</ability>
+			<abilitycycler type="string">constitution</abilitycycler>
+			<effects type="number">0</effects>
+			<feats type="number">0</feats>
+			<misc type="number">4</misc>
+			<rolled type="number">52</rolled>
+			<total type="number">80</total>
+		</livehp>
+		<locked type="number">1</locked>
+		<name type="string">Reichelle Marthot- fighter</name>
+		<notes type="string">Erastil for hunting farming etc likes a longbow tomb of ackatempe.. \nget potion of healing??</notes>
+		<notes_main type="formattedtext">
+			<p>18 yr old hilbilly brat. Can shoot over shoulder and hunted for familly. Pelts paid for her bow and armor. She figures she can get riches and buy her parent's house. big family. Felt loved and connection. Older kid, but not oldest.</p>
+		</notes_main>
+		<otherspellset>
+			<id-00001>
+				<availablelevel0 type="number">5</availablelevel0>
+				<availablelevel1 type="number">0</availablelevel1>
+				<availablelevel2 type="number">0</availablelevel2>
+				<availablelevel3 type="number">0</availablelevel3>
+				<availablelevel4 type="number">0</availablelevel4>
+				<availablelevel5 type="number">0</availablelevel5>
+				<availablelevel6 type="number">0</availablelevel6>
+				<availablelevel7 type="number">0</availablelevel7>
+				<availablelevel8 type="number">0</availablelevel8>
+				<availablelevel9 type="number">0</availablelevel9>
+				<castertype type="string">spontaneous</castertype>
+				<cc>
+					<misc type="number">0</misc>
+				</cc>
+				<cl type="number">3</cl>
+				<dc>
+					<abilitymod type="number">0</abilitymod>
+					<misc type="number">0</misc>
+					<total type="number">10</total>
+				</dc>
+				<label type="string">Personal Effects</label>
+				<levels>
+					<level0>
+						<level type="number">0</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells>
+							<id-00001>
+								<actions>
+									<id-00001>
+										<dmaxstat type="number">0</dmaxstat>
+										<durdicestatmax type="number">0</durdicestatmax>
+										<durmod type="number">1</durmod>
+										<durmult type="number">1</durmult>
+										<label type="string">Rapid Shot; ATK: -2</label>
+										<order type="number">1</order>
+										<targeting type="string">self</targeting>
+										<type type="string">effect</type>
+									</id-00001>
+								</actions>
+								<cast type="number">0</cast>
+								<cost type="number">0</cost>
+								<linkedspells />
+								<name type="string">Rapid Shot</name>
+								<prepared type="number">1</prepared>
+							</id-00001>
+							<id-00002>
+								<actions>
+									<id-00001>
+										<dmaxstat type="number">0</dmaxstat>
+										<durdicestatmax type="number">0</durdicestatmax>
+										<durmod type="number">0</durmod>
+										<durmult type="number">1</durmult>
+										<label type="string">Deadly Aim;ATK:-1 [-QBAB], ranged;DMG:2 [QBAB] [QBAB], ranged</label>
+										<order type="number">1</order>
+										<targeting type="string">self</targeting>
+										<type type="string">effect</type>
+									</id-00001>
+								</actions>
+								<cast type="number">0</cast>
+								<cost type="number">0</cost>
+								<description type="string">You can choose to take a -1 penalty on all ranged attack rolls to gain a +2 bonus on all ranged damage rolls. When your base attack bonus reaches +4, and every +4 thereafter, the penalty increases by -1 and the bonus to damage increases by +2. You must choose to use this feat before making an attack roll and its effects last until your next turn. The bonus damage does not apply to touch attacks or effects that do not deal hit point damage.</description>
+								<description_full type="formattedtext">
+									<p>You can choose to take a -1 penalty on all ranged attack rolls to gain a +2 bonus on all ranged damage rolls. When your base attack bonus reaches +4, and every +4 thereafter, the penalty increases by -1 and the bonus to damage increases by +2. You must choose to use this feat before making an attack roll and its effects last until your next turn. The bonus damage does not apply to touch attacks or effects that do not deal hit point damage.</p>
+								</description_full>
+								<linkedspells />
+								<name type="string">Deadly Aim</name>
+								<prepared type="number">1</prepared>
+							</id-00002>
+							<id-00004>
+								<actions>
+									<id-00001>
+										<dmaxstat type="number">0</dmaxstat>
+										<durdicestatmax type="number">0</durdicestatmax>
+										<durmod type="number">1</durmod>
+										<durmult type="number">1</durmult>
+										<label type="string">Trick Shot (Sunder); CMB: -4</label>
+										<order type="number">1</order>
+										<targeting type="string">self</targeting>
+										<type type="string">effect</type>
+									</id-00001>
+								</actions>
+								<cast type="number">0</cast>
+								<cost type="number">0</cost>
+								<linkedspells />
+								<name type="string">Trick Shot Sunder</name>
+								<prepared type="number">1</prepared>
+							</id-00004>
+						</spells>
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level0>
+					<level1>
+						<level type="number">1</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level1>
+					<level2>
+						<level type="number">2</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level2>
+					<level3>
+						<level type="number">3</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level3>
+					<level4>
+						<level type="number">4</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level4>
+					<level5>
+						<level type="number">5</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level5>
+					<level6>
+						<level type="number">6</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level6>
+					<level7>
+						<level type="number">7</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level7>
+					<level8>
+						<level type="number">8</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level8>
+					<level9>
+						<level type="number">9</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level9>
+				</levels>
+				<points type="number">0</points>
+				<pointsused type="number">0</pointsused>
+				<sp type="number">0</sp>
+			</id-00001>
+		</otherspellset>
+		<portrait type="token">tokens/Human Fighter female.webp@SWKARTHEROICCHARSF1</portrait>
+		<proficiencylist>
+			<id-00001>
+				<name type="string">Weapon: simple, martial</name>
+			</id-00001>
+			<id-00002>
+				<name type="string">Armor: all, shields (including tower shields)</name>
+			</id-00002>
+		</proficiencylist>
+		<race type="string">Human</race>
+		<racelink type="windowreference">
+			<class>referencerace</class>
+			<recordname>reference.races.human@PFRPG - Races</recordname>
+		</racelink>
+		<saves>
+			<fortitude>
+				<abilitymod type="number">3</abilitymod>
+				<base type="number">6</base>
+				<misc type="number">1</misc>
+				<temporary type="number">0</temporary>
+				<total type="number">10</total>
+			</fortitude>
+			<reflex>
+				<abilitymod type="number">3</abilitymod>
+				<base type="number">2</base>
+				<misc type="number">1</misc>
+				<temporary type="number">0</temporary>
+				<total type="number">7</total>
+			</reflex>
+			<will>
+				<abilitymod type="number">1</abilitymod>
+				<base type="number">2</base>
+				<misc type="number">1</misc>
+				<temporary type="number">0</temporary>
+				<total type="number">4</total>
+			</will>
+		</saves>
+		<size type="string">Medium</size>
+		<skilllist>
+			<id-00001>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Intimidate</label>
+				<misc type="number">0</misc>
+				<ranks type="number">1</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">2</stat>
+				<state type="number">1</state>
+				<statname type="string">charisma</statname>
+				<total type="number">6</total>
+			</id-00001>
+			<id-00002>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Climb</label>
+				<misc type="number">0</misc>
+				<ranks type="number">1</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">strength</statname>
+				<total type="number">7</total>
+			</id-00002>
+			<id-00003>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Escape Artist</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">0</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">3</total>
+			</id-00003>
+			<id-00004>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Diplomacy</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">2</stat>
+				<state type="number">0</state>
+				<statname type="string">charisma</statname>
+				<total type="number">2</total>
+			</id-00004>
+			<id-00005>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Perception</label>
+				<misc type="number">0</misc>
+				<ranks type="number">6</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">1</stat>
+				<state type="number">0</state>
+				<statname type="string">wisdom</statname>
+				<total type="number">7</total>
+			</id-00005>
+			<id-00006>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Fly</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">0</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">3</total>
+			</id-00006>
+			<id-00007>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Disable Device</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">0</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">0</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">3</total>
+			</id-00007>
+			<id-00008>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Acrobatics</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">0</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">3</total>
+			</id-00008>
+			<id-00009>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Use Magic Device</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">0</showonminisheet>
+				<stat type="number">2</stat>
+				<state type="number">0</state>
+				<statname type="string">charisma</statname>
+				<total type="number">2</total>
+			</id-00009>
+			<id-00010>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Handle Animal</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">0</showonminisheet>
+				<stat type="number">2</stat>
+				<state type="number">1</state>
+				<statname type="string">charisma</statname>
+				<total type="number">2</total>
+			</id-00010>
+			<id-00011>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Swim</label>
+				<misc type="number">0</misc>
+				<ranks type="number">1</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">strength</statname>
+				<total type="number">7</total>
+			</id-00011>
+			<id-00012>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Sleight of Hand</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">0</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">3</total>
+			</id-00012>
+			<id-00013>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Survival</label>
+				<misc type="number">0</misc>
+				<ranks type="number">10</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">1</stat>
+				<state type="number">1</state>
+				<statname type="string">wisdom</statname>
+				<total type="number">14</total>
+			</id-00013>
+			<id-00014>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Appraise</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">0</stat>
+				<state type="number">0</state>
+				<statname type="string">intelligence</statname>
+				<total type="number">0</total>
+			</id-00014>
+			<id-00015>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Linguistics</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">0</showonminisheet>
+				<stat type="number">0</stat>
+				<state type="number">0</state>
+				<statname type="string">intelligence</statname>
+				<total type="number">0</total>
+			</id-00015>
+			<id-00016>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Bluff</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">2</stat>
+				<state type="number">0</state>
+				<statname type="string">charisma</statname>
+				<total type="number">2</total>
+			</id-00016>
+			<id-00017>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Disguise</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">2</stat>
+				<state type="number">0</state>
+				<statname type="string">charisma</statname>
+				<total type="number">2</total>
+			</id-00017>
+			<id-00018>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Sense Motive</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">1</stat>
+				<state type="number">0</state>
+				<statname type="string">wisdom</statname>
+				<total type="number">1</total>
+			</id-00018>
+			<id-00019>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Ride</label>
+				<misc type="number">0</misc>
+				<ranks type="number">1</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">7</total>
+			</id-00019>
+			<id-00020>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Stealth</label>
+				<misc type="number">0</misc>
+				<ranks type="number">2</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">0</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">5</total>
+			</id-00020>
+			<id-00021>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Heal</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">1</stat>
+				<state type="number">0</state>
+				<statname type="string">wisdom</statname>
+				<total type="number">1</total>
+			</id-00021>
+			<id-00022>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Spellcraft</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">0</showonminisheet>
+				<stat type="number">0</stat>
+				<state type="number">0</state>
+				<statname type="string">intelligence</statname>
+				<total type="number">0</total>
+			</id-00022>
+			<id-00023>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Craft</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">0</stat>
+				<state type="number">1</state>
+				<statname type="string">intelligence</statname>
+				<total type="number">0</total>
+			</id-00023>
+			<id-00024>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Knowledge</label>
+				<misc type="number">0</misc>
+				<ranks type="number">1</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">0</stat>
+				<state type="number">1</state>
+				<statname type="string">intelligence</statname>
+				<sublabel type="string">Dungeoneering</sublabel>
+				<total type="number">4</total>
+			</id-00024>
+			<id-00025>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Knowledge</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">0</stat>
+				<state type="number">1</state>
+				<statname type="string">intelligence</statname>
+				<sublabel type="string">Engineering</sublabel>
+				<total type="number">0</total>
+			</id-00025>
+			<id-00026>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Profession</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">1</stat>
+				<state type="number">1</state>
+				<statname type="string">wisdom</statname>
+				<total type="number">1</total>
+			</id-00026>
+			<id-00027>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Knowledge</label>
+				<misc type="number">0</misc>
+				<ranks type="number">1</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">0</stat>
+				<state type="number">1</state>
+				<statname type="string">intelligence</statname>
+				<sublabel type="string">nature</sublabel>
+				<total type="number">4</total>
+			</id-00027>
+		</skilllist>
+		<skillpoints>
+			<spent type="number">24</spent>
+		</skillpoints>
+		<specialabilitylist>
+			<id-00001>
+				<effectlist />
+				<level type="number">1</level>
+				<locked type="number">1</locked>
+				<name type="string">Bonus feat (5x)</name>
+				<source type="string">Fighter (Archer)</source>
+				<text type="formattedtext">
+					<p>At 1st level, and at every even level thereafter, a fighter gains a bonus feat in addition to those gained from normal advancement (meaning that the fighter gains a feat at every level). These bonus feats must be selected from those listed as combat feats, sometimes also called &#34;fighter bonus feats.&#34;</p>
+					<p>Upon reaching 4th level, and every four levels thereafter (8th, 12th, and so on), a fighter can choose to learn a new bonus feat in place of a bonus feat he has already learned. In effect, the fighter loses the bonus feat in exchange for the new one. The old feat cannot be one that was used as a prerequisite for another feat, prestige class, or other ability. A fighter can only change one feat at any given level and must choose whether or not to swap the feat at the time he gains a new bonus feat for the level.</p>
+				</text>
+			</id-00001>
+			<id-00002>
+				<benefit type="formattedtext">
+					<p>Choose one type of ranged weapon. You do not provoke attacks of opportunity when firing the selected weapon while threatened.</p>
+				</benefit>
+				<effectlist />
+				<name type="string">Point Blank Master</name>
+				<normal type="formattedtext">
+					<p>Using a ranged weapon while you are threatened provokes attacks of opportunity.</p>
+				</normal>
+				<prerequisites type="string">Weapon Specialization with selected ranged weapon.</prerequisites>
+				<special type="formattedtext">
+					<p>Starting at 6th level, a ranger with the archery combat style may select Point Blank Master as a combat style feat, but he must have Weapon Focus instead of Weapon Specialization in the selected weapon.</p>
+					<p>
+						<b>Source: </b>Advanced Player's Guide</p>
+				</special>
+				<summary type="string">You are adept at firing ranged weapons in close quarters.</summary>
+				<type type="string">Combat</type>
+			</id-00002>
+			<id-00003>
+				<effectlist />
+				<level type="number">2</level>
+				<locked type="number">1</locked>
+				<name type="string">Hawkeye (+2)</name>
+				<source type="string">Fighter (Archer)</source>
+				<text type="formattedtext">
+					<p>At 2nd level, an archer gains a +1 bonus on Perception checks, and the range increment for any bow he uses increases by 5 feet. These bonuses increase by +1 and 5 additional feet for every 4 levels beyond 2nd. This ability replaces bravery.</p>
+				</text>
+			</id-00003>
+			<id-00004>
+				<level type="number">3</level>
+				<locked type="number">1</locked>
+				<name type="string">Trick Shot (Sunder -4 CMB)</name>
+				<source type="string">Fighter (Archer)</source>
+				<text type="formattedtext">
+					<p>At 3rd level, an archer can choose one of the following combat maneuvers or actions: disarm, feint, or sunder. He can perform this action with a bow against any target within 30 feet, with a -4 penalty to his CMB. Every four levels beyond 3rd, he may choose an additional trick shot to learn. These maneuvers use up arrows as normal.</p>
+				</text>
+			</id-00004>
+			<id-00005>
+				<level type="number">5</level>
+				<locked type="number">1</locked>
+				<name type="string">Expert Archer</name>
+				<source type="string">Fighter (Archer)</source>
+				<text type="formattedtext">
+					<p>At 5th level, an archer gains a +1 bonus on attack and damage rolls with bows. This bonus increases by +1 for every four levels beyond 5th. This ability replaces weapon training 1.</p>
+				</text>
+			</id-00005>
+		</specialabilitylist>
+		<speed>
+			<armor type="number">0</armor>
+			<base type="number">30</base>
+			<fastmovement type="number">0</fastmovement>
+			<final type="number">30</final>
+			<misc type="number">0</misc>
+			<temporary type="number">0</temporary>
+			<total type="number">30</total>
+		</speed>
+		<spelldisplaymode type="string">action</spelldisplaymode>
+		<spellset />
+		<temp />
+		<token type="token">tokens/Human Fighter female.webp@SWKARTHEROICCHARSF1</token>
+		<token3Dflat type="token">images/Human Fighter female.webp@SWKARTHEROICCHARSF1</token3Dflat>
+		<traitlist>
+			<id-00001>
+				<effectlist />
+				<locked type="number">1</locked>
+				<name type="string">Bonus Feat</name>
+				<source type="string">Human</source>
+				<text type="formattedtext">
+					<p>Humans select one extra feat at 1st level.</p>
+				</text>
+			</id-00001>
+			<id-00002>
+				<effectlist />
+				<locked type="number">1</locked>
+				<name type="string">Skilled</name>
+				<source type="string">Human</source>
+				<text type="formattedtext">
+					<p>Humans gain an additional skill rank at first level and one additional rank whenever they gain a level.</p>
+				</text>
+			</id-00002>
+		</traitlist>
+		<weaponlist>
+			<id-00001>
+				<ammo type="number">0</ammo>
+				<attack1modifier type="number">0</attack1modifier>
+				<attack2modifier type="number">0</attack2modifier>
+				<attack3modifier type="number">0</attack3modifier>
+				<attack4modifier type="number">0</attack4modifier>
+				<attacks type="number">2</attacks>
+				<attackview1 type="number">14</attackview1>
+				<attackview2 type="number">9</attackview2>
+				<attackview3 type="number">4</attackview3>
+				<attackview4 type="number">-1</attackview4>
+				<bonus type="number">2</bonus>
+				<carried type="number">1</carried>
+				<critatkrange type="number">20</critatkrange>
+				<damagelist>
+					<id-00001>
+						<bonus type="number">1</bonus>
+						<critmult type="number">3</critmult>
+						<dice type="dice">d8</dice>
+						<stat type="string">strength</stat>
+						<statmax type="number">0</statmax>
+						<statmult type="number">1</statmult>
+						<type type="string">piercing,magic</type>
+					</id-00001>
+				</damagelist>
+				<isidentified type="number">1</isidentified>
+				<maxammo type="number">0</maxammo>
+				<name type="string">+1 Adaptive Composite Longbow (+1 bracers)</name>
+				<properties type="string">Adaptive</properties>
+				<rangeincrement type="number">110</rangeincrement>
+				<shortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00032</recordname>
+				</shortcut>
+				<type type="number">1</type>
+			</id-00001>
+			<id-00002>
+				<attacks type="number">2</attacks>
+				<attackview1 type="number">12</attackview1>
+				<attackview2 type="number">7</attackview2>
+				<attackview3 type="number">2</attackview3>
+				<attackview4 type="number">-3</attackview4>
+				<bonus type="number">1</bonus>
+				<carried type="number">2</carried>
+				<critatkrange type="number">19</critatkrange>
+				<damagelist>
+					<id-00001>
+						<bonus type="number">0</bonus>
+						<critmult type="number">2</critmult>
+						<dice type="dice">d8</dice>
+						<stat type="string">strength</stat>
+						<statmult type="number">1</statmult>
+						<type type="string">slashing</type>
+					</id-00001>
+				</damagelist>
+				<isidentified type="number">1</isidentified>
+				<name type="string">Cold Iron Masterwork Longsword</name>
+				<properties type="string">masterwork, cold iron</properties>
+				<shortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00001</recordname>
+				</shortcut>
+				<type type="number">0</type>
+			</id-00002>
+			<id-00003>
+				<attack1 type="number">5</attack1>
+				<attack1modifier type="number">0</attack1modifier>
+				<attack2 type="number">0</attack2>
+				<attack2modifier type="number">0</attack2modifier>
+				<attack3 type="number">-5</attack3>
+				<attack3modifier type="number">0</attack3modifier>
+				<attack4 type="number">-10</attack4>
+				<attack4modifier type="number">0</attack4modifier>
+				<attacks type="number">2</attacks>
+				<attackview1 type="number">11</attackview1>
+				<attackview2 type="number">6</attackview2>
+				<attackview3 type="number">1</attackview3>
+				<attackview4 type="number">-4</attackview4>
+				<bonus type="number">0</bonus>
+				<carried type="number">2</carried>
+				<critatkrange type="number">19</critatkrange>
+				<damagelist>
+					<id-00001>
+						<bonus type="number">0</bonus>
+						<critmult type="number">2</critmult>
+						<dice type="dice">d4</dice>
+						<stat type="string">strength</stat>
+						<statmult type="number">1</statmult>
+						<type type="string">piercing,slashing</type>
+					</id-00001>
+				</damagelist>
+				<isidentified type="number">1</isidentified>
+				<maxammo type="number">0</maxammo>
+				<name type="string">Dagger</name>
+				<properties type="string">-</properties>
+				<rangeincrement type="number">0</rangeincrement>
+				<shortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00006</recordname>
+				</shortcut>
+				<type type="number">0</type>
+			</id-00003>
+			<id-00004>
+				<ammo type="number">0</ammo>
+				<attack1 type="number">6</attack1>
+				<attack1modifier type="number">0</attack1modifier>
+				<attack2 type="number">1</attack2>
+				<attack2modifier type="number">0</attack2modifier>
+				<attack3 type="number">-4</attack3>
+				<attack3modifier type="number">0</attack3modifier>
+				<attack4 type="number">-9</attack4>
+				<attack4modifier type="number">0</attack4modifier>
+				<attacks type="number">2</attacks>
+				<attackview1 type="number">12</attackview1>
+				<attackview2 type="number">7</attackview2>
+				<attackview3 type="number">2</attackview3>
+				<attackview4 type="number">-3</attackview4>
+				<bonus type="number">0</bonus>
+				<carried type="number">2</carried>
+				<critatkrange type="number">19</critatkrange>
+				<damagelist>
+					<id-00001>
+						<bonus type="number">0</bonus>
+						<critmult type="number">2</critmult>
+						<dice type="dice">d4</dice>
+						<stat type="string">strength</stat>
+						<statmult type="number">1</statmult>
+						<type type="string">piercing,slashing</type>
+					</id-00001>
+				</damagelist>
+				<isidentified type="number">1</isidentified>
+				<maxammo type="number">5</maxammo>
+				<name type="string">Dagger</name>
+				<properties type="string">-</properties>
+				<rangeincrement type="number">20</rangeincrement>
+				<shortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00006</recordname>
+				</shortcut>
+				<type type="number">1</type>
+			</id-00004>
+			<id-00012>
+				<ammo type="number">0</ammo>
+				<attack1modifier type="number">0</attack1modifier>
+				<attack2modifier type="number">0</attack2modifier>
+				<attack3modifier type="number">0</attack3modifier>
+				<attack4modifier type="number">0</attack4modifier>
+				<attacks type="number">2</attacks>
+				<attackview1 type="number">13</attackview1>
+				<attackview2 type="number">8</attackview2>
+				<attackview3 type="number">3</attackview3>
+				<attackview4 type="number">-2</attackview4>
+				<bonus type="number">1</bonus>
+				<carried type="number">1</carried>
+				<critatkrange type="number">20</critatkrange>
+				<damagelist>
+					<id-00001>
+						<bonus type="number">3</bonus>
+						<critmult type="number">2</critmult>
+						<dice type="dice">d8</dice>
+						<stat type="string">strength</stat>
+						<statmax type="number">3</statmax>
+						<statmult type="number">1</statmult>
+						<type type="string">cold iron, piercing</type>
+					</id-00001>
+				</damagelist>
+				<maxammo type="number">5</maxammo>
+				<name type="string">Composit longbow (+3 Str) Cold iron</name>
+				<rangeincrement type="number">120</rangeincrement>
+				<type type="number">1</type>
+			</id-00012>
+			<id-00013>
+				<ammo type="number">1</ammo>
+				<attack1modifier type="number">0</attack1modifier>
+				<attack2modifier type="number">0</attack2modifier>
+				<attack3modifier type="number">0</attack3modifier>
+				<attack4modifier type="number">0</attack4modifier>
+				<attacks type="number">2</attacks>
+				<attackview1 type="number">14</attackview1>
+				<attackview2 type="number">9</attackview2>
+				<attackview3 type="number">4</attackview3>
+				<attackview4 type="number">-1</attackview4>
+				<bonus type="number">2</bonus>
+				<carried type="number">1</carried>
+				<critatkrange type="number">20</critatkrange>
+				<damagelist>
+					<id-00001>
+						<bonus type="number">3</bonus>
+						<critmult type="number">2</critmult>
+						<dice type="dice">d8</dice>
+						<stat type="string">strength</stat>
+						<statmax type="number">3</statmax>
+						<statmult type="number">1</statmult>
+						<type type="string">bludgeoning</type>
+					</id-00001>
+				</damagelist>
+				<maxammo type="number">20</maxammo>
+				<name type="string">Composit longbow (+3 Str) blunt</name>
+				<rangeincrement type="number">120</rangeincrement>
+				<type type="number">1</type>
+			</id-00013>
+			<id-00014>
+				<ammo type="number">0</ammo>
+				<attack1modifier type="number">0</attack1modifier>
+				<attack2modifier type="number">0</attack2modifier>
+				<attack3modifier type="number">0</attack3modifier>
+				<attack4modifier type="number">0</attack4modifier>
+				<attacks type="number">2</attacks>
+				<attackview1 type="number">15</attackview1>
+				<attackview2 type="number">10</attackview2>
+				<attackview3 type="number">5</attackview3>
+				<attackview4 type="number">0</attackview4>
+				<bonus type="number">3</bonus>
+				<carried type="number">1</carried>
+				<critatkrange type="number">20</critatkrange>
+				<damagelist>
+					<id-00001>
+						<bonus type="number">3</bonus>
+						<critmult type="number">2</critmult>
+						<dice type="dice">d8</dice>
+						<stat type="string">strength</stat>
+						<statmax type="number">3</statmax>
+						<statmult type="number">1</statmult>
+						<type type="string">adamantine, piercing</type>
+					</id-00001>
+				</damagelist>
+				<maxammo type="number">10</maxammo>
+				<name type="string">Composit longbow (+3 Str) Adamantine</name>
+				<rangeincrement type="number">120</rangeincrement>
+				<type type="number">1</type>
+			</id-00014>
+			<id-00015>
+				<ammo type="number">0</ammo>
+				<attack1modifier type="number">0</attack1modifier>
+				<attack2modifier type="number">0</attack2modifier>
+				<attack3modifier type="number">0</attack3modifier>
+				<attack4modifier type="number">0</attack4modifier>
+				<attacks type="number">2</attacks>
+				<attackview1 type="number">11</attackview1>
+				<attackview2 type="number">6</attackview2>
+				<attackview3 type="number">1</attackview3>
+				<attackview4 type="number">-4</attackview4>
+				<bonus type="number">-1</bonus>
+				<carried type="number">1</carried>
+				<critatkrange type="number">20</critatkrange>
+				<damagelist>
+					<id-00001>
+						<bonus type="number">3</bonus>
+						<critmult type="number">2</critmult>
+						<dice type="dice">d8</dice>
+						<stat type="string">strength</stat>
+						<statmax type="number">3</statmax>
+						<statmult type="number">1</statmult>
+						<type type="string">piercing</type>
+					</id-00001>
+				</damagelist>
+				<maxammo type="number">0</maxammo>
+				<name type="string">Composit longbow (+3 Str) Rapid Shot (see ammo below)</name>
+				<rangeincrement type="number">120</rangeincrement>
+				<type type="number">1</type>
+			</id-00015>
+		</weaponlist>
+		<weaponspellset />
+		<weight type="string">115</weight>
+	</character>
+</root>

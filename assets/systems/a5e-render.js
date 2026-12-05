@@ -1,4 +1,4 @@
-/* render.js — character object (from parser.js) → HTML.
+/* a5e-render.js — A5E character object (from a5e-parser.js) → HTML.
  *
  * Values on the character object are already HTML-escaped by the parser, so
  * they are interpolated directly. Expand/collapse is handled by one delegated
@@ -7,20 +7,7 @@
  */
 'use strict';
 
-const ordinal = (n) => n === 1 ? '1st' : n === 2 ? '2nd' : n === 3 ? '3rd' : `${n}th`;
-const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
-const classLine = (ch) => ch.classes.map(c =>
-  `${c.name} ${c.level}${c.specialization ? ` (${c.specialization})` : ''}`).join(' / ');
-const hpColor = (pct) => pct > 50 ? '#4da86e' : pct > 25 ? '#d4a843' : '#c44040';
-const hpPercent = (hp) => hp.total > 0 ? Math.round((hp.current / hp.total) * 100) : 0;
-
-// Attack / save / damage / heal / effect chips for a power's FG automation
-function actionChips(actions) {
-  if (!actions || !actions.length) return '';
-  const icons = { attack: '🎯', save: '🛡', damage: '💥', heal: '💚', effect: '✧' };
-  return `<div class="act-chips">${actions.map(a =>
-    `<span class="act-chip act-${a.kind}">${icons[a.kind] || ''} ${a.text}</span>`).join('')}</div>`;
-}
+(() => {
 
 function renderHeader(ch) {
   const hitDice = ch.classes.filter(c => c.hddie).map(c => {
@@ -693,36 +680,16 @@ function renderAll(ch) {
   renderInfoTab(ch);
 
   // Tabs that only some characters need
-  const show = { spells: ch.hasSpellcasting, companions: ch.cohorts.length > 0 };
-  document.querySelectorAll('#tab-nav .tab-btn').forEach(btn => {
-    const visible = show[btn.dataset.tab] !== false;
-    btn.hidden = !visible;
-    if (!visible && btn.classList.contains('active')) selectTab('combat');
-  });
+  showTabs({ spells: ch.hasSpellcasting, companions: ch.cohorts.length > 0 });
 }
 
-function selectTab(tabId) {
-  document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
-  document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === `tab-${tabId}`));
-}
+registerSystem('a5e', {
+  render: renderAll,
+  summary: (ch) =>
+    `${ch.race}, ${ch.classes.map(c => `${c.name} ${c.level}`).join('/')} | HP ${ch.hp.current}/${ch.hp.total} AC ${ch.ac.total}` +
+    ` | spell DC ${ch.spellDC} atk ${fmt(ch.spellAtk)} (${ch.spellAbilAbbr})` +
+    ` | ${ch.spells.length} spells, ${ch.powers.length - ch.spells.length} actions, ${ch.weapons.length} weapons,` +
+    ` ${ch.inventory.length} items, ${ch.features.length + ch.traits.length + ch.feats.length} features, ${ch.cohorts.length} companions`,
+});
 
-// Party roster card for the home page
-function rosterCardHtml(entry, ch) {
-  const pct = hpPercent(ch.hp);
-  const color = hpColor(pct);
-  return `
-    <a class="roster-card" href="?c=${encodeURIComponent(entry.id)}" data-id="${esc(entry.id)}">
-      <div class="portrait-frame roster-portrait"><span class="portrait-initial">${ch.name.charAt(0) || '?'}</span></div>
-      <div class="roster-info">
-        <div class="roster-name">${ch.name}</div>
-        <div class="roster-sub">${ch.race} · ${classLine(ch)}</div>
-        <div class="roster-stats">
-          <span style="color:${color}">HP ${ch.hp.current}/${ch.hp.total}</span>
-          <span>AC ${ch.ac.total}</span>
-          <span>Level ${ch.level}</span>
-        </div>
-        <div class="hp-bar-wrap"><div class="hp-bar-fill" style="width:${pct}%; background:${color}"></div></div>
-      </div>
-    </a>
-  `;
-}
+})();

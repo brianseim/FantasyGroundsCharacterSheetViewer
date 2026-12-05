@@ -1,13 +1,19 @@
 # Fantasy Grounds Character Sheet Viewer
 
-Character sheets for our party, straight from Fantasy Grounds exports.
+Character sheets for our parties, straight from Fantasy Grounds exports — Level Up A5E,
+Pathfinder 1E and D&D 3.5E.
 
-**▶ https://nietsneflow.github.io/FantasyGroundsCharacterSheetViewer/**
+**▶ https://characters.evod.me/**
 
-Pick your character on the home page and bookmark the link — each sheet has its own address
-(for example `…/?c=eamon`), and the address remembers which tab you had open.
+Pick your character on the home page (grouped by campaign) and bookmark the link — each sheet has its own address
+(for example `https://characters.evod.me/?c=eamon`), and the address remembers which tab you had open.
 
 ## What you can see
+
+For Pathfinder / 3.5E characters the tabs are the same, with that game's numbers: Fort/Ref/Will,
+touch and flat-footed AC, CMB/CMD (or grapple), iterative attacks, skill ranks and class skills,
+spells per spell set with per-day uses and each spell's DC, attack and damage as FG rolls them.
+The list below describes the Level Up A5E sheet.
 
 - **Combat** — weapons with attack bonus and damage as Fantasy Grounds rolls them, class and
   species actions, death saves
@@ -26,7 +32,7 @@ warns when worn armor gives disadvantage on Stealth.
 Sheets are a snapshot from the last export, so hit points and spell slots show where things stood
 at that moment.
 
-You can also view any other Fantasy Grounds 5E / A5E character export: open *View a different
+You can also view any other Fantasy Grounds A5E, Pathfinder 1E or 3.5E character export: open *View a different
 character export* on the home page and drop the XML file in. It is read in your browser and never
 uploaded.
 
@@ -34,19 +40,33 @@ uploaded.
 
 1. In Fantasy Grounds, export the character to XML.
 2. Put the file in `characters/` and point that character's entry in
-   `characters/manifest.json` at it (update the `updated` date too).
+   `characters/manifest.json` at it (update the `updated` date too). Characters are grouped by
+   campaign there; the game system is worked out from the file. For a familiar, eidolon or
+   animal companion that has its own export, add `"companionOf": "<owner's id>"` — it is then
+   listed next to its owner and the two sheets link to each other.
 3. Remove the old export, commit, and push to `main`. The site updates in a minute or two.
 
 ```json
-{ "id": "eamon", "file": "Eamon7.xml", "updated": "2026-11-17" }
+{ "campaigns": [
+  { "id": "level-up", "name": "Level Up A5E Campaign", "characters": [
+    { "id": "eamon", "file": "Eamon7.xml", "updated": "2026-11-17" }
+  ] },
+  { "id": "pathfinder", "name": "Pathfinder Campaign", "characters": [
+    { "id": "zandar", "file": "Zandar8.xml", "updated": "2026-12-04" },
+    { "id": "sly",    "file": "Sly4.xml",    "updated": "2026-12-04", "companionOf": "zandar" }
+  ] }
+] }
 ```
 
 Keep each `id` the same between exports so players' bookmarks keep working.
 
+The site is served at **characters.evod.me** through GitHub Pages' custom domain; the `CNAME`
+file in the repo root holds that setting, so leave it in place.
+
 ## Development
 
 Plain HTML, CSS and JavaScript — no build step. See [CLAUDE.md](CLAUDE.md) for the layout and
-conventions, and [docs/FG_XML_Structure.md](docs/FG_XML_Structure.md) for the export format.
+conventions, and [docs/](docs/) for each export format.
 
 ```
 npm install      # once

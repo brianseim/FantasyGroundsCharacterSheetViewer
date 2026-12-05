@@ -1,14 +1,18 @@
-/* app.js — page wiring: party roster, routing, file upload, top bar.
+/* app.js — page wiring: party rosters, routing, file upload, top bar.
  *
- * Published characters live in characters/ and are listed in
- * characters/manifest.json. Each one is addressable as ?c=<id>, so players can
- * bookmark their own sheet. Opening index.html straight from disk (file://)
- * cannot fetch the manifest; the page then falls back to upload-only.
+ * Published characters live in characters/ and are listed, campaign by
+ * campaign, in characters/manifest.json. Each one is addressable as ?c=<id>, so
+ * players can bookmark their own sheet. Opening index.html straight from disk
+ * (file://) cannot fetch the manifest; the page then falls back to upload-only.
+ *
+ * Which game system an export belongs to is decided per file (core.js
+ * systemFor), so one campaign may even mix systems.
  */
 'use strict';
 
 const MANIFEST_URL = 'characters/manifest.json';
-const party = [];   // [{ id, file, updated, ch }]
+const party = [];       // [{ id, file, updated, campaign, companionOf?, ch }]; companions follow their owner
+const campaigns = [];   // [{ id, name }]
 
 const $ = (id) => document.getElementById(id);
 
@@ -16,7 +20,7 @@ function parseXml(xmlText) {
   const doc = new DOMParser().parseFromString(xmlText, 'text/xml');
   const err = doc.querySelector('parsererror');
   if (err) throw new Error('This file is not valid XML.');
-  const ch = parseCharacter(doc);
+  const ch = parseCharacterXml(doc);
   if (!ch) throw new Error('No character data found — is this a Fantasy Grounds character export?');
   return ch;
 }
@@ -31,7 +35,13 @@ async function loadParty() {
   } catch (e) {
     return;   // no manifest (or file://) — upload-only mode
   }
-  const loaded = await Promise.all((manifest.characters || []).map(async entry => {
+  // { campaigns: [{ id, name, characters: [...] }] }; a bare { characters } is one unnamed campaign
+  const groups = manifest.campaigns || [{ id: 'party', name: 'The Party', characters: manifest.characters || [] }];
+  const entries = groups.flatMap(g => {
+    campaigns.push({ id: g.id, name: g.name || 'The Party' });
+    return (g.characters || []).map(entry => ({ ...entry, campaign: g.id }));
+  });
+  const loaded = await Promise.all(entries.map(async entry => {
     try {
       const res = await fetch(`characters/${encodeURIComponent(entry.file)}`, { cache: 'no-cache' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -41,16 +51,40 @@ async function loadParty() {
       return null;
     }
   }));
-  party.push(...loaded.filter(Boolean));
+  // A companion (familiar, eidolon, animal companion) sits right after its owner
+  const ok = loaded.filter(Boolean);
+  const owners = ok.filter(p => !ownerOf(p, ok));
+  party.push(...owners.flatMap(o => [o, ...ok.filter(p => ownerOf(p, ok) === o)]));
 }
+
+// The party member a companion belongs to, if it is published in the same campaign
+function ownerOf(entry, list = party) {
+  return entry.companionOf ? list.find(p => p.id === entry.companionOf && p.campaign === entry.campaign) || null : null;
+}
+const companionsOf = (entry) => party.filter(p => ownerOf(p) === entry);
+// "familiar", "eidolon", "animal companion" — the companion's class says what it is
+const companionRole = (p) => (p.ch.classes[0]?.name || 'companion').toLowerCase();
+const sheetLink = (p, label) => `<a class="sheet-link" href="?c=${encodeURIComponent(p.id)}">${label}</a>`;
 
 function renderRoster() {
   const hasParty = party.length > 0;
   $('roster-section').hidden = !hasParty;
   $('upload-details').open = !hasParty;
-  $('roster').innerHTML = party.map(p => rosterCardHtml(p, p.ch)).join('');
+  $('roster').innerHTML = campaigns.map(cg => {
+    const members = party.filter(p => p.campaign === cg.id);
+    if (!members.length) return '';
+    const systems = [...new Set(members.map(p => p.ch.systemLabel))].join(' · ');
+    return `
+      <div class="campaign">
+        <div class="section-title">${esc(cg.name)} <span class="campaign-system">${systems}</span></div>
+        <div class="roster">${members.map(p => {
+          const owner = ownerOf(p);
+          return rosterCardHtml(p, p.ch, owner ? `🐾 ${owner.ch.name}’s ${companionRole(p)}` : '');
+        }).join('')}</div>
+      </div>`;
+  }).join('');
   $('party-nav').innerHTML = party.map(p =>
-    `<a class="party-chip" href="?c=${encodeURIComponent(p.id)}" data-id="${esc(p.id)}">${p.ch.name}</a>`).join('');
+    `<a class="party-chip${ownerOf(p) ? ' companion-chip' : ''}" href="?c=${encodeURIComponent(p.id)}" data-id="${esc(p.id)}" data-campaign="${esc(p.campaign)}"${ownerOf(p) ? ` title="${ownerOf(p).ch.name}’s ${companionRole(p)}"` : ''}>${ownerOf(p) ? '🐾 ' : ''}${p.ch.name}</a>`).join('');
 }
 
 // ===== VIEWS =====
@@ -64,12 +98,24 @@ function showHome(message) {
   $('home').style.display = 'flex';
   $('home-btn').hidden = true;
   document.title = 'Character Sheet Viewer';
-  document.querySelectorAll('.party-chip').forEach(a => a.classList.remove('active'));
+  document.querySelectorAll('.party-chip').forEach(a => { a.classList.remove('active'); a.hidden = true; });
   showMessage(message);
 }
 
-function showSheet(ch, id, updated) {
-  renderAll(ch);
+// Links between an owner's sheet and their companions' sheets
+function renderSheetLinks(entry) {
+  const owner = entry && ownerOf(entry);
+  const pets = entry ? companionsOf(entry) : [];
+  const html = owner ? `🐾 ${esc(companionRole(entry)).replace(/^./, c => c.toUpperCase())} of ${sheetLink(owner, owner.ch.name)}`
+    : pets.length ? `🐾 ${pets.length === 1 ? 'Companion' : 'Companions'}: ${pets.map(p => `${sheetLink(p, p.ch.name)} <span class="sheet-link-role">(${esc(companionRole(p))})</span>`).join(', ')}`
+    : '';
+  $('sheet-links').innerHTML = html;
+  $('sheet-links').hidden = !html;
+}
+
+function showSheet(ch, id, updated, campaign) {
+  renderCharacter(ch);
+  renderSheetLinks(id ? party.find(p => p.id === id) : null);
   $('sheet-updated').textContent = updated ? `Sheet exported ${updated}` : '';
   $('home').style.display = 'none';
   const sheet = $('sheet');
@@ -79,7 +125,11 @@ function showSheet(ch, id, updated) {
   sheet.classList.add('fade-in');
   $('home-btn').hidden = false;
   document.title = `${unesc(ch.name)} — Character Sheet`;
-  document.querySelectorAll('.party-chip').forEach(a => a.classList.toggle('active', a.dataset.id === id));
+  // The top bar lists the rest of this character's party
+  document.querySelectorAll('.party-chip').forEach(a => {
+    a.classList.toggle('active', a.dataset.id === id);
+    a.hidden = !campaign || a.dataset.campaign !== campaign;
+  });
   window.scrollTo(0, 0);
 }
 
@@ -92,7 +142,7 @@ function route(search = location.search) {
     showHome(id ? `No published character named "${id}".` : '');
     return;
   }
-  showSheet(entry.ch, entry.id, entry.updated);
+  showSheet(entry.ch, entry.id, entry.updated, entry.campaign);
   // Without ?tab= the current tab is kept, so flipping between party members
   // stays on (say) Spells.
   const tab = params.get('tab') || '';
@@ -119,7 +169,7 @@ window.addEventListener('popstate', () => route());
 
 document.addEventListener('click', e => {
   // Party links navigate in-page; modified clicks still open a new tab
-  const link = e.target.closest('.roster-card, .party-chip');
+  const link = e.target.closest('.roster-card, .party-chip, .sheet-link');
   if (link && !e.ctrlKey && !e.metaKey && !e.shiftKey && e.button === 0) {
     e.preventDefault();
     navigate(link.getAttribute('href'));

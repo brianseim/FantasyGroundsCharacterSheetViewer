@@ -1,0 +1,1598 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root version="5.1" dataversion="20260124" release="1.1|3.5E:19|CoreRPG:8">
+	<character>
+		<abilities>
+			<charisma>
+				<base type="number">16</base>
+				<bonus type="number">3</bonus>
+				<bonusmodifier type="number">0</bonusmodifier>
+				<damage type="number">0</damage>
+				<perm type="number">0</perm>
+				<permbon type="number">1</permbon>
+				<score type="number">16</score>
+			</charisma>
+			<constitution>
+				<base type="number">13</base>
+				<bonus type="number">1</bonus>
+				<bonusmodifier type="number">0</bonusmodifier>
+				<damage type="number">0</damage>
+				<perm type="number">0</perm>
+				<permbon type="number">1</permbon>
+				<score type="number">13</score>
+			</constitution>
+			<dexterity>
+				<base type="number">17</base>
+				<bonus type="number">3</bonus>
+				<bonusmodifier type="number">0</bonusmodifier>
+				<damage type="number">0</damage>
+				<perm type="number">0</perm>
+				<permbon type="number">1</permbon>
+				<score type="number">17</score>
+			</dexterity>
+			<intelligence>
+				<abilperms />
+				<base type="number">16</base>
+				<bonus type="number">3</bonus>
+				<bonusmodifier type="number">0</bonusmodifier>
+				<damage type="number">0</damage>
+				<perm type="number">0</perm>
+				<permbon type="number">1</permbon>
+				<score type="number">16</score>
+			</intelligence>
+			<strength>
+				<base type="number">9</base>
+				<bonus type="number">-1</bonus>
+				<bonusmodifier type="number">0</bonusmodifier>
+				<damage type="number">0</damage>
+				<perm type="number">0</perm>
+				<permbon type="number">1</permbon>
+				<score type="number">9</score>
+			</strength>
+			<wisdom>
+				<base type="number">14</base>
+				<bonus type="number">2</bonus>
+				<bonusmodifier type="number">0</bonusmodifier>
+				<damage type="number">0</damage>
+				<perm type="number">0</perm>
+				<permbon type="number">1</permbon>
+				<score type="number">14</score>
+			</wisdom>
+		</abilities>
+		<ac>
+			<sources>
+				<abilitymod type="number">3</abilitymod>
+				<abilitymod2 type="number">0</abilitymod2>
+				<armor type="number">0</armor>
+				<cmdabilitymod type="number">-1</cmdabilitymod>
+				<cmdbase type="string">level</cmdbase>
+				<cmdbasemod type="number">4</cmdbasemod>
+				<cmdmisc type="number">0</cmdmisc>
+				<deflection type="number">0</deflection>
+				<dodge type="number">1</dodge>
+				<ffmisc type="number">0</ffmisc>
+				<misc type="number">0</misc>
+				<naturalarmor type="number">6</naturalarmor>
+				<shield type="number">0</shield>
+				<size type="number">2</size>
+				<temporary type="number">0</temporary>
+				<touchmisc type="number">0</touchmisc>
+			</sources>
+			<totals>
+				<cmd type="number">15</cmd>
+				<flatfooted type="number">18</flatfooted>
+				<general type="number">22</general>
+				<touch type="number">16</touch>
+			</totals>
+		</ac>
+		<age type="string">5</age>
+		<alignment type="string">CG</alignment>
+		<appearance type="string">Red scales, rainbow wings.</appearance>
+		<attackbonus>
+			<base type="number">4</base>
+			<grapple>
+				<abilitymod type="number">-1</abilitymod>
+				<misc type="number">0</misc>
+				<size type="number">0</size>
+				<temporary type="number">0</temporary>
+				<total type="number">3</total>
+			</grapple>
+			<melee>
+				<ability type="string">dexterity</ability>
+				<abilitymod type="number">3</abilitymod>
+				<misc type="number">0</misc>
+				<size type="number">2</size>
+				<temporary type="number">0</temporary>
+				<total type="number">9</total>
+			</melee>
+			<ranged>
+				<abilitymod type="number">3</abilitymod>
+				<misc type="number">0</misc>
+				<size type="number">2</size>
+				<temporary type="number">0</temporary>
+				<total type="number">9</total>
+			</ranged>
+		</attackbonus>
+		<classes>
+			<id-00001>
+				<level type="number">4</level>
+				<name type="string">Familiar</name>
+				<skillranks type="number">4</skillranks>
+				<skillranksused type="number">1</skillranksused>
+			</id-00001>
+		</classes>
+		<coins>
+			<id-00001>
+				<amount type="number">0</amount>
+				<name type="string">PP</name>
+			</id-00001>
+			<id-00002>
+				<amount type="number">0</amount>
+				<name type="string">GP</name>
+			</id-00002>
+			<id-00003>
+				<amount type="number">0</amount>
+				<name type="string">SP</name>
+			</id-00003>
+			<id-00004>
+				<amount type="number">0</amount>
+				<name type="string">CP</name>
+			</id-00004>
+		</coins>
+		<defenses>
+			<immunities type="string">Paralysis, Magic Sleep effects</immunities>
+			<specialqualities type="string">Improved Evasion</specialqualities>
+			<sr>
+				<base type="number">0</base>
+				<misc type="number">0</misc>
+				<temporary type="number">0</temporary>
+				<total type="number">0</total>
+			</sr>
+		</defenses>
+		<effectlist />
+		<encumbrance>
+			<armorcheckpenalty type="number">0</armorcheckpenalty>
+			<armormaxstatbonus type="number">0</armormaxstatbonus>
+			<armormaxstatbonusactive type="number">0</armormaxstatbonusactive>
+			<armortype type="number">0</armortype>
+			<checkpenalty type="number">0</checkpenalty>
+			<checkpenaltyfromenc type="number">0</checkpenaltyfromenc>
+			<encumbrancelevel type="number">0</encumbrancelevel>
+			<heavyload type="number">45</heavyload>
+			<level type="number">0</level>
+			<liftoffground type="number">90</liftoffground>
+			<liftoverhead type="number">45</liftoverhead>
+			<lightload type="number">15</lightload>
+			<load type="number">1</load>
+			<maxstatbonus type="number">0</maxstatbonus>
+			<maxstatbonusfromenc type="number">0</maxstatbonusfromenc>
+			<mediumload type="number">30</mediumload>
+			<pushordrag type="number">225</pushordrag>
+			<spellfailure type="number">0</spellfailure>
+			<strbonusfromeffects type="number">0</strbonusfromeffects>
+		</encumbrance>
+		<exp type="number">0</exp>
+		<expneeded type="number">0</expneeded>
+		<featlist>
+			<id-00002>
+				<benefit type="formattedtext">
+					<p>You gain a +1 dodge bonus to your AC. A condition that makes you lose your Dex bonus to AC also makes you lose the benefits of this feat.</p>
+					<p>
+						<b>Source: </b>Core Rulebook</p>
+				</benefit>
+				<effectlist>
+					<id-00001>
+						<ability_modifier type="number">0</ability_modifier>
+						<actiononly type="number">0</actiononly>
+						<durmod type="number">0</durmod>
+						<effect type="string">AC:1 dodge</effect>
+						<effect_description type="string">[AC:1 dodge] visibility [hide]</effect_description>
+						<misc_modifier type="number">0</misc_modifier>
+						<name type="string">Dodge</name>
+						<save_modifier type="number">0</save_modifier>
+						<susceptiblity_modifier type="number">0</susceptiblity_modifier>
+						<visibility type="string">hide</visibility>
+					</id-00001>
+				</effectlist>
+				<name type="string">Dodge</name>
+				<prerequisites type="string">Dex 13.</prerequisites>
+				<special type="formattedtext">
+					<p>
+						<b>If you prefer to &#34;see&#34; the effect on your character sheet AC, you can instead goto the Combat tab, find the Dodge box near the upper right corner and add 1 to the number. </b>
+						<b>
+							<u>and then erase the effect below</u>
+						</b>
+					</p>
+					<p>
+						<b>If using the Misc Anotations extension, linked below, be sure to note the reason for the change </b>.</p>
+					<p>
+						<u>https://forge.fantasygrounds.com/shop/items/567/view</u>
+					</p>
+				</special>
+				<summary type="string">Your training and ref lexes allow you to react swiftly to avoid an opponents' attacks.</summary>
+				<type type="string">Combat</type>
+			</id-00002>
+			<id-00003>
+				<benefit type="formattedtext">
+					<p>You get a +2 bonus on all Acrobatics and Fly skill checks. If you have 10 or more ranks in one of these skills, the bonus increases to +4 for that skill.</p>
+					<p>
+						<b>Source: </b>Core Rulebook</p>
+				</benefit>
+				<effectlist>
+					<id-00001>
+						<ability_modifier type="number">0</ability_modifier>
+						<actiononly type="number">0</actiononly>
+						<durmod type="number">0</durmod>
+						<effect type="string">SKILL:2 fly</effect>
+						<effect_description type="string">[SKILL:2 fly] visibility [hide]</effect_description>
+						<misc_modifier type="number">0</misc_modifier>
+						<name type="string">Acrobatic</name>
+						<save_modifier type="number">0</save_modifier>
+						<susceptiblity_modifier type="number">0</susceptiblity_modifier>
+						<visibility type="string">hide</visibility>
+					</id-00001>
+					<id-00002>
+						<ability_modifier type="number">0</ability_modifier>
+						<actiononly type="number">0</actiononly>
+						<durmod type="number">0</durmod>
+						<effect type="string">SKILL:2 acrobatics</effect>
+						<effect_description type="string">[SKILL:2 acrobatics] visibility [hide]</effect_description>
+						<misc_modifier type="number">0</misc_modifier>
+						<name type="string">Acrobatic</name>
+						<save_modifier type="number">0</save_modifier>
+						<susceptiblity_modifier type="number">0</susceptiblity_modifier>
+						<visibility type="string">hide</visibility>
+					</id-00002>
+				</effectlist>
+				<name type="string">Acrobatic</name>
+				<prerequisites type="string">-</prerequisites>
+				<special type="formattedtext">
+					<p>
+						<b>CHANGE to SKILL:4 if rank =&#62; 10 </b>.</p>
+					<p>You can also delete the effects below and instead add the bonus(s) to the Misc column in the Skills tab so the correct Skill total will be reflected on the character sheet not just when the skill is rolled.</p>
+					<p>
+						<i>Misc Annotations by MostTornBrain is highly reccomended when using this method</i>
+					</p>
+					<p>https://forge.fantasygrounds.com/shop/items/567/view</p>
+				</special>
+				<summary type="string">You are skilled at leaping, jumping, and flying.</summary>
+				<type type="string">General</type>
+			</id-00003>
+		</featlist>
+		<gender type="string">Male</gender>
+		<height type="string">1'</height>
+		<heropoint type="number">1</heropoint>
+		<hp>
+			<current type="number">33</current>
+			<nonlethal type="number">0</nonlethal>
+			<temporary type="number">0</temporary>
+			<total type="number">33</total>
+			<wounds type="number">0</wounds>
+		</hp>
+		<initiative>
+			<abilitymod type="number">3</abilitymod>
+			<misc type="number">0</misc>
+			<temporary type="number">0</temporary>
+			<total type="number">3</total>
+		</initiative>
+		<inventorylist>
+			<id-00001>
+				<bonus type="number">0</bonus>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">2</carried>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost_visibility type="number">0</cost_visibility>
+				<count type="number">1</count>
+				<damage type="string">1d4</damage>
+				<damagetype type="string">bludgeoning, slashing, piercing</damagetype>
+				<depth type="number">0</depth>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<length type="number">0</length>
+				<locked type="number">1</locked>
+				<name type="string">Bite, Small</name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Natural Weapon</subtype>
+				<type type="string">Weapon</type>
+				<volume type="number">0</volume>
+				<weight type="number">0</weight>
+				<width type="number">0</width>
+			</id-00001>
+			<id-00003>
+				<ac type="number">0</ac>
+				<aura type="string">faint abjuration</aura>
+				<bonus type="number">0</bonus>
+				<carried type="number">2</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">5</cl>
+				<cost type="string">1,000 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>
+						<b>Aura </b>faint abjuration; <b>CL </b>5th <b>Slot </b>shoulders; <b>Price </b>1,000 gp (+1), 4,000 gp (+2), 9,000 gp (+3), 16,000 gp (+4), 25,000 gp (+5); <b>Weight </b>1 lb.</p>
+					<p>
+						<b>DESCRIPTION</b>
+					</p>
+					<p>Flecks of silver or steel are often sown amid the fabric of these magical cloaks. This garment offers magic protection in the form of a +1 to +5 resistance bonus on all saving throws (Fortitude, Reflex, and Will).</p>
+					<p>
+						<b>CONSTRUCTION REQUIREMENTS</b>
+					</p>
+					<p>Craft Wondrous Item, resistance, creator's caster level must be at least three times the cloak's bonus; <b>Cost </b>500 gp (+1), 2,000 gp (+2), 4,500 gp (+3), 8,000 gp (+4), 12,500 gp (+5)</p>
+					<p>
+						<b>Pathfinder Roleplaying Game: Ultimate Equipment (OGL)</b>
+					</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<location type="string">Worn</location>
+				<locked type="number">1</locked>
+				<max_charges type="number">1</max_charges>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Cloak of Resistance +1</name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<slot type="string">Shoulders</slot>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spell_caster_level type="string">item_caster_level</spell_caster_level>
+				<spellfailure type="number">0</spellfailure>
+				<subtype type="string">Slot shoulders</subtype>
+				<type type="string">Equipment</type>
+				<weight type="number">1</weight>
+			</id-00003>
+			<id-00004>
+				<carried type="number">1</carried>
+				<cost type="string">4,500 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>A wand is a thin baton that contains a single spell. Each wand has 50 charges when created, and each charge expended allows the user to use the wand's spell one time. A wand that runs out of charges is just a stick.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Wand (Invisibility) (11) (party treasure)</name>
+				<showonminisheet type="number">1</showonminisheet>
+				<type type="string">Wand</type>
+			</id-00004>
+			<id-00005>
+				<aura type="string">faint divination</aura>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">2</carried>
+				<charges type="number">0</charges>
+				<cl type="number">3</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">2,500 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>These lenses are made of special crystal and fit over the eyes of the wearer. They grant a +5 competence bonus on Perception checks. Both lenses must be worn to gain the benefit. Wearing only one causes a character to become dizzy and stunned for 1 round.</p>
+				</description>
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<locked type="number">1</locked>
+				<max_charges type="number">1</max_charges>
+				<name type="string">Eyes of the Eagle</name>
+				<pfslegal type="string">True</pfslegal>
+				<prerequisites type="string">Craft Wondrous Item, clairaudience/clairvoyance</prerequisites>
+				<showonminisheet type="number">1</showonminisheet>
+				<slot type="string">eyes</slot>
+				<spell_caster_level type="string">item_caster_level</spell_caster_level>
+				<spells />
+				<subtype type="string">Magic Wondrous Item</subtype>
+				<type type="string">Magic Wondrous Item</type>
+				<volume type="number">0</volume>
+				<weight type="number">0</weight>
+				<width type="number">0</width>
+			</id-00005>
+		</inventorylist>
+		<itemspellset />
+		<languagelist>
+			<id-00001>
+				<name type="string">Common</name>
+			</id-00001>
+			<id-00002>
+				<name type="string">Telepathy 100'</name>
+			</id-00002>
+			<id-00003>
+				<name type="string">Empathic link with master</name>
+			</id-00003>
+			<id-00004>
+				<name type="string">When within 1 mile</name>
+			</id-00004>
+			<id-00005>
+				<name type="string">Draconic</name>
+			</id-00005>
+			<id-00006>
+				<name type="string">Elven</name>
+			</id-00006>
+			<id-00007>
+				<name type="string">Sylvan</name>
+			</id-00007>
+		</languagelist>
+		<level type="number">4</level>
+		<livehp>
+			<ability type="number">4</ability>
+			<abilitycycler type="string">constitution</abilitycycler>
+			<effects type="number">0</effects>
+			<feats type="number">0</feats>
+			<misc type="number">0</misc>
+			<rolled type="number">29</rolled>
+			<total type="number">33</total>
+		</livehp>
+		<locked type="number">1</locked>
+		<name type="string">Sly </name>
+		<notes type="string">Prankster/Joker.  Poorly concealed arrogance at being the superior Dragon species.</notes>
+		<notes_main type="formattedtext">
+			<p>88</p>
+		</notes_main>
+		<otherspellset />
+		<portrait type="token">portraits/Sly_Picture.png</portrait>
+		<proficiencylist />
+		<race type="string">Faerie Dragon</race>
+		<saves>
+			<fortitude>
+				<abilitymod type="number">1</abilitymod>
+				<base type="number">3</base>
+				<misc type="number">1</misc>
+				<temporary type="number">0</temporary>
+				<total type="number">5</total>
+			</fortitude>
+			<reflex>
+				<abilitymod type="number">3</abilitymod>
+				<base type="number">3</base>
+				<misc type="number">1</misc>
+				<temporary type="number">0</temporary>
+				<total type="number">7</total>
+			</reflex>
+			<will>
+				<abilitymod type="number">2</abilitymod>
+				<base type="number">6</base>
+				<misc type="number">1</misc>
+				<temporary type="number">0</temporary>
+				<total type="number">9</total>
+			</will>
+		</saves>
+		<senses type="string">Low-Light Vision, Darkvision 60</senses>
+		<size type="string">T</size>
+		<skilllist>
+			<id-00001>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Intimidate</label>
+				<misc type="number">0</misc>
+				<ranks type="number">1</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">charisma</statname>
+				<total type="number">7</total>
+			</id-00001>
+			<id-00002>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Climb</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">-1</stat>
+				<state type="number">1</state>
+				<statname type="string">strength</statname>
+				<total type="number">-1</total>
+			</id-00002>
+			<id-00003>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Escape Artist</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">0</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">3</total>
+			</id-00003>
+			<id-00004>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Diplomacy</label>
+				<misc type="number">0</misc>
+				<ranks type="number">8</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">charisma</statname>
+				<total type="number">14</total>
+			</id-00004>
+			<id-00005>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Perception</label>
+				<misc type="number">8</misc>
+				<ranks type="number">8</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">2</stat>
+				<state type="number">1</state>
+				<statname type="string">wisdom</statname>
+				<total type="number">21</total>
+			</id-00005>
+			<id-00006>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Fly</label>
+				<misc type="number">14</misc>
+				<ranks type="number">3</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">23</total>
+			</id-00006>
+			<id-00007>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Disable Device</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">0</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">0</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">3</total>
+			</id-00007>
+			<id-00008>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Acrobatics</label>
+				<misc type="number">2</misc>
+				<ranks type="number">3</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">11</total>
+			</id-00008>
+			<id-00009>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Use Magic Device</label>
+				<misc type="number">0</misc>
+				<ranks type="number">3</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">charisma</statname>
+				<total type="number">9</total>
+			</id-00009>
+			<id-00010>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Handle Animal</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">0</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">0</state>
+				<statname type="string">charisma</statname>
+				<total type="number">3</total>
+			</id-00010>
+			<id-00011>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Swim</label>
+				<misc type="number">8</misc>
+				<ranks type="number">3</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">17</total>
+			</id-00011>
+			<id-00012>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Sleight of Hand</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">0</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">3</total>
+			</id-00012>
+			<id-00013>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Survival</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">2</stat>
+				<state type="number">1</state>
+				<statname type="string">wisdom</statname>
+				<total type="number">2</total>
+			</id-00013>
+			<id-00014>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Appraise</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">intelligence</statname>
+				<total type="number">3</total>
+			</id-00014>
+			<id-00015>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Linguistics</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">intelligence</statname>
+				<total type="number">3</total>
+			</id-00015>
+			<id-00016>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Bluff</label>
+				<misc type="number">0</misc>
+				<ranks type="number">6</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">charisma</statname>
+				<total type="number">12</total>
+			</id-00016>
+			<id-00017>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Disguise</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">0</state>
+				<statname type="string">charisma</statname>
+				<total type="number">3</total>
+			</id-00017>
+			<id-00018>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Sense Motive</label>
+				<misc type="number">0</misc>
+				<ranks type="number">3</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">2</stat>
+				<state type="number">1</state>
+				<statname type="string">wisdom</statname>
+				<total type="number">8</total>
+			</id-00018>
+			<id-00019>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Ride</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">0</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">3</total>
+			</id-00019>
+			<id-00020>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Stealth</label>
+				<misc type="number">8</misc>
+				<ranks type="number">3</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">17</total>
+			</id-00020>
+			<id-00021>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Heal</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">2</stat>
+				<state type="number">1</state>
+				<statname type="string">wisdom</statname>
+				<total type="number">2</total>
+			</id-00021>
+			<id-00022>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Spellcraft</label>
+				<misc type="number">0</misc>
+				<ranks type="number">5</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">intelligence</statname>
+				<total type="number">11</total>
+			</id-00022>
+			<id-00023>
+				<label type="string">Knowledge</label>
+				<ranks type="number">5</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">intelligence</statname>
+				<sublabel type="string">Arcana</sublabel>
+				<total type="number">11</total>
+			</id-00023>
+			<id-00024>
+				<label type="string">Knowledge</label>
+				<ranks type="number">1</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">intelligence</statname>
+				<sublabel type="string">Religion</sublabel>
+				<total type="number">7</total>
+			</id-00024>
+			<id-00025>
+				<label type="string">Knowledge</label>
+				<ranks type="number">1</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">intelligence</statname>
+				<sublabel type="string">Nature</sublabel>
+				<total type="number">7</total>
+			</id-00025>
+			<id-00026>
+				<label type="string">Knowledge</label>
+				<ranks type="number">1</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">intelligence</statname>
+				<sublabel type="string">Local</sublabel>
+				<total type="number">7</total>
+			</id-00026>
+			<id-00027>
+				<label type="string">Knowledge</label>
+				<ranks type="number">1</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">intelligence</statname>
+				<sublabel type="string">Dungeoneering</sublabel>
+				<total type="number">7</total>
+			</id-00027>
+			<id-00028>
+				<label type="string">Knowledge</label>
+				<ranks type="number">1</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">3</stat>
+				<state type="number">1</state>
+				<statname type="string">intelligence</statname>
+				<sublabel type="string">Planes</sublabel>
+				<total type="number">7</total>
+			</id-00028>
+		</skilllist>
+		<skillpoints>
+			<spent type="number">56</spent>
+		</skillpoints>
+		<specialabilitylist>
+			<id-00001>
+				<name type="string">Grants Alertness to Zandar Milos when within arm's reach.</name>
+			</id-00001>
+			<id-00003>
+				<effectlist />
+				<locked type="number">1</locked>
+				<name type="string">Improved Evasion</name>
+				<text type="formattedtext">
+					<p>This works like evasion, except while the rogue still takes no damage on a successful Reflex saving throw against an attack, she also takes only half damage on a failed save. A helpless rogue does not gain the benefit of improved evasion.</p>
+				</text>
+				<type type="string">Unchained Advanced Rogue Talent - Other</type>
+			</id-00003>
+			<id-00004>
+				<name type="string">Empathic link to master within 1 mile.</name>
+			</id-00004>
+		</specialabilitylist>
+		<speed>
+			<armor type="number">0</armor>
+			<base type="number">10</base>
+			<fastmovement type="number">0</fastmovement>
+			<final type="number">10</final>
+			<misc type="number">0</misc>
+			<special type="string">10' land, 60' fly (perfect), 30' swim</special>
+			<temporary type="number">0</temporary>
+			<total type="number">10</total>
+		</speed>
+		<spelldisplaymode type="string">action</spelldisplaymode>
+		<spellset>
+			<id-00001>
+				<availablelevel0 type="number">5</availablelevel0>
+				<availablelevel1 type="number">6</availablelevel1>
+				<availablelevel2 type="number">0</availablelevel2>
+				<availablelevel3 type="number">0</availablelevel3>
+				<availablelevel4 type="number">0</availablelevel4>
+				<availablelevel5 type="number">0</availablelevel5>
+				<availablelevel6 type="number">0</availablelevel6>
+				<availablelevel7 type="number">0</availablelevel7>
+				<availablelevel8 type="number">0</availablelevel8>
+				<availablelevel9 type="number">0</availablelevel9>
+				<castertype type="string">spontaneous</castertype>
+				<cc>
+					<misc type="number">0</misc>
+				</cc>
+				<cl type="number">3</cl>
+				<dc>
+					<ability type="string">charisma</ability>
+					<abilitymod type="number">3</abilitymod>
+					<misc type="number">0</misc>
+					<total type="number">13</total>
+				</dc>
+				<label type="string">Sorcerer</label>
+				<levels>
+					<level0>
+						<level type="number">0</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells>
+							<id-00001>
+								<actions>
+									<cast>
+										<srnotallowed type="number">1</srnotallowed>
+										<type type="string">cast</type>
+									</cast>
+									<zeffect-1>
+										<durmult type="number">10</durmult>
+										<durstat type="string">cl</durstat>
+										<label type="string">Detect Magic</label>
+										<targeting type="string">self</targeting>
+										<type type="string">effect</type>
+									</zeffect-1>
+								</actions>
+								<cast type="number">0</cast>
+								<castingtime type="string">1 standard action</castingtime>
+								<components type="string">V, S</components>
+								<cost type="number">0</cost>
+								<description type="string">You detect magical auras. The amount of information revealed depends on how long you study a particular area or subject.\n\n1st Round : Presence or absence of magical auras.\n\n2nd Round : Number of different magical auras and the power of the most potent aura.\n\n3rd Round : The strength and location of each aura. If the items or creatures bearing the auras are in line of sight, you can make Knowledge (Arcana) skill checks to determine the school of magic involved in each. (Make one check per aura; DC 15 + spell level, or 15 + half caster level for a nonspell effect.) If the aura eminates from a magic item, you can attempt to identify its properties (see Spellcraft).Magical areas, multiple types of magic, or strong local magical emanations may distort or conceal weaker auras.\n\nAura Strength : An aura's power depends on a spell's functioning spell level or an item's caster level. If an aura falls into more than one category, detect magic indicates the stronger of the two.\n\n[Spell or Object] [Faint] [Moderate] [Strong] [Overwhelming]\n[Functioning spell (spell level)] [3rd or lower] [4th-6th] [7th-9th] [10th+ (deity-level)]\n[Magic item (caster level)] [5th or lower] [6th-11th] [12th-20th] [21st+ (artifact)]\n\nLingering Aura : A magical aura lingers after its original source dissipates (in the case of a spell) or is destroyed (in the case of a magic item). If detect magic is cast and directed at such a location, the spell indicates an aura strength of dim (even weaker than a faint aura). How long the aura lingers at this dim level depends on its original power:[Original Strength] [Duration of Lingering Aura]\n\n[Original Strength] [Duration of Lingering Aura]\n[Faint] [1d6 rounds]\n[Moderate] [1d6 minutes]\n[Strong] [1d6x10 minutes]\n[Overwhelming] [1d6 days]\n\nOutsiders and elementals are not magical in themselves, but if they are summoned, the conjuration spell registers. Each round, you can turn to detect magic in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.\n\nDetect magic can be made permanent with a permanency spell.\n\nSource: Core Rulebook</description>
+								<description_full type="formattedtext">
+									<p>You detect magical auras. The amount of information revealed depends on how long you study a particular area or subject.</p>
+									<p>
+										<b>1st Round </b>: Presence or absence of magical auras.</p>
+									<p>
+										<b>2nd Round </b>: Number of different magical auras and the power of the most potent aura.</p>
+									<p>
+										<b>3rd Round </b>: The strength and location of each aura. If the items or creatures bearing the auras are in line of sight, you can make Knowledge (Arcana) skill checks to determine the school of magic involved in each. (Make one check per aura; DC 15 + spell level, or 15 + half caster level for a nonspell effect.) If the aura eminates from a magic item, you can attempt to identify its properties (see Spellcraft).Magical areas, multiple types of magic, or strong local magical emanations may distort or conceal weaker auras.</p>
+									<p>
+										<b>Aura Strength </b>: An aura's power depends on a spell's functioning spell level or an item's caster level. If an aura falls into more than one category, detect magic indicates the stronger of the two.</p>
+									<table>
+										<tr>
+											<td>
+												<b>Spell or Object</b>
+											</td>
+											<td>
+												<b>Faint</b>
+											</td>
+											<td>
+												<b>Moderate</b>
+											</td>
+											<td>
+												<b>Strong</b>
+											</td>
+											<td>
+												<b>Overwhelming</b>
+											</td>
+										</tr>
+										<tr>
+											<td>Functioning spell (spell level)</td>
+											<td>3rd or lower</td>
+											<td>4th-6th</td>
+											<td>7th-9th</td>
+											<td>10th+ (deity-level)</td>
+										</tr>
+										<tr>
+											<td>Magic item (caster level)</td>
+											<td>5th or lower</td>
+											<td>6th-11th</td>
+											<td>12th-20th</td>
+											<td>21st+ (artifact)</td>
+										</tr>
+									</table>
+									<p>
+										<b>Lingering Aura </b>: A magical aura lingers after its original source dissipates (in the case of a spell) or is destroyed (in the case of a magic item). If detect magic is cast and directed at such a location, the spell indicates an aura strength of dim (even weaker than a faint aura). How long the aura lingers at this dim level depends on its original power:[Original Strength] [Duration of Lingering Aura]</p>
+									<table>
+										<tr>
+											<td>
+												<b>Original Strength</b>
+											</td>
+											<td>
+												<b>Duration of Lingering Aura</b>
+											</td>
+										</tr>
+										<tr>
+											<td>Faint</td>
+											<td>1d6 rounds</td>
+										</tr>
+										<tr>
+											<td>Moderate</td>
+											<td>1d6 minutes</td>
+										</tr>
+										<tr>
+											<td>Strong</td>
+											<td>1d6x10 minutes</td>
+										</tr>
+										<tr>
+											<td>Overwhelming</td>
+											<td>1d6 days</td>
+										</tr>
+									</table>
+									<p>Outsiders and elementals are not magical in themselves, but if they are summoned, the conjuration spell registers. Each round, you can turn to detect magic in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.</p>
+									<p>Detect magic can be made permanent with a permanency spell.</p>
+									<p>
+										<b>Source: </b>
+										<i>Core Rulebook</i>
+									</p>
+								</description_full>
+								<duration type="string">concentration, up to 1 min./level (D)</duration>
+								<effect type="string">cone-shaped emanation</effect>
+								<level type="string">Adept 0, Arcanist 0, Bard 0, Cleric 0, Druid 0, Hunter 0, Inquisitor 0, Magus 0, Medium 0, Mesmerist 0, Occultist 0, Oracle 0, Psychic 0, Shaman 0, Skald 0, Sorcerer 0, Spiritualist 0, Summoner 0, Summoner (Unchained) 0, Warpriest 0, Witch 0, Wizard 0</level>
+								<linkedspells />
+								<name type="string">Detect Magic</name>
+								<prepared type="number">0</prepared>
+								<range type="string">60 ft.</range>
+								<save type="string">none</save>
+								<school type="string">Divination</school>
+								<shortdescription type="string">Detects spells and magic items within 60 ft.</shortdescription>
+								<sr type="string">no</sr>
+							</id-00001>
+							<id-00004>
+								<actions>
+									<cast>
+										<order type="number">1</order>
+										<othertags type="string">light; zero; </othertags>
+										<school type="string">evocation</school>
+										<stype type="string">spell</stype>
+										<type type="string">cast</type>
+									</cast>
+									<zeffect-1>
+										<durmod type="number">10</durmod>
+										<label type="string">Dancing Lights;LIGHT:20 light</label>
+										<order type="number">2</order>
+										<targeting type="string">self</targeting>
+										<type type="string">effect</type>
+									</zeffect-1>
+								</actions>
+								<cast type="number">0</cast>
+								<castingtime type="string">1 standard action</castingtime>
+								<components type="string">V, S</components>
+								<cost type="number">0</cost>
+								<description type="string">Depending on the version selected, you create up to four lights that resemble lanterns or torches (and cast that amount of light), or up to four glowing spheres of light (which look like will-o'-wisps), or one faintly glowing, vaguely humanoid shape. The dancing lights must stay within a 10-foot-radius area in relation to each other but otherwise move as you desire (no concentration required): forward or back, up or down, straight or turning corners, or the like. The lights can move up to 100 feet per round. A light winks out if the distance between you and it exceeds the spell's range.You can only have one dancing lights spell active at any one time. If you cast this spell while another casting is still in effect, the previous casting is dispelled. If you make this spell permanent, it does not count against this limit.\n\nDancing lights can be made permanent with a permanency spell.\n\nSource: Core Rulebook</description>
+								<description_full type="formattedtext">
+									<p>Depending on the version selected, you create up to four lights that resemble lanterns or torches (and cast that amount of light), or up to four glowing spheres of light (which look like will-o'-wisps), or one faintly glowing, vaguely humanoid shape. The dancing lights must stay within a 10-foot-radius area in relation to each other but otherwise move as you desire (no concentration required): forward or back, up or down, straight or turning corners, or the like. The lights can move up to 100 feet per round. A light winks out if the distance between you and it exceeds the spell's range.You can only have one dancing lights spell active at any one time. If you cast this spell while another casting is still in effect, the previous casting is dispelled. If you make this spell permanent, it does not count against this limit.</p>
+									<p>Dancing lights can be made permanent with a permanency spell.</p>
+									<p>
+										<b>Source: </b>
+										<i>Core Rulebook</i>
+									</p>
+								</description_full>
+								<duration type="string">1 minute (D)</duration>
+								<effect type="string">up to four lights, all within a 10- ft.-radius area</effect>
+								<level type="string">Arcanist 0, Bard 0, Magus 0, Medium 0, Mesmerist 0, Occultist 0, Psychic 0, Shaman 0, Skald 0, Sorcerer 0, Witch 0, Wizard 0</level>
+								<linkedspells />
+								<name type="string">Dancing Lights</name>
+								<prepared type="number">0</prepared>
+								<range type="string">Medium (100 ft. + 10 ft./level)</range>
+								<save type="string">none</save>
+								<school type="string">Evocation [light]</school>
+								<shortdescription type="string">Creates torches or other lights.</shortdescription>
+								<sr type="string">no</sr>
+							</id-00004>
+							<id-00006>
+								<actions>
+									<cast>
+										<order type="number">1</order>
+										<othertags type="string">figment; zero; disbelief; </othertags>
+										<savetype type="string">will</savetype>
+										<school type="string">illusion</school>
+										<srnotallowed type="number">1</srnotallowed>
+										<stype type="string">spell</stype>
+										<type type="string">cast</type>
+									</cast>
+									<zeffect-1>
+										<durmult type="number">1</durmult>
+										<durstat type="string">cl</durstat>
+										<label type="string">Ghost Sound</label>
+										<order type="number">2</order>
+										<targeting type="string">self</targeting>
+										<type type="string">effect</type>
+									</zeffect-1>
+								</actions>
+								<cast type="number">0</cast>
+								<castingtime type="string">1 standard action</castingtime>
+								<components type="string">V, S, M</components>
+								<cost type="number">0</cost>
+								<description type="string">Ghost sound allows you to create a volume of sound that rises, recedes, approaches, or remains at a fixed place. You choose what type of sound ghost sound creates when casting it and cannot thereafter change the sound's basic character. The volume of sound created depends on your level. You can produce as much noise as four normal humans per caster level (maximum twenty humans). Thus talking, singing, shouting, walking, marching, or running sounds can be created. The noise a ghost sound spell produces can be virtually any type of sound within the volume limit. A horde of rats running and squeaking is about the same volume as eight humans running and shouting. A roaring lion is equal to the noise from 16 humans, while a roaring dragon is equal to the noise from 32 humans. Ghost sound can enhance the effectiveness of a silent image spell.Ghost sound can be made permanent with a permanency spell.\n\nSource: Core Rulebook</description>
+								<description_full type="formattedtext">
+									<p>Ghost sound allows you to create a volume of sound that rises, recedes, approaches, or remains at a fixed place. You choose what type of sound ghost sound creates when casting it and cannot thereafter change the sound's basic character. The volume of sound created depends on your level. You can produce as much noise as four normal humans per caster level (maximum twenty humans). Thus talking, singing, shouting, walking, marching, or running sounds can be created. The noise a ghost sound spell produces can be virtually any type of sound within the volume limit. A horde of rats running and squeaking is about the same volume as eight humans running and shouting. A roaring lion is equal to the noise from 16 humans, while a roaring dragon is equal to the noise from 32 humans. Ghost sound can enhance the effectiveness of a silent image spell.Ghost sound can be made permanent with a permanency spell.</p>
+									<p>
+										<b>Source: </b>
+										<i>Core Rulebook</i>
+									</p>
+								</description_full>
+								<duration type="string">1 round/level (D)</duration>
+								<effect type="string">illusory sounds</effect>
+								<level type="string">Adept 0, Arcanist 0, Bard 0, Magus 0, Medium 0, Mesmerist 0, Occultist 0, Psychic 0, Skald 0, Sorcerer 0, Wizard 0</level>
+								<linkedspells />
+								<name type="string">Ghost Sound</name>
+								<prepared type="number">0</prepared>
+								<range type="string">close (25 ft. + 5 ft./2 levels)</range>
+								<save type="string">Will disbelief (if interacted with)</save>
+								<school type="string">Illusion (Figment)</school>
+								<shortdescription type="string">Figment sounds.</shortdescription>
+								<sr type="string">no</sr>
+							</id-00006>
+							<id-00007>
+								<actions>
+									<cast>
+										<order type="number">1</order>
+										<othertags type="string">zero; </othertags>
+										<school type="string">transmutation</school>
+										<srnotallowed type="number">1</srnotallowed>
+										<stype type="string">spell</stype>
+										<type type="string">cast</type>
+									</cast>
+									<zeffect-1>
+										<label type="string">Mage Hand</label>
+										<order type="number">2</order>
+										<targeting type="string">self</targeting>
+										<type type="string">effect</type>
+									</zeffect-1>
+									<zeffect-1-r>
+										<label type="string">REMOVE:Mage Hand</label>
+										<order type="number">3</order>
+										<targeting type="string">self</targeting>
+										<type type="string">effect</type>
+									</zeffect-1-r>
+								</actions>
+								<cast type="number">0</cast>
+								<castingtime type="string">1 standard action</castingtime>
+								<components type="string">V, S</components>
+								<cost type="number">0</cost>
+								<description type="string">You point your finger at an object and can lift it and move it at will from a distance. As a move action, you can propel the object as far as 15 feet in any direction, though the spell ends if the distance between you and the object ever exceeds the spell's range.\n\nSource: Core Rulebook</description>
+								<description_full type="formattedtext">
+									<p>You point your finger at an object and can lift it and move it at will from a distance. As a move action, you can propel the object as far as 15 feet in any direction, though the spell ends if the distance between you and the object ever exceeds the spell's range.</p>
+									<p>
+										<b>Source: </b>
+										<i>Core Rulebook</i>
+									</p>
+								</description_full>
+								<duration type="string">concentration</duration>
+								<effect type="string">one nonmagical, unattended object weighing up to 5 lb.</effect>
+								<level type="string">Arcanist 0, Bard 0, Magus 0, Medium 0, Mesmerist 0, Occultist 0, Psychic 0, Skald 0, Sorcerer 0, Spiritualist 0, Summoner 0, Summoner (Unchained) 0, Wizard 0</level>
+								<linkedspells />
+								<name type="string">Mage Hand</name>
+								<prepared type="number">0</prepared>
+								<range type="string">close (25 ft. + 5 ft./2 levels)</range>
+								<save type="string">none</save>
+								<school type="string">Transmutation</school>
+								<shortdescription type="string">5-pound telekinesis.</shortdescription>
+								<sr type="string">no</sr>
+							</id-00007>
+							<id-00008>
+								<actions>
+									<cast>
+										<order type="number">1</order>
+										<othertags type="string">zero; object; </othertags>
+										<school type="string">transmutation</school>
+										<stype type="string">spell</stype>
+										<type type="string">cast</type>
+									</cast>
+								</actions>
+								<cast type="number">0</cast>
+								<castingtime type="string">1 standard action</castingtime>
+								<components type="string">V, S, F (a brass key)</components>
+								<cost type="number">0</cost>
+								<description type="string">You can open or close (your choice) a door, chest, box, window, bag, pouch, bottle, barrel, or other container. If anything resists this activity (such as a bar on a door or a lock on a chest), the spell fails. In addition, the spell can only open and close things weighing 30 pounds or less. Thus, doors, chests, and similar objects sized for enormous creatures may be beyond this spell's ability to affect.\n\nSource: Core Rulebook</description>
+								<description_full type="formattedtext">
+									<p>You can open or close (your choice) a door, chest, box, window, bag, pouch, bottle, barrel, or other container. If anything resists this activity (such as a bar on a door or a lock on a chest), the spell fails. In addition, the spell can only open and close things weighing 30 pounds or less. Thus, doors, chests, and similar objects sized for enormous creatures may be beyond this spell's ability to affect.</p>
+									<p>
+										<b>Source: </b>
+										<i>Core Rulebook</i>
+									</p>
+								</description_full>
+								<duration type="string">instantaneous</duration>
+								<effect type="string">object weighing up to 30 lb. or portal that can be opened or closed</effect>
+								<level type="string">Arcanist 0, Bard 0, Magus 0, Medium 0, Mesmerist 0, Occultist 0, Psychic 0, Skald 0, Sorcerer 0, Spiritualist 0, Summoner 0, Summoner (Unchained) 0, Wizard 0</level>
+								<linkedspells />
+								<name type="string">Open/Close</name>
+								<prepared type="number">0</prepared>
+								<range type="string">close (25 ft. + 5 ft./2 levels)</range>
+								<save type="string">will negates (object)</save>
+								<school type="string">Transmutation</school>
+								<shortdescription type="string">Opens or closes small or light things.</shortdescription>
+								<sr type="string">yes (object)</sr>
+							</id-00008>
+						</spells>
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level0>
+					<level1>
+						<level type="number">1</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells>
+							<id-00001>
+								<actions>
+									<cast>
+										<srnotallowed type="number">1</srnotallowed>
+										<type type="string">cast</type>
+									</cast>
+									<zeffect-1>
+										<durmult type="number">60</durmult>
+										<durstat type="string">cl</durstat>
+										<durunit type="string">minute</durunit>
+										<label type="string">Mage Armor;AC:4 armor</label>
+										<type type="string">effect</type>
+									</zeffect-1>
+								</actions>
+								<cast type="number">0</cast>
+								<castingtime type="string">1 standard action</castingtime>
+								<components type="string">V, S, F (a piece of cured leather)</components>
+								<cost type="number">1</cost>
+								<description type="string">An invisible but tangible field of force surrounds the subject of a mage armor spell, providing a +4 armor bonus to AC. Unlike mundane armor, mage armor entails no armor check penalty, arcane spell failure chance, or speed reduction. Since mage armor is made of force, incorporeal creatures can't bypass it the way they do normal armor.\n\nMythic Enhanced\n\nThe armor bonus increases to +6. There is a 50% chance that any critical hit or sneak attack made against the target is negated and treated as a normal hit, as if the target were wearing moderate fortification armor.\n\nSource: Core Rulebook</description>
+								<description_full type="formattedtext">
+									<p>An invisible but tangible field of force surrounds the subject of a mage armor spell, providing a +4 armor bonus to AC. Unlike mundane armor, mage armor entails no armor check penalty, arcane spell failure chance, or speed reduction. Since mage armor is made of force, incorporeal creatures can't bypass it the way they do normal armor.</p>
+									<h>Mythic Enhanced</h>
+									<p>The armor bonus increases to +6. There is a 50% chance that any critical hit or sneak attack made against the target is negated and treated as a normal hit, as if the target were wearing moderate fortification armor.</p>
+									<p>
+										<b>Source: </b>
+										<i>Core Rulebook</i>
+									</p>
+								</description_full>
+								<duration type="string">1 hour/level (D)</duration>
+								<effect type="string">creature touched</effect>
+								<level type="string">Arcanist 1, Bloodrager 1, Occultist 1, Psychic 1, Sorcerer 1, Spiritualist 1, Summoner 1, Summoner (Unchained) 1, Witch 1, Wizard 1</level>
+								<linkedspells />
+								<name type="string">Mage Armor [Y]</name>
+								<prepared type="number">0</prepared>
+								<range type="string">touch</range>
+								<save type="string">Will negates (harmless)</save>
+								<school type="string">Conjuration (creation) [force]</school>
+								<shortdescription type="string">Gives subject +4 armor bonus.</shortdescription>
+								<sr type="string">no</sr>
+							</id-00001>
+							<id-00002>
+								<actions>
+									<cast>
+										<order type="number">1</order>
+										<othertags type="string">creation; one; </othertags>
+										<savetype type="string">reflex</savetype>
+										<school type="string">conjuration</school>
+										<srnotallowed type="number">1</srnotallowed>
+										<stype type="string">spell</stype>
+										<type type="string">cast</type>
+									</cast>
+									<zeffect-1>
+										<durmult type="number">1</durmult>
+										<durstat type="string">cl</durstat>
+										<durunit type="string">minute</durunit>
+										<label type="string">Grease</label>
+										<order type="number">2</order>
+										<type type="string">effect</type>
+									</zeffect-1>
+									<zeffect-2>
+										<durmult type="number">1</durmult>
+										<durstat type="string">cl</durstat>
+										<durunit type="string">minute</durunit>
+										<label type="string">Grease;CMD:10;CMB:10;SKILL:10 circumstance, escape artist</label>
+										<order type="number">3</order>
+										<type type="string">effect</type>
+									</zeffect-2>
+								</actions>
+								<cast type="number">2</cast>
+								<castingtime type="string">1 standard action</castingtime>
+								<components type="string">V, S, M (butter)</components>
+								<cost type="number">1</cost>
+								<description type="string">A grease spell covers a solid surface with a layer of slippery grease. Any creature in the area when the spell is cast must make a successful Reflex save or fall. A creature can walk within or through the area of grease at half normal speed with a DC 10 Acrobatics check. Failure means it can't move that round (and must then make a Reflex save or fall), while failure by 5 or more means it falls (see the Acrobatics skill for details). Creatures that do not move on their turn do not need to make this check and are not considered flat-footed.The spell can also be used to create a greasy coating on an item. Material objects not in use are always affected by this spell, while an object wielded or employed by a creature requires its bearer to make a Reflex saving throw to avoid the effect. If the initial saving throw fails, the creature immediately drops the item. A saving throw must be made in each round that the creature attempts to pick up or use the greased item. A creature wearing greased armor or clothing gains a +10 circumstance bonus on Escape Artist checks and combat maneuver checks made to escape a grapple, and to their CMD to avoid being grappled.\n\nMythic Enhanced\n\nIf you cast mythic grease on an area, add your tier to the Acrobatics DC to move within or through the area. If you cast it on a creature's armor or clothing, add your tier to its Escape Artist checks and combat maneuver checks attempted to escape a grapple and to its CMD to avoid being grappled.\n\nAugmented You can expend two uses of mythic power to make the grease flammable. It ignites from any fire at least the size of a candle flame. If a greased area is ignited, any creature in the area on your turn takes 1d3 points of fire damage and might catch on fire (Core Rulebook 444). If a greased creature is ignited, it takes 2d6 points of fire damage, and might catch on fire; add your tier to the save DC.\n\nSource: Core Rulebook</description>
+								<description_full type="formattedtext">
+									<p>A grease spell covers a solid surface with a layer of slippery grease. Any creature in the area when the spell is cast must make a successful Reflex save or fall. A creature can walk within or through the area of grease at half normal speed with a DC 10 Acrobatics check. Failure means it can't move that round (and must then make a Reflex save or fall), while failure by 5 or more means it falls (see the Acrobatics skill for details). Creatures that do not move on their turn do not need to make this check and are not considered flat-footed.The spell can also be used to create a greasy coating on an item. Material objects not in use are always affected by this spell, while an object wielded or employed by a creature requires its bearer to make a Reflex saving throw to avoid the effect. If the initial saving throw fails, the creature immediately drops the item. A saving throw must be made in each round that the creature attempts to pick up or use the greased item. A creature wearing greased armor or clothing gains a +10 circumstance bonus on Escape Artist checks and combat maneuver checks made to escape a grapple, and to their CMD to avoid being grappled.</p>
+									<h>Mythic Enhanced</h>
+									<p>If you cast mythic grease on an area, add your tier to the Acrobatics DC to move within or through the area. If you cast it on a creature's armor or clothing, add your tier to its Escape Artist checks and combat maneuver checks attempted to escape a grapple and to its CMD to avoid being grappled.</p>
+									<p>
+										<b>Augmented </b>You can expend two uses of mythic power to make the grease flammable. It ignites from any fire at least the size of a candle flame. If a greased area is ignited, any creature in the area on your turn takes 1d3 points of fire damage and might catch on fire (Core Rulebook 444). If a greased creature is ignited, it takes 2d6 points of fire damage, and might catch on fire; add your tier to the save DC.</p>
+									<p>
+										<b>Source: </b>
+										<i>Core Rulebook</i>
+									</p>
+								</description_full>
+								<duration type="string">1 min./level (D)</duration>
+								<effect type="string">one object or a 10-ft. square</effect>
+								<level type="string">Arcanist 1, Bard 1, Magus 1, Mesmerist 1, Skald 1, Sorcerer 1, Summoner 1, Summoner (Unchained) 1, Wizard 1</level>
+								<linkedspells />
+								<name type="string">Grease [Y]</name>
+								<prepared type="number">0</prepared>
+								<range type="string">close (25 ft. + 5 ft./2 levels)</range>
+								<save type="string">see text</save>
+								<school type="string">Conjuration (creation)</school>
+								<shortdescription type="string">Makes 10-ft. square or one object slippery.</shortdescription>
+								<sr type="string">no</sr>
+							</id-00002>
+							<id-00003>
+								<actions>
+									<cast>
+										<order type="number">1</order>
+										<othertags type="string">figment; one; disbelief; </othertags>
+										<savetype type="string">will</savetype>
+										<school type="string">illusion</school>
+										<srnotallowed type="number">1</srnotallowed>
+										<stype type="string">spell</stype>
+										<type type="string">cast</type>
+									</cast>
+									<zeffect-1>
+										<label type="string">Silent Image</label>
+										<order type="number">2</order>
+										<targeting type="string">self</targeting>
+										<type type="string">effect</type>
+									</zeffect-1>
+									<zeffect-1-r>
+										<label type="string">REMOVE:Silent Image</label>
+										<order type="number">3</order>
+										<type type="string">effect</type>
+									</zeffect-1-r>
+								</actions>
+								<cast type="number">0</cast>
+								<castingtime type="string">1 standard action</castingtime>
+								<components type="string">V, S, F (a bit of fleece)</components>
+								<cost type="number">1</cost>
+								<description type="string">This spell creates the visual illusion of an object, creature, or force, as visualized by you. The illusion does not create sound, smell, texture, or temperature. You can move the image within the limits of the size of the effect.\n\nMythic Enhanced\n\nThe duration increases to concentration + 1 round per caster level, and the effect increases to a visual figment that can't extend beyond eight 10-foot cubes + 1 10-foot cube per caster level.\n\nAugmented (6th) If you expend two uses of mythic power, the duration changes to concentration + 1 minute per caster level and the effect changes to a visual figment no larger than a 50-foot emanation. An augmented mythic silent image can't move.\n\nSource: Core Rulebook</description>
+								<description_full type="formattedtext">
+									<p>This spell creates the visual illusion of an object, creature, or force, as visualized by you. The illusion does not create sound, smell, texture, or temperature. You can move the image within the limits of the size of the effect.</p>
+									<h>Mythic Enhanced</h>
+									<p>The duration increases to concentration + 1 round per caster level, and the effect increases to a visual figment that can't extend beyond eight 10-foot cubes + 1 10-foot cube per caster level.</p>
+									<p>
+										<b>Augmented (6th) </b>If you expend two uses of mythic power, the duration changes to concentration + 1 minute per caster level and the effect changes to a visual figment no larger than a 50-foot emanation. An augmented mythic silent image can't move.</p>
+									<p>
+										<b>Source: </b>
+										<i>Core Rulebook</i>
+									</p>
+								</description_full>
+								<duration type="string">concentration</duration>
+								<effect type="string">visual figment that cannot extend beyond four 10-ft. cubes + one 10-ft. cube/level (S)</effect>
+								<level type="string">Arcanist 1, Bard 1, Magus 1, Medium 1, Mesmerist 1, Occultist 1, Psychic 1, Skald 1, Sorcerer 1, Wizard 1</level>
+								<linkedspells />
+								<name type="string">Silent Image [Y]</name>
+								<prepared type="number">0</prepared>
+								<range type="string">long (400 ft. + 40 ft./level)</range>
+								<save type="string">Will disbelief (if interacted with)</save>
+								<school type="string">Illusion (figment)</school>
+								<shortdescription type="string">Creates minor illusion of your design.</shortdescription>
+								<sr type="string">no</sr>
+							</id-00003>
+						</spells>
+						<totalcast type="number">2</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level1>
+					<level2>
+						<level type="number">2</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level2>
+					<level3>
+						<level type="number">3</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level3>
+					<level4>
+						<level type="number">4</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level4>
+					<level5>
+						<level type="number">5</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level5>
+					<level6>
+						<level type="number">6</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level6>
+					<level7>
+						<level type="number">7</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level7>
+					<level8>
+						<level type="number">8</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level8>
+					<level9>
+						<level type="number">9</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level9>
+				</levels>
+				<points type="number">0</points>
+				<pointsused type="number">0</pointsused>
+				<powersource type="string">arcane</powersource>
+				<sp type="number">0</sp>
+			</id-00001>
+			<id-00002>
+				<availablelevel0 type="number">0</availablelevel0>
+				<availablelevel1 type="number">0</availablelevel1>
+				<availablelevel2 type="number">0</availablelevel2>
+				<availablelevel3 type="number">0</availablelevel3>
+				<availablelevel4 type="number">3</availablelevel4>
+				<availablelevel5 type="number">0</availablelevel5>
+				<availablelevel6 type="number">0</availablelevel6>
+				<availablelevel7 type="number">0</availablelevel7>
+				<availablelevel8 type="number">0</availablelevel8>
+				<availablelevel9 type="number">0</availablelevel9>
+				<castertype type="string">spontaneous</castertype>
+				<cc>
+					<misc type="number">0</misc>
+				</cc>
+				<cl type="number">3</cl>
+				<dc>
+					<ability type="string">charisma</ability>
+					<abilitymod type="number">3</abilitymod>
+					<misc type="number">0</misc>
+					<total type="number">13</total>
+				</dc>
+				<label type="string">Spell-Like</label>
+				<levels>
+					<level0>
+						<level type="number">0</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level0>
+					<level1>
+						<level type="number">1</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level1>
+					<level2>
+						<level type="number">2</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level2>
+					<level3>
+						<level type="number">3</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level3>
+					<level4>
+						<level type="number">4</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells>
+							<id-00001>
+								<actions>
+									<cast>
+										<order type="number">1</order>
+										<othertags type="string">four; harmless; </othertags>
+										<school type="string">transmutation</school>
+										<stype type="string">spell</stype>
+										<type type="string">cast</type>
+									</cast>
+									<zeffect-1>
+										<durmult type="number">60</durmult>
+										<durstat type="string">cl</durstat>
+										<durunit type="string">minute</durunit>
+										<label type="string">Darkvision;VISION:60 darkvision</label>
+										<order type="number">2</order>
+										<type type="string">effect</type>
+									</zeffect-1>
+								</actions>
+								<cast type="number">0</cast>
+								<castingtime type="string">1 standard action</castingtime>
+								<components type="string">V, S, M (either a pinch of dried carrot or an agate)</components>
+								<cost type="number">7</cost>
+								<description type="string">The subject gains the ability to see 60 feet even in total darkness. Darkvision is black and white only but otherwise like normal sight.\n\nDarkvision can be made permanent with a permanency spell.\n\nSource: Core Rulebook</description>
+								<description_full type="formattedtext">
+									<p>The subject gains the ability to see 60 feet even in total darkness. Darkvision is black and white only but otherwise like normal sight.</p>
+									<p>Darkvision can be made permanent with a permanency spell.</p>
+									<p>
+										<b>Source: </b>
+										<i>Core Rulebook</i>
+									</p>
+								</description_full>
+								<duration type="string">1 hour/level</duration>
+								<effect type="string">creature touched</effect>
+								<level type="string">Alchemist 2, Antipaladin 2, Arcanist 2, Hunter 3, Investigator 2, Medium 2, Occultist 2, Psychic 2, Ranger 3, Sorcerer 2, Wizard 2</level>
+								<linkedspells />
+								<name type="string">Darkvision</name>
+								<prepared type="number">0</prepared>
+								<range type="string">touch</range>
+								<save type="string">Will negates (harmless)</save>
+								<school type="string">Transmutation</school>
+								<shortdescription type="string">See 60 ft. in total darkness.</shortdescription>
+								<sr type="string">yes (harmless)</sr>
+							</id-00001>
+							<id-00002>
+								<actions>
+									<cast>
+										<order type="number">1</order>
+										<othertags type="string">glamer; four; harmless; </othertags>
+										<school type="string">illusion</school>
+										<stype type="string">spell</stype>
+										<type type="string">cast</type>
+									</cast>
+									<zeffect-1>
+										<durmult type="number">1</durmult>
+										<durstat type="string">cl</durstat>
+										<label type="string">Invisibility, Greater;NIFT:CUSTOM(SeeInv);Invisible</label>
+										<order type="number">2</order>
+										<type type="string">effect</type>
+									</zeffect-1>
+									<zeffect-1-r>
+										<label type="string">REMOVE:Invisibility, Greater;NIFT:CUSTOM(SeeInv);Invisible</label>
+										<order type="number">3</order>
+										<type type="string">effect</type>
+									</zeffect-1-r>
+								</actions>
+								<cast type="number">2</cast>
+								<castingtime type="string">1 standard action</castingtime>
+								<components type="string">V, S</components>
+								<cost type="number">7</cost>
+								<description type="string">This spell functions like invisibility, except that it doesn't end if the subject attacks.\n\n*Invisibility\n\nSource: Core Rulebook</description>
+								<description_full type="formattedtext">
+									<p>This spell functions like invisibility, except that it doesn't end if the subject attacks.</p>
+									<linklist>
+										<link class="spelldesc" recordname="spelldesc.invisibility@PFRPG - Spellbook Extended">Invisibility</link>
+									</linklist>
+									<p>
+										<b>Source: </b>
+										<i>Core Rulebook</i>
+									</p>
+								</description_full>
+								<duration type="string">1 round/level (D)</duration>
+								<effect type="string">you or a creature or object weighing no more than 100 lbs./level</effect>
+								<level type="string">Alchemist 4, Antipaladin 4, Arcanist 4, Bard 4, Inquisitor 4, Investigator 4, Magus 4, Medium 3, Mesmerist 4, Occultist 4, Psychic 4, Skald 4, Sorcerer 4, Spiritualist 4, Summoner 3, Summoner (Unchained) 4, Wizard 4</level>
+								<linkedspells>
+									<id-00001>
+										<link type="windowreference">
+											<class>spelldesc</class>
+											<recordname>spelldesc.invisibility@PFRPG - Spellbook Extended</recordname>
+										</link>
+										<linkedname type="string">Invisibility</linkedname>
+									</id-00001>
+								</linkedspells>
+								<name type="string">Invisibility, Greater</name>
+								<prepared type="number">0</prepared>
+								<range type="string">you or creature touched</range>
+								<save type="string">Will negates (harmless)</save>
+								<school type="string">Illusion (glamer)</school>
+								<shortdescription type="string">As invisibility, but subject can attack and stay invisible.</shortdescription>
+								<sr type="string">yes (harmless)</sr>
+							</id-00002>
+						</spells>
+						<totalcast type="number">2</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level4>
+					<level5>
+						<level type="number">5</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level5>
+					<level6>
+						<level type="number">6</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level6>
+					<level7>
+						<level type="number">7</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level7>
+					<level8>
+						<level type="number">8</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level8>
+					<level9>
+						<level type="number">9</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level9>
+				</levels>
+				<points type="number">0</points>
+				<pointsused type="number">0</pointsused>
+				<sp type="number">0</sp>
+			</id-00002>
+		</spellset>
+		<temp />
+		<token type="token">campaign/tokens/sly_token.png</token>
+		<traitlist>
+			<id-00001>
+				<effectlist />
+				<locked type="number">1</locked>
+				<name type="string">Darkvision, 60'</name>
+				<text type="formattedtext">
+					<list>
+						<li>Place the text below on the Main Tab, on the Vision / Senses line.</li>
+					</list>
+					<p>Darkvision 60</p>
+				</text>
+				<type type="string">Racial Trait</type>
+			</id-00001>
+			<id-00002>
+				<locked type="number">1</locked>
+				<name type="string">Low-Light Vision</name>
+				<text type="formattedtext">
+					<p>The barbarian's senses sharpen and she gains low-light vision while raging.</p>
+				</text>
+				<type type="string">Rage Power - Miscellaneous</type>
+			</id-00002>
+			<id-00003>
+				<name type="string">Telepathy, 100'</name>
+			</id-00003>
+			<id-00004>
+				<name type="string">Euphoric Breath, 5' cone</name>
+			</id-00004>
+			<id-00005>
+				<name type="string">Immune: Magic Sleep effects</name>
+			</id-00005>
+			<id-00006>
+				<name type="string">Immune: Paralysis</name>
+			</id-00006>
+		</traitlist>
+		<weaponlist>
+			<id-00001>
+				<attacks type="number">1</attacks>
+				<attackstat type="string">dexterity</attackstat>
+				<attackview1 type="number">11</attackview1>
+				<attackview2 type="number">6</attackview2>
+				<attackview3 type="number">1</attackview3>
+				<attackview4 type="number">-4</attackview4>
+				<bonus type="number">2</bonus>
+				<carried type="number">2</carried>
+				<critatkrange type="number">20</critatkrange>
+				<damagelist>
+					<id-00001>
+						<bonus type="number">0</bonus>
+						<critmult type="number">2</critmult>
+						<dice type="dice">d3</dice>
+						<stat type="string">strength</stat>
+						<statmult type="number">1</statmult>
+						<type type="string">bludgeoning,slashing,piercing</type>
+					</id-00001>
+				</damagelist>
+				<isidentified type="number">1</isidentified>
+				<name type="string">Bite, Small</name>
+				<shortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00001</recordname>
+				</shortcut>
+				<type type="number">0</type>
+			</id-00001>
+		</weaponlist>
+		<weaponspellset />
+		<weight type="string">7 lbs</weight>
+	</character>
+</root>

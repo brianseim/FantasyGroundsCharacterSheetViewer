@@ -2,7 +2,7 @@
   "name": "fg-character-sheet-viewer",
   "version": "1.0.0",
   "private": true,
-  "description": "Static viewer for Fantasy Grounds (Level Up A5E) character XML exports, hosted on GitHub Pages.",
+  "description": "Static viewer for Fantasy Grounds character XML exports (Level Up A5E, Pathfinder 1E, D&D 3.5E), hosted on GitHub Pages.",
   "type": "module",
   "scripts": {
     "check": "node tools/check.mjs",
