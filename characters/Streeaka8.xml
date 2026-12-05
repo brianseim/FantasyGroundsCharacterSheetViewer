@@ -1,0 +1,2139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root version="5.1" dataversion="20260124" release="1.1|3.5E:19|CoreRPG:8">
+	<character>
+		<abilities>
+			<charisma>
+				<base type="number">11</base>
+				<bonus type="number">0</bonus>
+				<bonusmodifier type="number">0</bonusmodifier>
+				<damage type="number">0</damage>
+				<perm type="number">0</perm>
+				<permbon type="number">1</permbon>
+				<score type="number">11</score>
+			</charisma>
+			<constitution>
+				<base type="number">16</base>
+				<bonus type="number">3</bonus>
+				<bonusmodifier type="number">0</bonusmodifier>
+				<damage type="number">0</damage>
+				<perm type="number">0</perm>
+				<permbon type="number">1</permbon>
+				<score type="number">16</score>
+			</constitution>
+			<dexterity>
+				<base type="number">15</base>
+				<bonus type="number">2</bonus>
+				<bonusmodifier type="number">0</bonusmodifier>
+				<damage type="number">0</damage>
+				<perm type="number">0</perm>
+				<permbon type="number">1</permbon>
+				<score type="number">15</score>
+			</dexterity>
+			<intelligence>
+				<base type="number">7</base>
+				<bonus type="number">-2</bonus>
+				<bonusmodifier type="number">0</bonusmodifier>
+				<damage type="number">0</damage>
+				<perm type="number">0</perm>
+				<permbon type="number">1</permbon>
+				<score type="number">7</score>
+			</intelligence>
+			<strength>
+				<abilperms>
+					<id-00001 />
+				</abilperms>
+				<base type="number">21</base>
+				<bonus type="number">5</bonus>
+				<bonusmodifier type="number">0</bonusmodifier>
+				<damage type="number">0</damage>
+				<perm type="number">0</perm>
+				<permbon type="number">1</permbon>
+				<score type="number">21</score>
+			</strength>
+			<wisdom>
+				<base type="number">10</base>
+				<bonus type="number">0</bonus>
+				<bonusmodifier type="number">0</bonusmodifier>
+				<damage type="number">0</damage>
+				<perm type="number">0</perm>
+				<permbon type="number">1</permbon>
+				<score type="number">10</score>
+			</wisdom>
+		</abilities>
+		<ac>
+			<sources>
+				<abilitymod type="number">2</abilitymod>
+				<abilitymod2 type="number">0</abilitymod2>
+				<armor type="number">0</armor>
+				<cmdabilitymod type="number">5</cmdabilitymod>
+				<cmdbasemod type="number">5</cmdbasemod>
+				<cmdmisc type="number">0</cmdmisc>
+				<deflection type="number">1</deflection>
+				<dodge type="number">0</dodge>
+				<ffmisc type="number">0</ffmisc>
+				<misc type="number">0</misc>
+				<naturalarmor type="number">10</naturalarmor>
+				<shield type="number">0</shield>
+				<size type="number">0</size>
+				<temporary type="number">0</temporary>
+				<touchmisc type="number">0</touchmisc>
+			</sources>
+			<totals>
+				<cmd type="number">23</cmd>
+				<flatfooted type="number">21</flatfooted>
+				<general type="number">23</general>
+				<touch type="number">13</touch>
+			</totals>
+		</ac>
+		<age type="string">44</age>
+		<alignment type="string">NG</alignment>
+		<attackbonus>
+			<base type="number">5</base>
+			<grapple>
+				<abilitymod type="number">5</abilitymod>
+				<misc type="number">0</misc>
+				<size type="number">0</size>
+				<temporary type="number">0</temporary>
+				<total type="number">10</total>
+			</grapple>
+			<melee>
+				<abilitymod type="number">5</abilitymod>
+				<misc type="number">0</misc>
+				<size type="number">0</size>
+				<temporary type="number">0</temporary>
+				<total type="number">10</total>
+			</melee>
+			<ranged>
+				<abilitymod type="number">2</abilitymod>
+				<misc type="number">0</misc>
+				<size type="number">0</size>
+				<temporary type="number">0</temporary>
+				<total type="number">7</total>
+			</ranged>
+		</attackbonus>
+		<classes>
+			<id-00001>
+				<favored type="number">0</favored>
+				<level type="number">8</level>
+				<name type="string">Eidolon</name>
+				<skillranks type="number">24</skillranks>
+				<skillranksused type="number">24</skillranksused>
+			</id-00001>
+		</classes>
+		<coinitemshortcut type="windowreference">
+			<class>item</class>
+			<recordname>..inventorylist.id-00015</recordname>
+		</coinitemshortcut>
+		<coins>
+			<id-00001>
+				<amount type="number">682</amount>
+				<name type="string">PP</name>
+			</id-00001>
+			<id-00002>
+				<amount type="number">4</amount>
+				<name type="string">GP</name>
+			</id-00002>
+			<id-00003>
+				<amount type="number">6</amount>
+				<name type="string">SP</name>
+			</id-00003>
+			<id-00004>
+				<amount type="number">0</amount>
+				<name type="string">CP</name>
+			</id-00004>
+		</coins>
+		<defenses>
+			<immunities type="string">36+18</immunities>
+			<sr>
+				<base type="number">0</base>
+				<misc type="number">0</misc>
+				<temporary type="number">0</temporary>
+				<total type="number">0</total>
+			</sr>
+		</defenses>
+		<deity type="string">Brigh</deity>
+		<effectlist />
+		<encumbrance>
+			<armorcheckpenalty type="number">0</armorcheckpenalty>
+			<armormaxstatbonus type="number">0</armormaxstatbonus>
+			<armormaxstatbonusactive type="number">0</armormaxstatbonusactive>
+			<armortype type="number">0</armortype>
+			<checkpenalty type="number">0</checkpenalty>
+			<checkpenaltyfromenc type="number">0</checkpenaltyfromenc>
+			<encumbrancelevel type="number">0</encumbrancelevel>
+			<heavyload type="number">460</heavyload>
+			<level type="number">0</level>
+			<liftoffground type="number">920</liftoffground>
+			<liftoverhead type="number">460</liftoverhead>
+			<lightload type="number">153</lightload>
+			<load type="number">104</load>
+			<maxstatbonus type="number">0</maxstatbonus>
+			<maxstatbonusfromenc type="number">0</maxstatbonusfromenc>
+			<mediumload type="number">306</mediumload>
+			<pushordrag type="number">2300</pushordrag>
+			<spellfailure type="number">0</spellfailure>
+			<strbonusfromeffects type="number">0</strbonusfromeffects>
+		</encumbrance>
+		<exp type="number">0</exp>
+		<expneeded type="number">0</expneeded>
+		<featlist>
+			<id-00001>
+				<benefit type="formattedtext">
+					<p>You gain two character traits of your choice (see Chapter 8). These traits must be chosen from different lists, and cannot be chosen from lists from which you have already selected a character trait. You must meet any additional qualifications for the character traits you choose.</p>
+					<p>
+						<b>Source: </b>Advanced Player's Guide</p>
+				</benefit>
+				<name type="string">Additional Traits</name>
+				<prerequisites type="string">-</prerequisites>
+				<summary type="string">You have more traits than normal.</summary>
+				<type type="string">General</type>
+			</id-00001>
+			<id-00002>
+				<name type="string">Drawback- Stigmatized</name>
+				<summary type="string">Drawback: Stigmatized: Effect You take a –3 penalty on Diplomacy checks to gather information or improve a creature’s attitude.</summary>
+			</id-00002>
+			<id-00003>
+				<benefit type="formattedtext">
+					<p>Choose one of the creature's natural attack forms (not an unarmed strike). The damage for this natural attack increases by one step on the following list, as if the creature's size had increased by one category. Damage dice increase as follows: 1d2, 1d3, 1d4, 1d6, 1d8, 2d6, 3d6, 4d6, 6d6, 8d6, 12d6. A weapon or attack that deals 1d10 points of damage increases as follows: 1d10, 2d8, 3d8, 4d8, 6d8, 8d8, 12d8.</p>
+				</benefit>
+				<name type="string">Improved Natural Attack (claws)</name>
+				<prerequisites type="string">Natural weapon, base attack bonus +4.</prerequisites>
+				<special type="formattedtext">
+					<p>This feat can be taken multiple times. Each time it is taken, it applies to a different natural attack.</p>
+					<p>
+						<b>Source: </b>Bestiary</p>
+				</special>
+				<summary type="string">Attacks made by one of this creature's natural attacks leave vicious wounds.</summary>
+				<type type="string">General</type>
+			</id-00003>
+			<id-00004>
+				<name type="string">Weapon Focus- Claws</name>
+			</id-00004>
+		</featlist>
+		<gender type="string">Male</gender>
+		<height type="string">5'6"</height>
+		<heropoint type="number">1</heropoint>
+		<hp>
+			<current type="number">54</current>
+			<nonlethal type="number">0</nonlethal>
+			<temporary type="number">0</temporary>
+			<total type="number">54</total>
+			<wounds type="number">0</wounds>
+		</hp>
+		<initiative>
+			<abilitymod type="number">2</abilitymod>
+			<misc type="number">0</misc>
+			<temporary type="number">0</temporary>
+			<total type="number">2</total>
+		</initiative>
+		<inventorylist>
+			<id-00001>
+				<bonus type="number">0</bonus>
+				<carried type="number">2</carried>
+				<cl type="number">0</cl>
+				<cost type="string">-</cost>
+				<count type="number">4</count>
+				<critical type="string">x2</critical>
+				<damage type="string">1d3</damage>
+				<damagetype type="string">Bludgeoning</damagetype>
+				<description type="formattedtext">
+					<p>Claws x2, Primary Attacks</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">0</locked>
+				<name type="string">Claws</name>
+				<pfslegal type="string">True</pfslegal>
+				<properties type="string">nonlethal</properties>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<slot type="string">Weapon</slot>
+				<subtype type="string">Simple Unarmed Melee</subtype>
+				<type type="string">Natural Weapon</type>
+				<weight type="number">0</weight>
+			</id-00001>
+			<id-00002>
+				<bonus type="number">0</bonus>
+				<carried type="number">0</carried>
+				<cl type="number">0</cl>
+				<cost type="string">-</cost>
+				<count type="number">1</count>
+				<critical type="string">x2</critical>
+				<damage type="string">1d6</damage>
+				<damagetype type="string">Bludgeoning</damagetype>
+				<description type="formattedtext">
+					<p>BitSlam, Primary Attack</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">0</locked>
+				<name type="string">Slam</name>
+				<pfslegal type="string">True</pfslegal>
+				<properties type="string">-</properties>
+				<range type="number">10</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<size type="string">Medium</size>
+				<slot type="string">Weapon</slot>
+				<subtype type="string">Simple One-Handed Melee</subtype>
+				<type type="string">Natural Weapon</type>
+				<weight type="number">0</weight>
+			</id-00002>
+			<id-00003>
+				<carried type="number">1</carried>
+				<cost type="string">30 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>This kit contains lockpicks and other tools you need to use the Disable Device skill. Without these tools, you must use improvised tools, and you take a -2 circumstance penalty on Disable Device checks.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<location type="string">backpack</location>
+				<locationshortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00005</recordname>
+				</locationshortcut>
+				<locked type="number">1</locked>
+				<name type="string">Thieves' tools (common)</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Tools</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">1</weight>
+			</id-00003>
+			<id-00004>
+				<ac type="number">0</ac>
+				<bonus type="number">0</bonus>
+				<carried type="number">1</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<cost type="string">1 sp</cost>
+				<count type="number">2</count>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Piton</name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spellfailure type="number">0</spellfailure>
+				<subtype type="string">Adventuring Gear</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">0.5</weight>
+			</id-00004>
+			<id-00005>
+				<carried type="number">1</carried>
+				<contentscount type="number">2</contentscount>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">2 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>-</p>
+				</description>
+				<extraplanarcontents type="number">5</extraplanarcontents>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">0</locked>
+				<name type="string">Backpack</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Adventuring Gear</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">2</weight>
+			</id-00005>
+			<id-00006>
+				<carried type="number">2</carried>
+				<contentscount type="number">0</contentscount>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">1 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>A typical leather or cloth belt pouch has a leather cord to cinch it shut and another to tie it to your belt. It is large enough to hold 100-200 coins or two apples.</p>
+				</description>
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Belt pouch</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Adventuring Gear</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">0</weight>
+			</id-00006>
+			<id-00007>
+				<bonus type="number">0</bonus>
+				<carried type="number">1</carried>
+				<cl type="number">0</cl>
+				<cost type="string">1 sp</cost>
+				<count type="number">1</count>
+				<critical type="string">20</critical>
+				<damage type="string">-</damage>
+				<damagetype type="string">-</damagetype>
+				<description type="formattedtext">
+					<p>Bullets are shaped metal balls, designed to be used by a sling or halfling sling staff. Bullets come in a leather pouch that holds 10 bullets.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Sling bullets (10)</name>
+				<pfslegal type="string">True</pfslegal>
+				<properties type="string">-</properties>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<type type="string">Ammo</type>
+				<weight type="number">5</weight>
+			</id-00007>
+			<id-00008>
+				<carried type="number">1</carried>
+				<cost type="string">1 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>This bag is made of an animal bladder or treated leather. It is watertight and holds about 1/2 gallon of liquid. The listed weight is for a waterskin full of water; empty, it weighs about 2 pounds.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<location type="string">backpack</location>
+				<locationshortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00005</recordname>
+				</locationshortcut>
+				<locked type="number">1</locked>
+				<name type="string">Waterskin</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Adventuring Gear</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">4</weight>
+			</id-00008>
+			<id-00009>
+				<ac type="number">0</ac>
+				<bonus type="number">0</bonus>
+				<carried type="number">2</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<cost type="string">5 sp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>If a hammer is used in combat, treat it as a one-handed improvised weapon that deals bludgeoning damage equal to that of a spiked gauntlet of its size.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<max_charges type="number">1</max_charges>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Hammer</name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spell_caster_level type="string">item_caster_level</spell_caster_level>
+				<spellfailure type="number">0</spellfailure>
+				<subtype type="string">Adventuring Gear</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">2</weight>
+			</id-00009>
+			<id-00010>
+				<carried type="number">2</carried>
+				<cost type="string">100 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>This kit contains lockpicks and other tools you need to use the Disable Device skill. Without these tools, you must use improvised tools, and you take a -2 circumstance penalty on Disable Device checks.</p>
+					<p>
+						<i>Masterwork Thieves' Tools </i>: This kit contains extra tools and tools of better make, which grant a +2 circumstance bonus on Disable Device checks.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Thieves' tools (masterwork)</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Tools</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">2</weight>
+			</id-00010>
+			<id-00011>
+				<carried type="number">1</carried>
+				<cost type="string">1 gp</cost>
+				<count type="number">4</count>
+				<description type="formattedtext">
+					<p>A crossbow bolt used as a melee weapon is treated as a light improvised weapon (-4 penalty on attack rolls) and deals damage as a dagger of its size (critical multiplier &#215;2). Bolts come in a case or quiver that holds 10 bolts. All crossbows except repeating crossbows use these kinds of crossbow bolts, which are sometimes called &#34;quarrels.&#34;</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Crossbow bolts (10)</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Ammo</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">1</weight>
+			</id-00011>
+			<id-00012>
+				<carried type="number">1</carried>
+				<cost type="string">8 sp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>This 8-inch-diameter iron pot is sturdy and has feet, a lid, and a rounded handle. It can hold enough stew to feed one hungry human for one meal. A mithral pot is lighter and food rarely sticks to it.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Pot (common)</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<slot type="string">Backpack</slot>
+				<subtype type="string">Adventuring Gear</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">4</weight>
+			</id-00012>
+			<id-00014>
+				<bonus type="number">0</bonus>
+				<carried type="number">1</carried>
+				<cl type="number">0</cl>
+				<cost type="string">-</cost>
+				<count type="number">1</count>
+				<critical type="string">x2</critical>
+				<damage type="string">1d4</damage>
+				<damagetype type="string">Bludgeoning</damagetype>
+				<description type="formattedtext">
+					<p>A sling is little more than a leather cup attached to a pair of strings. Your Strength modifier applies to damage rolls when you use a sling, just as it does for thrown weapons. You can fire, but not load, a sling with one hand. Loading a sling is a move action that requires two hands and provokes attacks of opportunity.</p>
+					<p>You can hurl ordinary stones with a sling, but stones are not as dense or as round as bullets. Thus, such an attack deals damage as if the weapon were designed for a creature one size category smaller than you and you take a -1 penalty on attack rolls.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Sling</name>
+				<pfslegal type="string">True</pfslegal>
+				<properties type="string">-</properties>
+				<range type="number">50</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<slot type="string">Weapon</slot>
+				<subtype type="string">Simple Ranged</subtype>
+				<type type="string">Weapon</type>
+				<weight type="number">0</weight>
+			</id-00014>
+			<id-00015>
+				<carried type="number">1</carried>
+				<cost type="string">6824.6 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>A standard coin weighs about a third of an ounce (50 to the pound).</p>
+				</description>
+				<name type="string">Coins</name>
+				<showonminisheet type="number">1</showonminisheet>
+				<type type="string">Wealth and Money</type>
+				<weight type="number">13.8</weight>
+			</id-00015>
+			<id-00016>
+				<aura type="string">faint transmutation</aura>
+				<carried type="number">1</carried>
+				<cl type="number">3</cl>
+				<cost type="string">300 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>A potion is a magic liquid that produces its effect when imbibed. Potions vary incredibly in appearance. Magic oils are similar to potions, except that oils are applied externally rather than imbibed. A potion or oil can be used only once. It can duplicate the effect of a spell of up to 3rd level that has a casting time of less than 1 minute and targets one or more creatures or objects. The price of a potion is equal to the level of the spell x the creator's caster level x 50 gp. If the potion has a material component cost, it is added to the base price and cost to create. Table: Potions gives sample prices for potions created at the lowest possible caster level for each spellcasting class. Note that some spells appear at different levels for different casters. The level of such spells depends on the caster brewing the potion.</p>
+					<p>Potions are like spells cast upon the imbiber. The character taking the potion doesn't get to make any decisions about the effect-the caster who brewed the potion has already done so. The drinker of a potion is both the effective target and the caster of the effect (though the potion indicates the caster level, the drinker still controls the effect).</p>
+					<p>The person applying an oil is the effective caster, but the object is the target.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Potion of Spider Climb</name>
+				<pfslegal type="string">True</pfslegal>
+				<prerequisites type="string">Craft Potion</prerequisites>
+				<showonminisheet type="number">1</showonminisheet>
+				<slot type="string">none</slot>
+				<subtype type="string">Magic Potion/Oil</subtype>
+				<type type="string">Magic Potion/Oil</type>
+				<weight type="number">0</weight>
+			</id-00016>
+			<id-00017>
+				<carried type="number">1</carried>
+				<cost type="string">5 sp</cost>
+				<count type="number">10</count>
+				<description type="formattedtext">
+					<p>The listed price is for a day's worth of food. This bland food is usually some kind of hard tack, jerky, and dried fruit, though the contents vary from region to region and the race of those creating it. As long as it stays dry, it can go for months without spoiling.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Trail rations</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Food Drink</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">1</weight>
+			</id-00017>
+			<id-00018>
+				<aura type="string">faint conjuration</aura>
+				<carried type="number">1</carried>
+				<cl type="number">1</cl>
+				<cost type="string">50 gp</cost>
+				<count type="number">2</count>
+				<description type="formattedtext">
+					<p>A potion is a magic liquid that produces its effect when imbibed. Potions vary incredibly in appearance. Magic oils are similar to potions, except that oils are applied externally rather than imbibed. A potion or oil can be used only once. It can duplicate the effect of a spell of up to 3rd level that has a casting time of less than 1 minute and targets one or more creatures or objects. The price of a potion is equal to the level of the spell x the creator's caster level x 50 gp. If the potion has a material component cost, it is added to the base price and cost to create. Table: Potions gives sample prices for potions created at the lowest possible caster level for each spellcasting class. Note that some spells appear at different levels for different casters. The level of such spells depends on the caster brewing the potion.</p>
+					<p>Potions are like spells cast upon the imbiber. The character taking the potion doesn't get to make any decisions about the effect-the caster who brewed the potion has already done so. The drinker of a potion is both the effective target and the caster of the effect (though the potion indicates the caster level, the drinker still controls the effect).</p>
+					<p>The person applying an oil is the effective caster, but the object is the target.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Potion of Cure Light Wounds</name>
+				<pfslegal type="string">True</pfslegal>
+				<prerequisites type="string">Craft Potion</prerequisites>
+				<showonminisheet type="number">1</showonminisheet>
+				<slot type="string">none</slot>
+				<subtype type="string">Magic Potion/Oil</subtype>
+				<type type="string">Magic Potion/Oil</type>
+				<weight type="number">0</weight>
+			</id-00018>
+			<id-00019>
+				<carried type="number">1</carried>
+				<cost type="string">1 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>This rope has 2 hit points and can be burst with a DC 23 Strength check.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Rope (50 ft.)</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Adventuring Gear</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">10</weight>
+			</id-00019>
+			<id-00020>
+				<ac type="number">0</ac>
+				<bonus type="number">0</bonus>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">1</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<combobox_ability_1 type="string">None</combobox_ability_1>
+				<combobox_ability_2 type="string">None</combobox_ability_2>
+				<combobox_bonus type="string">None</combobox_bonus>
+				<combobox_material type="string">Cold iron</combobox_material>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">2 gp</cost>
+				<count type="number">1</count>
+				<damagetype type="string">cold iron</damagetype>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>An arrow used as a melee weapon is treated as a light improvised weapon (-4 penalty on attack rolls) and deals damage as a dagger of its size (critical multiplier x2). Arrows come in a leather quiver that holds 20 arrows.</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<locked type="number">1</locked>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Cold iron arrows (5)</name>
+				<nonid_name type="string">Unidentified arrows (5)</nonid_name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spellfailure type="number">0</spellfailure>
+				<subtype type="string">Ammunition</subtype>
+				<type type="string">Weapon</type>
+				<volume type="number">0</volume>
+				<weight type="number">3</weight>
+				<width type="number">0</width>
+			</id-00020>
+			<id-00021>
+				<ac type="number">0</ac>
+				<bonus type="number">0</bonus>
+				<carried type="number">1</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<cost type="string">30 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>This kit contains lockpicks and other tools you need to use the Disable Device skill. Without these tools, you must use improvised tools, and you take a -2 circumstance penalty on Disable Device checks.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Thieves' tools</name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spellfailure type="number">0</spellfailure>
+				<subtype type="string">Tools and Skill Kits</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">1</weight>
+			</id-00021>
+			<id-00022>
+				<carried type="number">1</carried>
+				<contentscount type="number">0</contentscount>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">50 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>A tanglefoot bag is a small sack filled with tar, resin, and other sticky substances. When you throw a tanglefoot bag at a creature (as a ranged touch attack with a range increment of 10 feet), the bag comes apart and goo bursts out, entangling the target and then becoming tough and resilient upon exposure to air. An entangled creature takes a -2 penalty on attack rolls and a -4 penalty to Dexterity and must make a DC 15 Reflex save or be glued to the floor, unable to move. Even on a successful save, it can move only at half speed. Huge or larger creatures are unaffected by a tanglefoot bag. A flying creature is not stuck to the floor, but it must make a DC 15 Reflex save or be unable to fly (assuming it uses its wings to fly) and fall to the ground. A tanglefoot bag does not function underwater.</p>
+					<p>A creature that is glued to the floor (or unable to fly) can break free by making a DC 17 Strength check or by dealing 15 points of damage to the goo with a slashing weapon. A creature trying to scrape goo off itself, or another creature assisting, does not need to make an attack roll; hitting the goo is automatic, after which the creature that hit makes a damage roll to see how much of the goo was scraped off. Once free, the creature can move (including flying) at half speed. If the entangled creature attempts to cast a spell, it must make concentration check with a DC of 15 + the spell's level or be unable to cast the spell. The goo becomes brittle and fragile after 2d4 rounds, cracking apart and losing its effectiveness. An application of <i>universal solvent </i>to a stuck creature dissolves the alchemical goo immediately.</p>
+				</description>
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Tanglefoot bag</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Alchemical Weapons</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">4</weight>
+			</id-00022>
+			<id-00023>
+				<carried type="number">1</carried>
+				<cost type="string">1 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>-</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Waterskin</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Adventuring Gear</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">4</weight>
+			</id-00023>
+			<id-00024>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">2</carried>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">1 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>A holy symbol focuses positive energy and is used by good clerics and paladins (or by neutral clerics who want to cast good spells or channel positive energy). Each religion has its own holy symbol.</p>
+					<p>
+						<i>Unholy Symbols </i>: An unholy symbol is like a holy symbol except that it focuses negative energy and is used by evil clerics (or by neutral clerics who want to cast evil spells or channel negative energy).</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<locked type="number">1</locked>
+				<max_charges type="number">1</max_charges>
+				<name type="string">Holy symbol (wooden) (Nethys)</name>
+				<pfslegal type="string">True</pfslegal>
+				<showonminisheet type="number">1</showonminisheet>
+				<spell_caster_level type="string">item_caster_level</spell_caster_level>
+				<subtype type="string">Tools</subtype>
+				<type type="string">Goods and Services</type>
+				<volume type="number">0</volume>
+				<weight type="number">0</weight>
+				<width type="number">0</width>
+			</id-00024>
+			<id-00025>
+				<aura type="string">faint evocation</aura>
+				<carried type="number">1</carried>
+				<cl type="number">5</cl>
+				<contentscount type="number">0</contentscount>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">4,000 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>This amulet grants an enhancement bonus of +1 to +5 on attack and damage rolls with unarmed attacks and natural weapons.</p>
+					<p>Alternatively, this amulet can grant melee weapon special abilities, so long as they can be applied to unarmed attacks. See Table: Melee Weapon Special Abilities for a list of abilities. Special abilities count as additional bonuses for determining the market value of the item, but do not modify attack or damage bonuses. An <i>amulet of mighty fists </i>cannot have a modified bonus (enhancement bonus plus special ability bonus equivalents) higher than +5. An amulet of mighty fists does not need to have a +1 enhancement bonus to grant a melee weapon special ability.</p>
+				</description>
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<max_charges type="number">1</max_charges>
+				<name type="string">Amulet of Mighty Fists +1</name>
+				<pfslegal type="string">True</pfslegal>
+				<prerequisites type="string">Craft Wondrous Item, greater magic fang, creator's caster level must be at least three times the amulet's bonus, plus any requirements of the melee weapon special abilities</prerequisites>
+				<showonminisheet type="number">1</showonminisheet>
+				<slot type="string">neck</slot>
+				<spell_caster_level type="string">item_caster_level</spell_caster_level>
+				<subtype type="string">Magic Wondrous Item</subtype>
+				<type type="string">Magic Wondrous Item</type>
+				<weight type="number">0</weight>
+			</id-00025>
+			<id-00026>
+				<carried type="number">1</carried>
+				<cl type="number">3</cl>
+				<cost type="string">300 gp</cost>
+				<count type="number">1</count>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Potion (cure moderate wounds)</name>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Level 2</subtype>
+				<type type="string">Potion</type>
+				<weight type="number">0</weight>
+			</id-00026>
+			<id-00027>
+				<ac type="number">0</ac>
+				<bonus type="number">0</bonus>
+				<carried type="number">1</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<cost type="string">50 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>The kit is the perfect tool for disguise and provides a +2 circumstance bonus on Disguise checks. A disguise kit is exhausted after 10 uses.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Disguise Kit</name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spellfailure type="number">0</spellfailure>
+				<subtype type="string">Tools and Skill Kits</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">8</weight>
+			</id-00027>
+			<id-00028>
+				<ac type="number">0</ac>
+				<bonus type="number">0</bonus>
+				<carried type="number">1</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<cost type="string">5 sp</cost>
+				<count type="number">2</count>
+				<critical type="string">x2</critical>
+				<damage type="string">1d4</damage>
+				<damagetype type="string">Piercing</damagetype>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Dart</name>
+				<range type="number">20</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spellfailure type="number">0</spellfailure>
+				<subtype type="string">Simple Ranged</subtype>
+				<type type="string">Weapon</type>
+				<weight type="number">0.5</weight>
+			</id-00028>
+			<id-00030>
+				<ac type="number">0</ac>
+				<bonus type="number">0</bonus>
+				<carried type="number">1</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<cost type="string">100 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<table>
+						<tr>
+							<td>Type</td>
+							<td>Price</td>
+							<td>Weight</td>
+						</tr>
+						<tr>
+							<td>Common</td>
+							<td>30 gp</td>
+							<td>1 lb.</td>
+						</tr>
+						<tr>
+							<td>Concealable</td>
+							<td>190 gp</td>
+							<td>1/2 lb.</td>
+						</tr>
+						<tr>
+							<td>Masterwork</td>
+							<td>100 gp</td>
+							<td>2 lbs.</td>
+						</tr>
+					</table>
+					<p>This kit contains lockpicks and other tools you need to use the Disable Device skill. Without these tools, you must use improvised tools, and you take a -2 circumstance penalty on Disable Device checks.</p>
+					<list>
+						<li>
+							<i>Masterwork Thieves' Tools </i>: <b>Price </b>100 gp; <b>Weight </b>2 lbs.; This kit contains extra tools and tools of better make, which grant a +2 circumstance bonus on Disable Device checks.</li>
+						<li>
+							<i>Concealable Thieves' Tools </i>: <b>Price </b>190 gp; <b>Weight </b>1/2 lb.; Smaller and made of stronger materials than most thieves' tools, the items in this kit are much easier to conceal. You gain a +4 bonus on Sleight of Hand skill checks to conceal these tools on your body. They otherwise function as masterwork thieves tools (granting a +2 circumstance bonus on Disable Device checks). <b>Source </b>PRG:UI</li>
+					</list>
+					<p>
+						<b>Pathfinder Roleplaying Game: Ultimate Equipment</b>
+					</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Thieves' tools, masterwork</name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spellfailure type="number">0</spellfailure>
+				<subtype type="string">Tools</subtype>
+				<type type="string">Equipment</type>
+				<weight type="number">2</weight>
+			</id-00030>
+			<id-00031>
+				<ac type="number">0</ac>
+				<bonus type="number">0</bonus>
+				<carried type="number">1</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<cost type="string">2 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>
+						<b>Pathfinder Roleplaying Game: Ultimate Equipment</b>
+					</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Crowbar</name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spellfailure type="number">0</spellfailure>
+				<subtype type="string">Tools/Toolkits</subtype>
+				<type type="string">Equipment</type>
+				<weight type="number">5</weight>
+			</id-00031>
+			<id-00032>
+				<carried type="number">1</carried>
+				<cost type="string">5 sp</cost>
+				<count type="number">3</count>
+				<critical type="string">x2</critical>
+				<damage type="string">1d4</damage>
+				<damagetype type="string">Piercing</damagetype>
+				<description type="formattedtext">
+					<p>
+						<i>Darts are missile weapons, designed to fly such that a sharp, often weighted point will strike first. They can be distinguished from javelins by fletching (i.e., feathers on the tail) and a shaft that is shorter and/or more flexible, and from arrows by the fact that they are not of the right length to use with a normal bow.</i>
+					</p>
+					<p>
+						<b>Pathfinder Roleplaying Game: Core Rule Book</b>
+					</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Dart</name>
+				<properties type="string">-</properties>
+				<range type="number">20</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">(Simple) Ranged Weapons</subtype>
+				<type type="string">Weapon</type>
+				<weight type="number">0.5</weight>
+			</id-00032>
+			<id-00033>
+				<ac type="number">0</ac>
+				<bonus type="number">0</bonus>
+				<carried type="number">1</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<cost type="string">1 gp</cost>
+				<count type="number">1</count>
+				<critical type="string">x2</critical>
+				<damage type="string">1d6</damage>
+				<damagetype type="string">Bludgeoning</damagetype>
+				<description type="formattedtext">
+					<p>
+						<b>Weapon Feature(s) </b>: nonlethal</p>
+					<p>
+						<b>Pathfinder Roleplaying Game: Core Rule Book</b>
+					</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Sap</name>
+				<properties type="string">nonlethal</properties>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spellfailure type="number">0</spellfailure>
+				<subtype type="string">(Martial) Light Melee Weapons</subtype>
+				<type type="string">Weapon</type>
+				<weight type="number">2</weight>
+			</id-00033>
+			<id-00034>
+				<aura type="string">faint abjuration</aura>
+				<carried type="number">2</carried>
+				<cl type="number">5</cl>
+				<cost type="string">2,000 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>This ring offers continual magical protection in the form of a deflection bonus of +1 to +5 to AC.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<max_charges type="number">1</max_charges>
+				<name type="string">Ring of Protection +1</name>
+				<pfslegal type="string">True</pfslegal>
+				<prerequisites type="string">Forge Ring, shield of faith, caster must be of a level at least three times higher than the bonus of the ring</prerequisites>
+				<showonminisheet type="number">1</showonminisheet>
+				<slot type="string">ring</slot>
+				<spell_caster_level type="string">item_caster_level</spell_caster_level>
+				<subtype type="string">Magic Ring</subtype>
+				<type type="string">Magic Ring</type>
+				<weight type="number">0</weight>
+			</id-00034>
+			<id-00035>
+				<ac type="number">0</ac>
+				<bonus type="number">0</bonus>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">2</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">3,500 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>
+						<b>Aura </b>moderate divination; <b>CL </b>9th <b>Slot </b>eyes; <b>Price </b>3,500 gp; <b>Weight </b>1 lb.</p>
+					<p>
+						<b>DESCRIPTION</b>
+					</p>
+					<p>These circular prisms let their wearer detect minute details, gaining a +5 competence bonus on Perception checks. It also aids in tracking, adding a +5 competence bonus on Survival checks when tracking.</p>
+					<p>
+						<b>CONSTRUCTION REQUIREMENTS</b>
+					</p>
+					<p>Craft Wondrous Item, true seeing; <b>Cost </b>1,750 gp.</p>
+					<p>
+						<b>Pathfinder Roleplaying Game: Ultimate Equipment (OGL)</b>
+					</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<locked type="number">1</locked>
+				<max_charges type="number">1</max_charges>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Lens of Detection</name>
+				<nonid_name type="string">circular prism</nonid_name>
+				<range type="number">0</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spell_caster_level type="string">item_caster_level</spell_caster_level>
+				<spellfailure type="number">0</spellfailure>
+				<subtype type="string">Slot eyes</subtype>
+				<type type="string">Equipment</type>
+				<volume type="number">0</volume>
+				<weight type="number">1</weight>
+				<width type="number">0</width>
+			</id-00035>
+			<id-00036>
+				<aura type="string">strong (no school)</aura>
+				<capacitycount type="number">0</capacitycount>
+				<capacityweight type="number">0</capacityweight>
+				<carried type="number">1</carried>
+				<cl type="number">17</cl>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">3,000 gp</cost>
+				<count type="number">1</count>
+				<depth type="number">0</depth>
+				<description type="formattedtext">
+					<p>Normal metamagic rods can be used with spells of 6th level or lower. Lesser rods can be used with spells of 3rd level or lower, while greater rods can be used with spells of 9th level or lower. The wielder can cast up to three spells per day that are extended as though using the Extend Spell feat.</p>
+				</description>
+				<effectlist />
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<internal_depth type="number">0</internal_depth>
+				<internal_length type="number">0</internal_length>
+				<internal_volume type="number">0</internal_volume>
+				<internal_width type="number">0</internal_width>
+				<isidentified type="number">1</isidentified>
+				<length type="number">0</length>
+				<locked type="number">1</locked>
+				<name type="string">Rod of Metamagic, Extend, lesser</name>
+				<pfslegal type="string">True</pfslegal>
+				<prerequisites type="string">Craft Rod, Extend Spell</prerequisites>
+				<showonminisheet type="number">1</showonminisheet>
+				<slot type="string">none</slot>
+				<subtype type="string">Magic Rod</subtype>
+				<type type="string">Magic Rod</type>
+				<volume type="number">0</volume>
+				<weight type="number">5</weight>
+				<width type="number">0</width>
+			</id-00036>
+			<id-00037>
+				<carried type="number">1</carried>
+				<cost type="string">-</cost>
+				<count type="number">1</count>
+				<critical type="string">x2</critical>
+				<damage type="string">1d4</damage>
+				<damagetype type="string">Bludgeoning</damagetype>
+				<description type="formattedtext">
+					<p>A sling is little more than a leather cup attached to a pair of strings. Your Strength modifier applies to damage rolls when you use a sling, just as it does for thrown weapons. You can fire, but not load, a sling with one hand. Loading a sling is a move action that requires two hands and provokes attacks of opportunity.</p>
+					<p>You can hurl ordinary stones with a sling, but stones are not as dense or as round as bullets. Thus, such an attack deals damage as if the weapon were designed for a creature one size category smaller than you and you take a -1 penalty on attack rolls.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Sling</name>
+				<range type="number">50</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Simple Ranged</subtype>
+				<type type="string">Weapon</type>
+				<weight type="number">0</weight>
+			</id-00037>
+			<id-00038>
+				<carried type="number">1</carried>
+				<contentscount type="number">0</contentscount>
+				<contentsvolume type="number">0</contentsvolume>
+				<cost type="string">5 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>A spellcaster with a spell component pouch is assumed to have all the material components and focuses needed for spellcasting, except for those components that have a specific cost, divine focuses, and focuses that wouldn't fit in a pouch.</p>
+				</description>
+				<extraplanarcontents type="number">0</extraplanarcontents>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Spell component pouch</name>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Tools and Skill Kits</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">2</weight>
+			</id-00038>
+			<id-00041>
+				<carried type="number">1</carried>
+				<cost type="string">0 sp</cost>
+				<count type="number">10</count>
+				<description type="formattedtext">
+					<p>Bullets are shaped metal balls, designed to be used by a sling or halfling sling staff.</p>
+					<p>Bullets come in a leather pouch that holds 10 bullets.</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<name type="string">Bullets, sling</name>
+				<showonminisheet type="number">1</showonminisheet>
+				<subtype type="string">Ammunition</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">0.5</weight>
+			</id-00041>
+			<id-00044>
+				<carried type="number">1</carried>
+				<cost type="string">1 gp</cost>
+				<count type="number">1</count>
+				<description type="formattedtext">
+					<p>A holy symbol focuses positive energy and is used by good clerics and paladins (or by neutral clerics who want to cast good spells or channel positive energy). Each religion has its own holy symbol.</p>
+					<p>An unholy symbol is like a holy symbol except that it focuses negative energy and is used by evil clerics (or by neutral clerics who want to cast evil spells or channel negative energy).</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<max_charges type="number">1</max_charges>
+				<name type="string">Holy symbol, wooden (Pharasma)</name>
+				<showonminisheet type="number">1</showonminisheet>
+				<spell_caster_level type="string">item_caster_level</spell_caster_level>
+				<subtype type="string">Tools and Skill Kits</subtype>
+				<type type="string">Goods and Services</type>
+				<weight type="number">0</weight>
+			</id-00044>
+			<id-00045>
+				<ac type="number">0</ac>
+				<bonus type="number">0</bonus>
+				<carried type="number">1</carried>
+				<checkpenalty type="number">0</checkpenalty>
+				<cl type="number">0</cl>
+				<cost type="string">2 gp</cost>
+				<count type="number">1</count>
+				<critical type="string">19-20/x2</critical>
+				<damage type="string">1d4</damage>
+				<damagetype type="string">Piercing or slashing</damagetype>
+				<description type="formattedtext">
+					<p>A dagger has a blade that is about 1 foot in length. You get a +2 bonus on Sleight of Hand skill checks made to conceal a dagger on your body</p>
+				</description>
+				<isidentified type="number">1</isidentified>
+				<locked type="number">1</locked>
+				<maxstatbonus type="number">0</maxstatbonus>
+				<name type="string">Dagger</name>
+				<range type="number">10</range>
+				<showonminisheet type="number">1</showonminisheet>
+				<speed20 type="number">0</speed20>
+				<speed30 type="number">0</speed30>
+				<spellfailure type="number">0</spellfailure>
+				<subtype type="string">Simple Light Melee</subtype>
+				<type type="string">Weapon</type>
+				<weight type="number">1</weight>
+			</id-00045>
+		</inventorylist>
+		<itemspellset />
+		<languagelist>
+			<id-00001>
+				<name type="string">Common</name>
+			</id-00001>
+			<id-00002>
+				<name type="string">Elven</name>
+			</id-00002>
+			<id-00003>
+				<name type="string">Drow</name>
+			</id-00003>
+			<id-00004>
+				<name type="string">Celestial</name>
+			</id-00004>
+		</languagelist>
+		<level type="number">8</level>
+		<livehp>
+			<ability type="number">24</ability>
+			<abilitycycler type="string">constitution</abilitycycler>
+			<effects type="number">0</effects>
+			<feats type="number">0</feats>
+			<misc type="number">0</misc>
+			<rolled type="number">30</rolled>
+			<total type="number">54</total>
+		</livehp>
+		<locked type="number">1</locked>
+		<name type="string">Streeaka Phindar</name>
+		<otherspellset>
+			<id-00001>
+				<availablelevel0 type="number">1</availablelevel0>
+				<availablelevel1 type="number">0</availablelevel1>
+				<availablelevel2 type="number">0</availablelevel2>
+				<availablelevel3 type="number">0</availablelevel3>
+				<availablelevel4 type="number">0</availablelevel4>
+				<availablelevel5 type="number">0</availablelevel5>
+				<availablelevel6 type="number">0</availablelevel6>
+				<availablelevel7 type="number">0</availablelevel7>
+				<availablelevel8 type="number">0</availablelevel8>
+				<availablelevel9 type="number">0</availablelevel9>
+				<cc>
+					<misc type="number">0</misc>
+				</cc>
+				<cl type="number">0</cl>
+				<dc>
+					<abilitymod type="number">0</abilitymod>
+					<misc type="number">0</misc>
+					<total type="number">10</total>
+				</dc>
+				<label type="string">AURA: 10 ally; IFT:CUSTOM(STgt);AC:2; SAVE:2</label>
+				<levels>
+					<level0>
+						<level type="number">0</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells>
+							<id-00001>
+								<actions>
+									<id-00001>
+										<durmult type="number">1</durmult>
+										<label type="string">IFT:CUSTOM(STarget);AURA: 10 ally;AC:2; SAVE:2</label>
+										<order type="number">1</order>
+										<targeting type="string">self</targeting>
+										<type type="string">effect</type>
+									</id-00001>
+								</actions>
+								<cast type="number">0</cast>
+								<cost type="number">0</cost>
+								<name type="string">Shield Ally</name>
+							</id-00001>
+							<id-00002>
+								<actions>
+									<id-00001>
+										<applyonload type="number">1</applyonload>
+										<durmult type="number">1</durmult>
+										<durunit type="string">day</durunit>
+										<label type="string">CONC</label>
+										<order type="number">1</order>
+										<targeting type="string">self</targeting>
+										<type type="string">effect</type>
+									</id-00001>
+								</actions>
+								<cast type="number">0</cast>
+								<cost type="number">0</cost>
+								<name type="string">Shadow Blend</name>
+							</id-00002>
+							<id-00004>
+								<actions>
+									<id-00001>
+										<durmult type="number">1</durmult>
+										<durunit type="string">day</durunit>
+										<label type="string">IF:TAG(enchantment);IF:TAG(spell);SAVE 4</label>
+										<order type="number">1</order>
+										<targeting type="string">self</targeting>
+										<type type="string">effect</type>
+									</id-00001>
+								</actions>
+								<cast type="number">0</cast>
+								<cost type="number">0</cost>
+								<name type="string">Devotion</name>
+							</id-00004>
+						</spells>
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level0>
+					<level1>
+						<level type="number">1</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level1>
+					<level2>
+						<level type="number">2</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level2>
+					<level3>
+						<level type="number">3</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level3>
+					<level4>
+						<level type="number">4</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level4>
+					<level5>
+						<level type="number">5</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level5>
+					<level6>
+						<level type="number">6</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level6>
+					<level7>
+						<level type="number">7</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level7>
+					<level8>
+						<level type="number">8</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level8>
+					<level9>
+						<level type="number">9</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level9>
+				</levels>
+				<points type="number">0</points>
+				<pointsused type="number">0</pointsused>
+				<sp type="number">0</sp>
+			</id-00001>
+		</otherspellset>
+		<portrait type="token">portraits/Screenshot 2024-11-16 201409.png</portrait>
+		<proficiencylist />
+		<race type="string">Eidolon</race>
+		<saves>
+			<fortitude>
+				<abilitymod type="number">3</abilitymod>
+				<base type="number">5</base>
+				<misc type="number">1</misc>
+				<temporary type="number">0</temporary>
+				<total type="number">9</total>
+			</fortitude>
+			<reflex>
+				<abilitymod type="number">2</abilitymod>
+				<base type="number">2</base>
+				<misc type="number">1</misc>
+				<temporary type="number">0</temporary>
+				<total type="number">5</total>
+			</reflex>
+			<will>
+				<abilitymod type="number">0</abilitymod>
+				<base type="number">5</base>
+				<misc type="number">1</misc>
+				<temporary type="number">0</temporary>
+				<total type="number">6</total>
+			</will>
+		</saves>
+		<senses type="string">darkvision 60</senses>
+		<size type="string">Medium</size>
+		<skilllist>
+			<id-00001>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Intimidate</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">0</stat>
+				<state type="number">0</state>
+				<statname type="string">charisma</statname>
+				<total type="number">0</total>
+			</id-00001>
+			<id-00002>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Climb</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">5</stat>
+				<state type="number">0</state>
+				<statname type="string">strength</statname>
+				<total type="number">5</total>
+			</id-00002>
+			<id-00003>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Escape Artist</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">2</stat>
+				<state type="number">0</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">2</total>
+			</id-00003>
+			<id-00004>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Diplomacy</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">0</showonminisheet>
+				<stat type="number">0</stat>
+				<state type="number">0</state>
+				<statname type="string">charisma</statname>
+				<total type="number">0</total>
+			</id-00004>
+			<id-00005>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Perception</label>
+				<misc type="number">14</misc>
+				<ranks type="number">6</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">0</stat>
+				<state type="number">1</state>
+				<statname type="string">wisdom</statname>
+				<total type="number">23</total>
+			</id-00005>
+			<id-00006>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Fly</label>
+				<misc type="number">0</misc>
+				<ranks type="number">1</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">2</stat>
+				<state type="number">1</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">6</total>
+			</id-00006>
+			<id-00007>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Disable Device</label>
+				<misc type="number">12</misc>
+				<ranks type="number">6</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">2</stat>
+				<state type="number">1</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">23</total>
+			</id-00007>
+			<id-00008>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Acrobatics</label>
+				<misc type="number">0</misc>
+				<ranks type="number">6</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">2</stat>
+				<state type="number">1</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">11</total>
+			</id-00008>
+			<id-00009>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Use Magic Device</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">0</showonminisheet>
+				<stat type="number">0</stat>
+				<state type="number">0</state>
+				<statname type="string">charisma</statname>
+				<total type="number">0</total>
+			</id-00009>
+			<id-00010>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Handle Animal</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">0</showonminisheet>
+				<stat type="number">0</stat>
+				<state type="number">0</state>
+				<statname type="string">charisma</statname>
+				<total type="number">0</total>
+			</id-00010>
+			<id-00011>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Swim</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">5</stat>
+				<state type="number">1</state>
+				<statname type="string">strength</statname>
+				<total type="number">5</total>
+			</id-00011>
+			<id-00012>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Sleight of Hand</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">2</stat>
+				<state type="number">0</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">2</total>
+			</id-00012>
+			<id-00013>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Survival</label>
+				<misc type="number">5</misc>
+				<ranks type="number">1</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">0</stat>
+				<state type="number">1</state>
+				<statname type="string">wisdom</statname>
+				<total type="number">9</total>
+			</id-00013>
+			<id-00014>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Appraise</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">-2</stat>
+				<state type="number">0</state>
+				<statname type="string">intelligence</statname>
+				<total type="number">-2</total>
+			</id-00014>
+			<id-00015>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Linguistics</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">0</showonminisheet>
+				<stat type="number">-2</stat>
+				<state type="number">0</state>
+				<statname type="string">intelligence</statname>
+				<total type="number">-2</total>
+			</id-00015>
+			<id-00016>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Bluff</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">0</stat>
+				<state type="number">1</state>
+				<statname type="string">charisma</statname>
+				<total type="number">0</total>
+			</id-00016>
+			<id-00017>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Disguise</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">0</stat>
+				<state type="number">0</state>
+				<statname type="string">charisma</statname>
+				<total type="number">0</total>
+			</id-00017>
+			<id-00018>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Sense Motive</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">0</stat>
+				<state type="number">1</state>
+				<statname type="string">wisdom</statname>
+				<total type="number">0</total>
+			</id-00018>
+			<id-00019>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Ride</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">2</stat>
+				<state type="number">0</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">2</total>
+			</id-00019>
+			<id-00020>
+				<armorcheckmultiplier type="number">1</armorcheckmultiplier>
+				<label type="string">Stealth</label>
+				<misc type="number">0</misc>
+				<ranks type="number">1</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">2</stat>
+				<state type="number">1</state>
+				<statname type="string">dexterity</statname>
+				<total type="number">6</total>
+			</id-00020>
+			<id-00021>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Heal</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">0</stat>
+				<state type="number">0</state>
+				<statname type="string">wisdom</statname>
+				<total type="number">0</total>
+			</id-00021>
+			<id-00022>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Spellcraft</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">0</showonminisheet>
+				<stat type="number">-2</stat>
+				<state type="number">0</state>
+				<statname type="string">intelligence</statname>
+				<total type="number">-2</total>
+			</id-00022>
+			<id-00023>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Craft</label>
+				<misc type="number">0</misc>
+				<ranks type="number">0</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">-2</stat>
+				<state type="number">1</state>
+				<statname type="string">intelligence</statname>
+				<total type="number">-2</total>
+			</id-00023>
+			<id-00024>
+				<armorcheckmultiplier type="number">0</armorcheckmultiplier>
+				<label type="string">Knowledge</label>
+				<misc type="number">0</misc>
+				<ranks type="number">3</ranks>
+				<showonminisheet type="number">1</showonminisheet>
+				<stat type="number">-2</stat>
+				<state type="number">1</state>
+				<statname type="string">intelligence</statname>
+				<sublabel type="string">Planes</sublabel>
+				<total type="number">4</total>
+			</id-00024>
+		</skilllist>
+		<skillpoints>
+			<spent type="number">24</spent>
+		</skillpoints>
+		<specialabilitylist>
+			<id-00001>
+				<locked type="number">0</locked>
+				<name type="string">Darkvision</name>
+				<text type="formattedtext">
+					<p>g darkvision out to a range of 60 feet.</p>
+				</text>
+				<type type="string">Eidolon Class Feature</type>
+			</id-00001>
+			<id-00002>
+				<effectlist />
+				<locked type="number">0</locked>
+				<name type="string">Link</name>
+				<text type="formattedtext">
+					<p>Link (Ex): A summoner and his eidolon share a mental</p>
+					<p>link allows for communication across any distance (as</p>
+					<p>long as they are on the same plane). This communication</p>
+					<p>is a free action, allowing the summoner to give orders to</p>
+					<p>his eidolon at any time. In addition, magic items interfere</p>
+					<p>with the summoner&#8217;s connection to his eidolon. As a result,</p>
+					<p>the summoner and his eidolon share magic item slots. For</p>
+					<p>example, if the summoner is wearing a ring, his eidolon</p>
+					<p>can wear no more than one ring. In case of a conf lict, the</p>
+					<p>items worn by the summoner remain active, and those used</p>
+					<p>by the eidolon become dormant. The eidolon must possess</p>
+					<p>the appropriate appendages to utilize a magic item.</p>
+				</text>
+				<type type="string">Summoner's Eidolon Class Feature</type>
+			</id-00002>
+			<id-00003>
+				<effectlist />
+				<locked type="number">0</locked>
+				<name type="string">Eidolon Free Evolution- Claws, Arms, Legs</name>
+				<text type="formattedtext">
+					<p>Claws, limbs (arms), limbs (legs)</p>
+				</text>
+				<type type="string">Summoner's Eidolon Evolution</type>
+			</id-00003>
+			<id-00004>
+				<locked type="number">0</locked>
+				<name type="string">Eidolon 1 pt Evolution- Natural Armor +2 x 2</name>
+				<text type="formattedtext">
+					<p>Improved Natural Armor +2</p>
+				</text>
+				<type type="string">Eidolon Evolution</type>
+			</id-00004>
+			<id-00005>
+				<locked type="number">0</locked>
+				<name type="string">Eidolon 1 pt Evolution- Claws</name>
+				<text type="formattedtext">
+					<p>Bite 1d6+3</p>
+				</text>
+				<type type="string">Bite</type>
+			</id-00005>
+			<id-00006>
+				<name type="string">Share Spells</name>
+				<text type="formattedtext">
+					<p>Share Spells (Ex): The summoner may cast a spell with</p>
+					<p>a target of &#8220;you&#8221; on his eidolon (as a spell with a range</p>
+					<p>of touch) instead of on himself. A summoner may cast</p>
+					<p>spells on his eidolon even if the spells normally do not</p>
+					<p>affect creatures of the eidolon&#8217;s type (outsider).</p>
+				</text>
+				<type type="string">Summoner Class Feature</type>
+			</id-00006>
+			<id-00007>
+				<name type="string">Eidolon 1 pt Evolution- Skilled (Perception)</name>
+				<text type="formattedtext">
+					<p>Skilled (Ex): An eidolon becomes especially adept at a</p>
+					<p>specific skill, gaining a +8 racial bonus on that skill. This</p>
+					<p>evolution can be selected more than once. Its effects do</p>
+					<p>not stack. Each time an eidolon selects this evolution, it</p>
+					<p>applies to a different skill.</p>
+				</text>
+			</id-00007>
+			<id-00008>
+				<name type="string">Eidolon 1 pt Evolution- Skilled (Disable Device)</name>
+				<text type="formattedtext">
+					<p>Skilled (Ex): An eidolon becomes especially adept at a</p>
+					<p>specific skill, gaining a +8 racial bonus on that skill. This</p>
+					<p>evolution can be selected more than once. Its effects do</p>
+					<p>not stack. Each time an eidolon selects this evolution, it</p>
+					<p>applies to a different skill.</p>
+				</text>
+			</id-00008>
+			<id-00009>
+				<name type="string">Eidolon 1 pt Evolution- Reach (Claw)</name>
+			</id-00009>
+			<id-00010>
+				<name type="string">Evasion</name>
+			</id-00010>
+			<id-00011>
+				<name type="string">Eidolon 1 pt Evolution- Bleed</name>
+			</id-00011>
+			<id-00012>
+				<name type="string">Eidolon 1 pt Evolution- Improved Damage</name>
+			</id-00012>
+			<id-00013>
+				<name type="string">Eidolon 1 pt Evolution- Ability Increase +2 Con</name>
+			</id-00013>
+			<id-00014>
+				<name type="string">Eidolon 1 pt Evolution- Energy Attacks (Electricity)</name>
+			</id-00014>
+			<id-00015>
+				<effectlist>
+					<id-00001>
+						<effect_description type="string">[]</effect_description>
+						<name type="string">Devotion- +4 Will to </name>
+					</id-00001>
+				</effectlist>
+				<name type="string">Devotion- +4 morale Will saves against enchantment spells &amp; effects</name>
+			</id-00015>
+		</specialabilitylist>
+		<speed>
+			<armor type="number">0</armor>
+			<base type="number">30</base>
+			<fastmovement type="number">0</fastmovement>
+			<final type="number">30</final>
+			<misc type="number">0</misc>
+			<temporary type="number">0</temporary>
+			<total type="number">30</total>
+		</speed>
+		<spelldisplaymode type="string">action</spelldisplaymode>
+		<spellset>
+			<id-00001>
+				<availablelevel0 type="number">1</availablelevel0>
+				<availablelevel1 type="number">0</availablelevel1>
+				<availablelevel2 type="number">0</availablelevel2>
+				<availablelevel3 type="number">0</availablelevel3>
+				<availablelevel4 type="number">0</availablelevel4>
+				<availablelevel5 type="number">0</availablelevel5>
+				<availablelevel6 type="number">0</availablelevel6>
+				<availablelevel7 type="number">0</availablelevel7>
+				<availablelevel8 type="number">0</availablelevel8>
+				<availablelevel9 type="number">0</availablelevel9>
+				<cc>
+					<misc type="number">0</misc>
+				</cc>
+				<cl type="number">0</cl>
+				<dc>
+					<abilitymod type="number">0</abilitymod>
+					<misc type="number">0</misc>
+					<total type="number">10</total>
+				</dc>
+				<label type="string">Special Abilities</label>
+				<levels>
+					<level0>
+						<level type="number">0</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells>
+							<id-00003>
+								<actions>
+									<cast>
+										<order type="number">1</order>
+										<othertags type="string">compulsion; mindaffecting; zero; </othertags>
+										<savetype type="string">will</savetype>
+										<school type="string">enchantment</school>
+										<stype type="string">spell</stype>
+										<type type="string">cast</type>
+									</cast>
+									<zeffect-1>
+										<durmod type="number">1</durmod>
+										<durmult type="number">1</durmult>
+										<durunit type="string">day</durunit>
+										<label type="string">IFTAG:enchantment;IFTAG:spell;SAVE:4;</label>
+										<order type="number">2</order>
+										<targeting type="string">self</targeting>
+										<type type="string">effect</type>
+									</zeffect-1>
+								</actions>
+								<cast type="number">0</cast>
+								<castingtime type="string">1 standard action</castingtime>
+								<components type="string">V, S, M</components>
+								<cost type="number">0</cost>
+								<description type="string">This enchantment clouds the mind of a humanoid creature with 4 or fewer Hit Dice so that it takes no actions. Humanoids of 5 or more HD are not affected. A dazed subject is not stunned, so attackers get no special advantage against it.\n\nMaterial Component: A pinch of wool or similar substance.\n\nSource: Core Rulebook</description>
+								<description_full type="formattedtext">
+									<p>This enchantment clouds the mind of a humanoid creature with 4 or fewer Hit Dice so that it takes no actions. Humanoids of 5 or more HD are not affected. A dazed subject is not stunned, so attackers get no special advantage against it.</p>
+									<p>Material Component: A pinch of wool or similar substance.</p>
+									<p>
+										<b>Source: </b>
+										<i>Core Rulebook</i>
+									</p>
+								</description_full>
+								<duration type="string">1 round</duration>
+								<effect type="string">one humanoid creature of 4 HD or less</effect>
+								<level type="string">Arcanist 0, Bard 0, Inquisitor 0, Magus 0, Medium 0, Mesmerist 0, Occultist 0, Psychic 0, Shaman 0, Skald 0, Sorcerer 0, Spiritualist 0, Summoner 0, Summoner (Unchained) 0, Witch 0, Wizard 0</level>
+								<linkedspells />
+								<name type="string">Devotion</name>
+								<parse type="number">0</parse>
+								<prepared type="number">0</prepared>
+								<range type="string">Close (25 ft. + 5 ft./2 levels)</range>
+								<save type="string">Will negates</save>
+								<school type="string">Enchantment (compulsion) [mind-affecting]</school>
+								<shortdescription type="string">A single humanoid creature with 4 HD or less loses its next action.</shortdescription>
+								<sr type="string">yes</sr>
+							</id-00003>
+						</spells>
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level0>
+					<level1>
+						<level type="number">1</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level1>
+					<level2>
+						<level type="number">2</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level2>
+					<level3>
+						<level type="number">3</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level3>
+					<level4>
+						<level type="number">4</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level4>
+					<level5>
+						<level type="number">5</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level5>
+					<level6>
+						<level type="number">6</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level6>
+					<level7>
+						<level type="number">7</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level7>
+					<level8>
+						<level type="number">8</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level8>
+					<level9>
+						<level type="number">9</level>
+						<maxprepared type="number">0</maxprepared>
+						<spells />
+						<totalcast type="number">0</totalcast>
+						<totalprepared type="number">0</totalprepared>
+					</level9>
+				</levels>
+				<points type="number">0</points>
+				<pointsused type="number">0</pointsused>
+				<sp type="number">0</sp>
+			</id-00001>
+		</spellset>
+		<temp />
+		<token type="token">tokens/Streeaka.png</token>
+		<token3Dflat type="token">images/StreeakaTall.png</token3Dflat>
+		<traitlist>
+			<id-00001>
+				<name type="string">Valashmai Veteran-+1 Perception</name>
+				<text type="formattedtext">
+					<p>Valashmai Veteran- Source Dragon Empires Primer pg. 19 Category Region Requirement(s) Valashmai Jungle, You gain a +1 trait bonus on Perception checks, and a +1 trait bonus on Survival checks in jungle terrain. One of these skills becomes a class skill for you.</p>
+				</text>
+			</id-00001>
+			<id-00002>
+				<name type="string">Trapfinder- +1 Disable Device</name>
+				<text type="formattedtext">
+					<p>Trap Finder- Source Mummy's Mask Player's Guide pg. 10, People of the Sands pg. 31, Category Campaign. You gain a +1 trait bonus onDisable Device checks, and that skill is always a class skill for you. In addition, you can use Disable Device to disarm magic traps, like a rogue.</p>
+				</text>
+			</id-00002>
+			<id-00003>
+				<name type="string">Nimble Fingers- +1 Disable Device</name>
+				<text type="formattedtext">
+					<p>Nimble Fingers, Keen Mind- Source Inner Sea Gods pg. 221, Faiths of Balance pg. 20, Religion (Brigh) +1 trait bonus on Disable Device checks.</p>
+				</text>
+			</id-00003>
+		</traitlist>
+		<weaponlist>
+			<id-00001>
+				<attack1 type="number">5</attack1>
+				<attack1modifier type="number">0</attack1modifier>
+				<attack2 type="number">0</attack2>
+				<attack2modifier type="number">0</attack2modifier>
+				<attack3 type="number">-5</attack3>
+				<attack3modifier type="number">0</attack3modifier>
+				<attack4 type="number">-10</attack4>
+				<attack4modifier type="number">0</attack4modifier>
+				<attacks type="number">1</attacks>
+				<attackview1 type="number">12</attackview1>
+				<attackview2 type="number">7</attackview2>
+				<attackview3 type="number">2</attackview3>
+				<attackview4 type="number">-3</attackview4>
+				<bonus type="number">2</bonus>
+				<carried type="number">2</carried>
+				<critatkrange type="number">20</critatkrange>
+				<damagelist>
+					<id-00001>
+						<bonus type="number">1</bonus>
+						<critmult type="number">2</critmult>
+						<dice type="dice">d8</dice>
+						<stat type="string">strength</stat>
+						<statmax type="number">0</statmax>
+						<statmult type="number">1</statmult>
+						<type type="string">bludgeoning, slashing, magic</type>
+					</id-00001>
+					<id-00002>
+						<critmult type="number">1</critmult>
+						<dice type="dice">d6</dice>
+						<statmult type="number">1</statmult>
+						<type type="string">Electricity, magic</type>
+					</id-00002>
+				</damagelist>
+				<isidentified type="number">1</isidentified>
+				<maxammo type="number">0</maxammo>
+				<name type="string">Claws</name>
+				<rangeincrement type="number">0</rangeincrement>
+				<shortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00001</recordname>
+				</shortcut>
+				<type type="number">0</type>
+			</id-00001>
+			<id-00007>
+				<attacks type="number">1</attacks>
+				<attackview1 type="number">10</attackview1>
+				<attackview2 type="number">5</attackview2>
+				<attackview3 type="number">0</attackview3>
+				<attackview4 type="number">-5</attackview4>
+				<bonus type="number">0</bonus>
+				<carried type="number">1</carried>
+				<critatkrange type="number">20</critatkrange>
+				<damagelist>
+					<id-00001>
+						<bonus type="number">0</bonus>
+						<critmult type="number">2</critmult>
+						<stat type="string">strength</stat>
+						<type type="string">cold iron</type>
+					</id-00001>
+				</damagelist>
+				<isidentified type="number">1</isidentified>
+				<name type="string">Cold iron arrows (10)</name>
+				<shortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00020</recordname>
+				</shortcut>
+				<type type="number">0</type>
+			</id-00007>
+			<id-00008>
+				<attacks type="number">1</attacks>
+				<attackview1 type="number">12</attackview1>
+				<attackview2 type="number">7</attackview2>
+				<attackview3 type="number">2</attackview3>
+				<attackview4 type="number">-3</attackview4>
+				<bonus type="number">2</bonus>
+				<carried type="number">1</carried>
+				<critatkrange type="number">20</critatkrange>
+				<damagelist>
+					<id-00001>
+						<bonus type="number">1</bonus>
+						<critmult type="number">2</critmult>
+						<dice type="dice">2d6</dice>
+						<stat type="string">strength</stat>
+						<statmult type="number">1</statmult>
+						<type type="string">Bludgeoning, slashing, magic</type>
+					</id-00001>
+					<id-00002>
+						<critmult type="number">1</critmult>
+						<dice type="dice">d6</dice>
+						<statmult type="number">1</statmult>
+						<type type="string">Electricity, magic</type>
+					</id-00002>
+				</damagelist>
+				<name type="string">Claws Enlarged</name>
+				<type type="number">0</type>
+			</id-00008>
+			<id-00011>
+				<ammo type="number">0</ammo>
+				<attacks type="number">1</attacks>
+				<attackview1 type="number">7</attackview1>
+				<attackview2 type="number">2</attackview2>
+				<attackview3 type="number">-3</attackview3>
+				<attackview4 type="number">-8</attackview4>
+				<bonus type="number">0</bonus>
+				<carried type="number">1</carried>
+				<critatkrange type="number">20</critatkrange>
+				<damagelist>
+					<id-00001>
+						<bonus type="number">0</bonus>
+						<critmult type="number">2</critmult>
+						<dice type="dice">d4</dice>
+						<stat type="string">strength</stat>
+						<type type="string">bludgeoning</type>
+					</id-00001>
+				</damagelist>
+				<isidentified type="number">1</isidentified>
+				<maxammo type="number">0</maxammo>
+				<name type="string">Sling</name>
+				<rangeincrement type="number">50</rangeincrement>
+				<shortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00037</recordname>
+				</shortcut>
+				<type type="number">1</type>
+			</id-00011>
+			<id-00012>
+				<ammo type="number">0</ammo>
+				<attacks type="number">1</attacks>
+				<attackview1 type="number">7</attackview1>
+				<attackview2 type="number">2</attackview2>
+				<attackview3 type="number">-3</attackview3>
+				<attackview4 type="number">-8</attackview4>
+				<bonus type="number">0</bonus>
+				<carried type="number">1</carried>
+				<critatkrange type="number">20</critatkrange>
+				<damagelist>
+					<id-00001>
+						<bonus type="number">0</bonus>
+						<critmult type="number">2</critmult>
+						<dice type="dice">d4</dice>
+						<stat type="string">strength</stat>
+						<type type="string">piercing</type>
+					</id-00001>
+				</damagelist>
+				<isidentified type="number">1</isidentified>
+				<maxammo type="number">0</maxammo>
+				<name type="string">Dart</name>
+				<properties type="string">-</properties>
+				<rangeincrement type="number">20</rangeincrement>
+				<shortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00032</recordname>
+				</shortcut>
+				<type type="number">1</type>
+			</id-00012>
+			<id-00015>
+				<attacks type="number">1</attacks>
+				<attackview1 type="number">10</attackview1>
+				<attackview2 type="number">5</attackview2>
+				<attackview3 type="number">0</attackview3>
+				<attackview4 type="number">-5</attackview4>
+				<bonus type="number">0</bonus>
+				<carried type="number">1</carried>
+				<critatkrange type="number">19</critatkrange>
+				<damagelist>
+					<id-00001>
+						<bonus type="number">0</bonus>
+						<critmult type="number">2</critmult>
+						<dice type="dice">d4</dice>
+						<stat type="string">strength</stat>
+						<type type="string">piercing,slashing</type>
+					</id-00001>
+				</damagelist>
+				<isidentified type="number">1</isidentified>
+				<name type="string">Dagger</name>
+				<shortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00045</recordname>
+				</shortcut>
+				<type type="number">0</type>
+			</id-00015>
+			<id-00016>
+				<ammo type="number">0</ammo>
+				<attacks type="number">1</attacks>
+				<attackview1 type="number">7</attackview1>
+				<attackview2 type="number">2</attackview2>
+				<attackview3 type="number">-3</attackview3>
+				<attackview4 type="number">-8</attackview4>
+				<bonus type="number">0</bonus>
+				<carried type="number">1</carried>
+				<critatkrange type="number">19</critatkrange>
+				<damagelist>
+					<id-00001>
+						<bonus type="number">0</bonus>
+						<critmult type="number">2</critmult>
+						<dice type="dice">d4</dice>
+						<stat type="string">strength</stat>
+						<type type="string">piercing,slashing</type>
+					</id-00001>
+				</damagelist>
+				<isidentified type="number">1</isidentified>
+				<maxammo type="number">0</maxammo>
+				<name type="string">Dagger</name>
+				<rangeincrement type="number">10</rangeincrement>
+				<shortcut type="windowreference">
+					<class>item</class>
+					<recordname>....inventorylist.id-00045</recordname>
+				</shortcut>
+				<type type="number">1</type>
+			</id-00016>
+		</weaponlist>
+		<weaponspellset />
+		<weight type="string">100</weight>
+	</character>
+</root>

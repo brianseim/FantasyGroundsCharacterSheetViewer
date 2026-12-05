@@ -1,14 +1,18 @@
-/* app.js — page wiring: party roster, routing, file upload, top bar.
+/* app.js — page wiring: party rosters, routing, file upload, top bar.
  *
- * Published characters live in characters/ and are listed in
- * characters/manifest.json. Each one is addressable as ?c=<id>, so players can
- * bookmark their own sheet. Opening index.html straight from disk (file://)
- * cannot fetch the manifest; the page then falls back to upload-only.
+ * Published characters live in characters/ and are listed, campaign by
+ * campaign, in characters/manifest.json. Each one is addressable as ?c=<id>, so
+ * players can bookmark their own sheet. Opening index.html straight from disk
+ * (file://) cannot fetch the manifest; the page then falls back to upload-only.
+ *
+ * Which game system an export belongs to is decided per file (core.js
+ * systemFor), so one campaign may even mix systems.
  */
 'use strict';
 
 const MANIFEST_URL = 'characters/manifest.json';
-const party = [];   // [{ id, file, updated, ch }]
+const party = [];       // [{ id, file, updated, campaign, ch }] in manifest order
+const campaigns = [];   // [{ id, name }]
 
 const $ = (id) => document.getElementById(id);
 
@@ -16,7 +20,7 @@ function parseXml(xmlText) {
   const doc = new DOMParser().parseFromString(xmlText, 'text/xml');
   const err = doc.querySelector('parsererror');
   if (err) throw new Error('This file is not valid XML.');
-  const ch = parseCharacter(doc);
+  const ch = parseCharacterXml(doc);
   if (!ch) throw new Error('No character data found — is this a Fantasy Grounds character export?');
   return ch;
 }
@@ -31,7 +35,13 @@ async function loadParty() {
   } catch (e) {
     return;   // no manifest (or file://) — upload-only mode
   }
-  const loaded = await Promise.all((manifest.characters || []).map(async entry => {
+  // { campaigns: [{ id, name, characters: [...] }] }; a bare { characters } is one unnamed campaign
+  const groups = manifest.campaigns || [{ id: 'party', name: 'The Party', characters: manifest.characters || [] }];
+  const entries = groups.flatMap(g => {
+    campaigns.push({ id: g.id, name: g.name || 'The Party' });
+    return (g.characters || []).map(entry => ({ ...entry, campaign: g.id }));
+  });
+  const loaded = await Promise.all(entries.map(async entry => {
     try {
       const res = await fetch(`characters/${encodeURIComponent(entry.file)}`, { cache: 'no-cache' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -48,9 +58,18 @@ function renderRoster() {
   const hasParty = party.length > 0;
   $('roster-section').hidden = !hasParty;
   $('upload-details').open = !hasParty;
-  $('roster').innerHTML = party.map(p => rosterCardHtml(p, p.ch)).join('');
+  $('roster').innerHTML = campaigns.map(cg => {
+    const members = party.filter(p => p.campaign === cg.id);
+    if (!members.length) return '';
+    const systems = [...new Set(members.map(p => p.ch.systemLabel))].join(' · ');
+    return `
+      <div class="campaign">
+        <div class="section-title">${esc(cg.name)} <span class="campaign-system">${systems}</span></div>
+        <div class="roster">${members.map(p => rosterCardHtml(p, p.ch)).join('')}</div>
+      </div>`;
+  }).join('');
   $('party-nav').innerHTML = party.map(p =>
-    `<a class="party-chip" href="?c=${encodeURIComponent(p.id)}" data-id="${esc(p.id)}">${p.ch.name}</a>`).join('');
+    `<a class="party-chip" href="?c=${encodeURIComponent(p.id)}" data-id="${esc(p.id)}" data-campaign="${esc(p.campaign)}">${p.ch.name}</a>`).join('');
 }
 
 // ===== VIEWS =====
@@ -64,12 +83,12 @@ function showHome(message) {
   $('home').style.display = 'flex';
   $('home-btn').hidden = true;
   document.title = 'Character Sheet Viewer';
-  document.querySelectorAll('.party-chip').forEach(a => a.classList.remove('active'));
+  document.querySelectorAll('.party-chip').forEach(a => { a.classList.remove('active'); a.hidden = true; });
   showMessage(message);
 }
 
-function showSheet(ch, id, updated) {
-  renderAll(ch);
+function showSheet(ch, id, updated, campaign) {
+  renderCharacter(ch);
   $('sheet-updated').textContent = updated ? `Sheet exported ${updated}` : '';
   $('home').style.display = 'none';
   const sheet = $('sheet');
@@ -79,7 +98,11 @@ function showSheet(ch, id, updated) {
   sheet.classList.add('fade-in');
   $('home-btn').hidden = false;
   document.title = `${unesc(ch.name)} — Character Sheet`;
-  document.querySelectorAll('.party-chip').forEach(a => a.classList.toggle('active', a.dataset.id === id));
+  // The top bar lists the rest of this character's party
+  document.querySelectorAll('.party-chip').forEach(a => {
+    a.classList.toggle('active', a.dataset.id === id);
+    a.hidden = !campaign || a.dataset.campaign !== campaign;
+  });
   window.scrollTo(0, 0);
 }
 
@@ -92,7 +115,7 @@ function route(search = location.search) {
     showHome(id ? `No published character named "${id}".` : '');
     return;
   }
-  showSheet(entry.ch, entry.id, entry.updated);
+  showSheet(entry.ch, entry.id, entry.updated, entry.campaign);
   // Without ?tab= the current tab is kept, so flipping between party members
   // stays on (say) Spells.
   const tab = params.get('tab') || '';

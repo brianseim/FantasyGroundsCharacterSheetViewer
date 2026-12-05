@@ -1,7 +1,29 @@
 {
-  "characters": [
-    { "id": "eamon",   "file": "Eamon7.xml",   "updated": "2026-11-17" },
-    { "id": "al-nox",  "file": "Al7.xml",      "updated": "2026-11-17" },
-    { "id": "chomsky", "file": "Chomsky7.xml", "updated": "2026-11-17" }
+  "campaigns": [
+    {
+      "id": "level-up",
+      "name": "Level Up A5E Campaign",
+      "characters": [
+        { "id": "eamon",   "file": "Eamon7.xml",   "updated": "2026-11-17" },
+        { "id": "al-nox",  "file": "Al7.xml",      "updated": "2026-11-17" },
+        { "id": "chomsky", "file": "Chomsky7.xml", "updated": "2026-11-17" }
+      ]
+    },
+    {
+      "id": "pathfinder",
+      "name": "Pathfinder Campaign",
+      "characters": [
+        { "id": "blade",    "file": "Blade8.xml",                      "updated": "2026-12-04" },
+        { "id": "fizzwick", "file": "FizzwickTanglebramLevel8End.xml", "updated": "2026-12-03" },
+        { "id": "ivorsan",  "file": "Ivorsan8.xml",                    "updated": "2026-12-04" },
+        { "id": "lishka",   "file": "Lishka8.xml",                     "updated": "2026-12-04" },
+        { "id": "reichelle","file": "Reichelle8.xml",                  "updated": "2026-12-04" },
+        { "id": "shavrak",  "file": "Shavrak8.xml",                    "updated": "2026-12-04" },
+        { "id": "sly",      "file": "Sly4.xml",                        "updated": "2026-12-04" },
+        { "id": "smashy",   "file": "Smashy8.xml",                     "updated": "2026-12-04" },
+        { "id": "streeaka", "file": "Streeaka8.xml",                   "updated": "2026-12-04" },
+        { "id": "zandar",   "file": "Zandar8.xml",                     "updated": "2026-12-04" }
+      ]
+    }
   ]
 }

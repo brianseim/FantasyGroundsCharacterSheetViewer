@@ -1307,3 +1307,18 @@ body.font-calibri   { --font-display: Calibri, 'Gill Sans', sans-serif; --font-d
 .stat-warn { color: var(--orange); }
 .save-note { margin-top: 8px; font-size: 0.72rem; color: var(--text-dim); font-style: italic; line-height: 1.35; }
 .source-manual { color: var(--text-dim); font-style: italic; }
+
+/* ===== CAMPAIGNS (home page) ===== */
+.campaign + .campaign { margin-top: 24px; }
+.campaign-system { font-size: 0.68rem; color: var(--text-dim); letter-spacing: 0.08em; margin-left: 8px; }
+
+/* ===== d20 (3.5E / Pathfinder 1E) SHEET ===== */
+.save-note.save-breakdown { margin: -4px 0 6px 8px; font-style: normal; }
+.skill-legend { font-size: 0.68rem; color: var(--text-dim); margin: -4px 0 6px; }
+.skill-ranks { color: var(--text-dim); font-size: 0.68rem; }
+.skill-acp { color: var(--orange); margin-left: 1px; }
+.spell-summary { font-size: 0.78rem; font-style: italic; color: var(--text-dim); margin: 4px 0 2px; }
+.spellset + .spellset { margin-top: 28px; }
+.spellset-title { font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; color: var(--gold-light); margin-bottom: 10px; }
+.spellset-kind { font-size: 0.68rem; font-weight: 400; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.1em; margin-left: 6px; }
+.spell-level-header .slot-pips { display: inline-flex; flex-wrap: wrap; gap: 3px; margin-left: 8px; }
